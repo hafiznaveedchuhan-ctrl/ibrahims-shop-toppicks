@@ -1,0 +1,17 @@
+import { MetadataRoute } from 'next'
+import { products } from '@/lib/data'
+import { blogPosts } from '@/lib/blog'
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const base = 'https://aliexpress-toppicks.vercel.app'
+  const static_pages = ['', '/products', '/blog', '/lookbook', '/reviews', '/about', '/contact', '/digital-store', '/shopify-studio', '/promotions', '/shop-now', '/privacy', '/terms', '/affiliate-disclosure'].map(p => ({
+    url: `${base}${p}`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: p === '' ? 1 : 0.8,
+  }))
+  const product_pages = products.map(p => ({
+    url: `${base}/products/${p.productId}`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.9,
+  }))
+  const blog_pages = blogPosts.map(p => ({
+    url: `${base}/blog/${p.slug}`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: 0.7,
+  }))
+  return [...static_pages, ...product_pages, ...blog_pages]
+}

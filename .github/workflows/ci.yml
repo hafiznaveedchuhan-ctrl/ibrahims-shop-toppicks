@@ -1,0 +1,36 @@
+name: CI
+
+# ADR-0006: Cloudflare Pages migration (static export).
+# This workflow is the QUALITY GATE only: lint + typecheck + static build.
+# DEPLOY is handled by Cloudflare Pages' Git integration (build: `npm run build`,
+# output dir: `out`) — not by GitHub Actions. (Old Vercel deploy job: see
+# ci.yml.vercel-backup.) E2E is temporarily deferred (playwright webServer used
+# `next start`, which is incompatible with `output: 'export'`; will be re-added
+# against a static server in a later feature.)
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Lint · Typecheck · Static Build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
+      - name: Verify static export output
+        run: |
+          test -d out || { echo "::error::static export 'out/' not produced"; exit 1; }
+          echo "out/ pages:"; find out -name '*.html' | wc -l

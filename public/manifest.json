@@ -1,0 +1,13 @@
+{
+  "name": "IBRAHIM'S SHOP — Best AliExpress Products",
+  "short_name": "IBRAHIM'S SHOP",
+  "description": "Hand-picked, highly-rated AliExpress products with honest affiliate reviews.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#7c3aed",
+  "icons": [
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/og-image.png", "sizes": "1200x630", "type": "image/png" }
+  ]
+}

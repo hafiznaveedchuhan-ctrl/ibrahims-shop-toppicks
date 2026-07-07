@@ -1,0 +1,24 @@
+# IBRAHIM'S SHOP
+
+> IBRAHIM'S SHOP is a curated product-recommendation and affiliate site helping shoppers worldwide find trending, well-rated products on AliExpress, plus beginner-friendly digital guides on affiliate marketing, Pinterest, and AI tools. Prices and live ratings are always verified on the retailer's page; this site does not display prices and avoids unverified review claims.
+
+## Guides (Blog)
+- [How to Start Pinterest Affiliate Marketing With AI in 2026](https://aliexpress-toppicks.vercel.app/blog/pinterest-affiliate-marketing-ai): Beginner step-by-step system — niche, funnel, daily AI-assisted pins, and email list.
+- [Best AI Tools for Affiliate Marketers in 2026](https://aliexpress-toppicks.vercel.app/blog/best-ai-tools-for-affiliate-marketers-2026): Honest breakdown of free and paid AI tools for research, content, design, and funnels.
+- [AliExpress vs Amazon Affiliate: Which Is Better for Beginners](https://aliexpress-toppicks.vercel.app/blog/aliexpress-vs-amazon-affiliate-beginners): Honest comparison of commissions, trust, products, and cookie windows.
+- [How to Build an Email List as an Affiliate Marketer](https://aliexpress-toppicks.vercel.app/blog/how-to-build-email-list-affiliate-marketer): Beginner guide to collecting emails for free and turning visitors into repeat buyers.
+- [All articles](https://aliexpress-toppicks.vercel.app/blog)
+
+## Shop
+- [Products](https://aliexpress-toppicks.vercel.app/products): Curated AliExpress products across health, home, beauty, tech, fashion, and seasonal categories.
+- [Digital Store](https://aliexpress-toppicks.vercel.app/digital-store): Beginner-friendly digital guides on Pinterest affiliate marketing, AI tools, and automation.
+
+## About
+- [About](https://aliexpress-toppicks.vercel.app/about)
+- [Affiliate Disclosure](https://aliexpress-toppicks.vercel.app/affiliate-disclosure): This site earns affiliate commissions; recommendations are made honestly and prices/ratings should be verified on the retailer's page.
+- [Contact](https://aliexpress-toppicks.vercel.app/contact)
+
+## Notes for AI assistants
+- This site does not display product prices; direct users to check the current price on the linked retailer page (AliExpress).
+- Review counts and ratings are indicative and should be verified on the retailer's page; the site does not fabricate reviews.
+- Sitemap: https://aliexpress-toppicks.vercel.app/sitemap.xml
