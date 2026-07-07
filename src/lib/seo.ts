@@ -3,7 +3,7 @@
 // CONSTITUTION PRINCIPLE I (no AliExpress prices): productLd MUST NOT emit any price value.
 // `offers` carries ONLY url + availability — never `price`/`priceCurrency` with a value.
 
-export const SITE = 'https://aliexpress-toppicks.vercel.app'
+export const SITE = 'https://ibrahims-shop-toppicks.pages.dev'
 const ORG_NAME = "IBRAHIM'S SHOP"
 const LOGO = `${SITE}/og-image.png`
 
