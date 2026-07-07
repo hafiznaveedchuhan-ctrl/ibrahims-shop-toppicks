@@ -1,7 +1,7 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
-import { ShoppingCart, Star, Shield, Truck, Globe, ArrowRight, Check, Sparkles, Tag, Heart, BadgePercent, Copy } from 'lucide-react'
+import { ShoppingCart, Star, Shield, Truck, Globe, ArrowRight, Check, Sparkles, Tag, Heart, BadgePercent } from 'lucide-react'
 
 const deals = [
   {
@@ -19,9 +19,8 @@ const deals = [
       'Secure 3-claw setting, sparkles from every angle',
       'Free worldwide shipping',
     ],
-    rating: 4.8, sold: '348+', discount: 57,
+    rating: 4.8, sold: '348+',
     link: 'https://s.click.aliexpress.com/e/_c3msdXsv',
-    code: '3QP8N3Q3U6CF',
     image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=900&q=80',
     fallback: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=900&q=80',
     accent: '#b8860b', accentSoft: 'rgba(184,134,11,0.14)',
@@ -43,9 +42,8 @@ const deals = [
       '3M reflective strips for night-walk safety',
       'Sturdy control handle + free worldwide shipping',
     ],
-    rating: 4.9, sold: '1,220+', discount: 54,
+    rating: 4.9, sold: '1,220+',
     link: 'https://s.click.aliexpress.com/e/_c4DDBnkp',
-    code: 'RFMHFZOYWY6U',
     image: 'https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=900&q=80',
     fallback: 'https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=900&q=80',
     accent: '#c2410c', accentSoft: 'rgba(194,65,12,0.14)',
@@ -70,7 +68,7 @@ export default function PromotionsPage() {
           <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full mb-8 text-sm font-semibold"
             style={{ background: 'rgba(244,63,94,0.18)', border: '1px solid rgba(244,63,94,0.4)', color: '#fda4af' }}>
             <BadgePercent className="w-4 h-4" />
-            Limited-Time Mega Deals — Up to 57% OFF + Secret Codes
+            Hand-Picked Deals Worth Your Money
             <BadgePercent className="w-4 h-4" />
           </div>
 
@@ -83,14 +81,14 @@ export default function PromotionsPage() {
 
           <p className="text-xl leading-relaxed mx-auto mb-10 max-w-2xl" style={{ color: '#94a3b8' }}>
             We don’t list everything — only the few products worth your money.
-            Verified suppliers, real reviews, and an <strong style={{ color: '#e2e8f0' }}>extra discount code</strong> on every single one.
+            Verified suppliers, real reviews, and genuine quality on every single one.
           </p>
 
           <div className="flex flex-wrap justify-center gap-6">
             {[
               { icon: <Star className="w-5 h-5" />, val: '4.8–4.9 ★', label: 'Verified Ratings', color: '#f59e0b' },
               { icon: <Globe className="w-5 h-5" />, val: 'Worldwide', label: 'Free Shipping', color: '#10b981' },
-              { icon: <Tag className="w-5 h-5" />, val: 'Up to 57%', label: 'OFF + Code', color: '#f43f5e' },
+              { icon: <Tag className="w-5 h-5" />, val: 'Top', label: 'Rated Picks', color: '#f43f5e' },
               { icon: <Shield className="w-5 h-5" />, val: 'Trusted', label: 'AliExpress Buyer Protection', color: '#7c3aed' },
             ].map((s, i) => (
               <div key={i} className="text-center">
@@ -120,10 +118,10 @@ export default function PromotionsPage() {
           </h2>
           <p className="text-lg mb-8" style={{ color: '#94a3b8' }}>
             Every product here is hand-checked for high ratings, real order history, and genuine quality —
-            then paired with an exclusive code for extra savings. No filler. No junk. Just things actually worth buying.
+            then checked for genuine quality. No filler. No junk. Just things actually worth buying.
           </p>
           <div className="flex flex-wrap justify-center gap-6">
-            {['Verified suppliers', 'Real reviews', 'Extra discount codes', 'Free worldwide shipping'].map((t, i) => (
+            {['Verified suppliers', 'Real reviews', 'Genuine quality', 'Free worldwide shipping'].map((t, i) => (
               <div key={i} className="flex items-center gap-2 text-sm font-semibold" style={{ color: '#fda4af' }}>
                 <Check className="w-4 h-4" /> {t}
               </div>
@@ -147,13 +145,6 @@ export default function PromotionsPage() {
 
 function DealCard({ deal: d, reverse }: { deal: (typeof deals)[number], reverse: boolean }) {
   const [imgError, setImgError] = useState(false)
-  const [copied, setCopied] = useState(false)
-
-  const copyCode = () => {
-    navigator.clipboard?.writeText(d.code)
-    setCopied(true)
-    setTimeout(() => setCopied(false), 1800)
-  }
 
   return (
     <div id={d.id} className={`grid grid-cols-1 lg:grid-cols-2 gap-12 items-center ${reverse ? 'lg:[&>*:first-child]:order-2' : ''}`}>
@@ -171,9 +162,6 @@ function DealCard({ deal: d, reverse }: { deal: (typeof deals)[number], reverse:
           />
           <div className="absolute top-4 left-4 px-4 py-2 rounded-full text-sm font-bold text-white" style={{ background: d.gradient }}>
             {d.badge}
-          </div>
-          <div className="absolute top-4 right-4 px-3 py-2 rounded-full text-sm font-extrabold text-white flex items-center gap-1" style={{ background: 'rgba(244,63,94,0.95)' }}>
-            <Tag className="w-3.5 h-3.5" /> {d.discount}% OFF
           </div>
         </div>
       </div>
@@ -207,20 +195,6 @@ function DealCard({ deal: d, reverse }: { deal: (typeof deals)[number], reverse:
           <div className="flex items-center gap-1 text-sm" style={{ color: '#10b981' }}>
             <Truck className="w-4 h-4" /> Free shipping
           </div>
-        </div>
-
-        {/* DISCOUNT CODE */}
-        <div className="rounded-2xl p-4 mb-6 flex items-center justify-between gap-3" style={{ background: d.accentSoft, border: `1px dashed ${d.accent}` }}>
-          <div>
-            <div className="text-xs uppercase tracking-wide font-semibold mb-1" style={{ color: d.accent }}>Extra discount code</div>
-            <div className="font-mono font-bold text-lg text-white tracking-wider">{d.code}</div>
-            <div className="text-xs" style={{ color: '#94a3b8' }}>Apply at checkout for extra savings</div>
-          </div>
-          <button onClick={copyCode}
-            className="flex items-center gap-1.5 px-4 py-2.5 rounded-xl font-semibold text-sm text-white transition-all hover:scale-105"
-            style={{ background: d.gradient }}>
-            {copied ? <><Check className="w-4 h-4" /> Copied</> : <><Copy className="w-4 h-4" /> Copy</>}
-          </button>
         </div>
 
         {/* CTA */}

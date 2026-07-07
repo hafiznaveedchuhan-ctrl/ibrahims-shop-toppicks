@@ -1,8 +1,8 @@
 import PromotionsClient from './PromotionsClient'
 
 export const metadata = {
-  title: 'June Promotions — Limited-Time AliExpress Deals | IBRAHIM’S SHOP',
-  description: 'This month’s best AliExpress promotions hand-picked by IBRAHIM’S SHOP. Limited-time deals on top-rated products — check live prices and coupons on AliExpress.',
+  title: 'Featured Deals | IBRAHIM’S SHOP',
+  description: 'Hand-picked, top-rated AliExpress products by IBRAHIM’S SHOP — verified suppliers, real reviews. Check live prices on AliExpress.',
   alternates: { canonical: '/promotions' },
 }
 
