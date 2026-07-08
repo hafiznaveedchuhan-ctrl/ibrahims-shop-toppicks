@@ -62,12 +62,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {/* Accessibility: skip to main content */}
         <a href="#main-content" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-3 focus:left-3 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-white focus:text-slate-900 focus:shadow-lg focus:ring-2 focus:ring-purple-500">Skip to content</a>
         {/* GA4 Analytics */}
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-984X818MPJ" strategy="afterInteractive" />
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-DL1K0613EJ" strategy="afterInteractive" />
         <Script id="ga4-init" strategy="afterInteractive">{`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', 'G-984X818MPJ');
+          gtag('config', 'G-DL1K0613EJ');
         `}</Script>
         <Navbar />
         <main id="main-content">{children}</main>
