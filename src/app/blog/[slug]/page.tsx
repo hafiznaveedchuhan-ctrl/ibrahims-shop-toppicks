@@ -27,7 +27,7 @@ export default function BlogArticle({ params }: { params: { slug: string } }) {
   // Editorial (non-product) posts: custom HTML body + Article/FAQ schema (GEO)
   if (post.body) {
     const related = blogPosts.filter(p => p.slug !== post.slug).slice(0, 3)
-    const site = 'https://ibrahims-shop-toppicks.pages.dev'
+    const site = 'https://ibrahimtoppicks.com'
     const articleLd = {
       '@context': 'https://schema.org',
       '@type': 'Article',

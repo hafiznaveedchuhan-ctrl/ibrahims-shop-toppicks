@@ -3,7 +3,7 @@ import { products } from '@/lib/data'
 import { blogPosts } from '@/lib/blog'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = 'https://ibrahims-shop-toppicks.pages.dev'
+  const base = 'https://ibrahimtoppicks.com'
   const static_pages = ['', '/products', '/blog', '/lookbook', '/reviews', '/about', '/contact', '/digital-store', '/shopify-studio', '/promotions', '/shop-now', '/privacy', '/terms', '/affiliate-disclosure'].map(p => ({
     url: `${base}${p}`, lastModified: new Date(), changeFrequency: 'weekly' as const, priority: p === '' ? 1 : 0.8,
   }))

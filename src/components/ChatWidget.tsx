@@ -105,7 +105,7 @@ const QUICK_QUESTIONS = [
   "Help me choose",
 ]
 
-const SHOP_LINK = "https://ibrahims-shop-toppicks.pages.dev"
+const SHOP_LINK = "https://ibrahimtoppicks.com"
 
 export default function ChatWidget() {
   const [isOpen, setIsOpen] = useState(false)
