@@ -13,6 +13,11 @@ products and links out to AliExpress (we earn affiliate commission). It does **n
 sell or ship anything itself; all checkout happens on AliExpress.
 
 - **Live URL:** https://aliexpress-toppicks.vercel.app
+> **CATALOG (Feature 005, 2026-07-08):** 24 active products in `src/lib/data.ts` (`products`)
+> + 3 archived seasonal items (`archivedProducts`, restore next season). 6 new trending products
+> added (id 22-27) with real images + AliExpress affiliate links. Promo codes removed. See
+> `specs/005-catalog-refresh-trending-products/`.
+
 > **⚡ MIGRATION (2026-07): Cloudflare Pages (static export).** This repo is being
 > migrated off Vercel onto Cloudflare Pages via `output: 'export'` (see ADR-0006 &
 > `specs/004-cloudflare-migration`). Build: `npm run build` → static `out/`. The two API
@@ -49,7 +54,7 @@ Scripts: `npm run dev`, `npm run build`, `npm run start`, `npm run lint`.
 ```
 src/
   app/
-    page.tsx                      Home (hero, 19 product cards, trust section, newsletter, CTA)
+    page.tsx                      Home (hero, 24 product cards, trust section, newsletter, CTA)
     products/page.tsx             All products grid
     products/[productId]/         Dynamic product detail (page.tsx + ProductDetail.tsx)
     blog/page.tsx                 Blog index (cards → /blog/[slug])
