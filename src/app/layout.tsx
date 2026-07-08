@@ -30,6 +30,9 @@ export const metadata: Metadata = {
     images: ['/og-image.png'],
   },
   robots: { index: true, follow: true },
+  verification: {
+    other: { 'p:domain_verify': '424fbd919caa8b2dfe49f256c26bd8b4' },
+  },
 }
 
 export const viewport: Viewport = {
