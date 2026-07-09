@@ -50,7 +50,7 @@ const PRODUCT_LABELS: Record<string, string> = {
   fathers_gift_set:     '🎁 Father\'s Day Gift Set',
   neck_massager:        '💆 Neck Massager',
   ice_roller:           '❄️ Ice Roller & Gua Sha',
-  galaxy_projector:     '🌌 Galaxy Star Projector',
+  galaxy_projector:     '✨ Galaxy Star Projector',
   led_strip:            '🌈 RGB LED Strip Lights',
   aroma_diffuser:       '🕯️ Aroma Diffuser',
   tumbler:              '🥤 Insulated Tumbler',
