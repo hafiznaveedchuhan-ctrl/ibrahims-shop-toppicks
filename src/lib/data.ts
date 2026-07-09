@@ -1210,4 +1210,4 @@ export const archivedProducts = [
 ]
 
 // Inferred from the source data so the type never drifts (FR-019).
-export type Product = (typeof pro
+export type Product = (typeof products)[number]

@@ -289,4 +289,4 @@ export const blogPosts: BlogPost[] = [
   { slug:"diamond-french-nails", pid:"diamond-french-nails", t:"Diamond French Press-On Nails Review 2026 — Salon Nails at Home in 10 Minutes", cat:"Nails & Beauty", min:"5 min", emoji:"💅", tag:"Most Popular", desc:"Summer Nails 2026 searches are surging on Pinterest. These diamond-embellished French press-ons look like an $80 salon set. Full before/after review." },
 ]
 
-export const getPost = (slu
+export const getPost = (slug: string) => blogPosts.find(p => p.slug === slug)

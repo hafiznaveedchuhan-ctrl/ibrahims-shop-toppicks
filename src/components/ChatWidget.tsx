@@ -377,4 +377,6 @@ export default function ChatWidget() {
           </div>
         </div>
       )}
- 
+    </>
+  )
+}
