@@ -10,7 +10,7 @@ const categories = [
     icon: '💪',
     title: 'Recovery & Performance',
     desc: 'Fix your body. Recover faster. Move better.',
-    products: ['Neck & Shoulder Massager', 'Smart Posture Corrector', 'Professional Massage Gun', 'Smart Fitness Band'],
+    products: ['Neck & Shoulder Massager', 'Smart Posture Corrector', 'Professional Massage Gun'],
     color: '#7c3aed',
     bg: '#f5f3ff',
   },
@@ -335,3 +335,4 @@ export default function LookbookPage() {
     </div>
   )
 }
+                      

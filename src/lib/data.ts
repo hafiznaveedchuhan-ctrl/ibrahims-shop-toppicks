@@ -66,7 +66,7 @@ export const products = [
     rating: 4.8,
     reviews: 3241,
     soldCount: "Popular on AliExpress",
-    affiliateLink: "https://s.click.aliexpress.com/e/_c3MmvTa7",
+    affiliateLink: "https://s.click.aliexpress.com/e/_c333ZcCF",
     affiliateId: "aliexpress",
     productId: "posture-corrector",
     features: [
@@ -231,46 +231,46 @@ export const products = [
   },
   {
     id: 7,
-    name: "LIGE Smart Fitness Band & Watch",
-    shortName: "Smart Fitness Band",
-    tagline: "Your Body Has 188 Stats to Tell You — Are You Listening?",
-    price: "$10 – $30",
-    priceNote: "1 piece | Free shipping",
-    badge: "🎓 Grad Gift Pick",
+    name: "Astronaut Galaxy Star Projector",
+    shortName: "Galaxy Projector",
+    tagline: "Turn Your Bedroom Into a Galaxy in 10 Seconds",
+    price: "$3 – $25",
+    priceNote: "1 piece | Free shipping | Remote + timer",
+    badge: "🌌 Viral 2026",
     badgeColor: "purple",
-    emoji: "⌚",
-    category: "Tech & Fitness",
-    rating: 4.1,
-    reviews: 118,
-    soldCount: "Popular on AliExpress",
-    affiliateLink: "https://s.click.aliexpress.com/e/_c34f0nNp",
+    emoji: "🌌",
+    category: "Home & Decor",
+    rating: 4.7,
+    reviews: 837,
+    soldCount: "5,000+ sold on AliExpress",
+    affiliateLink: "https://s.click.aliexpress.com/e/_c354MfrH",
     affiliateId: "aliexpress",
-    productId: "smart-fitness-band",
+    productId: "galaxy-star-projector",
     features: [
-      "Heart rate monitoring 24/7",
-      "Blood oxygen SpO2 tracking",
-      "ECG health monitoring",
-      "188 sport activity modes",
-      "20-30 day battery life",
-      "IP68 waterproof design",
-      "Call & message notifications",
-      "Android & iOS compatible"
+      "Astronaut design with 8 nebula + starry modes",
+      "16 million colors — 18 lighting modes",
+      "360° adjustable projection head",
+      "Remote control + auto-off timer",
+      "Optional built-in Bluetooth speaker",
+      "USB powered — plug & play",
+      "Covers ceilings, walls & whole rooms",
+      "Perfect gift for kids, teens & adults"
     ],
     benefits: [
-      "Perfect graduation gift 2026",
-      "Replaces $200+ fitness trackers",
-      "Stylish & affordable",
-      "Ships fast to USA, UK & Canada"
+      "The #1 cozy-bedroom aesthetic of 2026",
+      "Viral on Pinterest & TikTok",
+      "Instant mood + ambiance in any room",
+      "Ships FREE to USA, UK, Canada & worldwide"
     ],
-    targetAudience: "Health-conscious adults · Fitness lovers · Tech enthusiasts · Graduates | USA · UK · Germany · Brazil · Korea · Canada",
+    targetAudience: "Gen Z & Millennials · Kids · Gamers · Cozy-room lovers | USA · UK · Canada · Australia · Worldwide",
     images: [
-      "/images/BAND-5.jpg",
-      "/images/BAND-4.jpg",
+      "/images/GALAXY-1.jpg",
+      "/images/GALAXY-2.jpg",
     ],
-    fallback: "/images/BAND-5.jpg",
-    accent: "#8b5cf6",
+    fallback: "/images/GALAXY-1.jpg",
+    accent: "#7c3aed",
     accentLight: "#f5f3ff",
-    description: "Most people walk through life completely blind to what's happening inside their body — until something goes wrong. Heart rate spikes. Blood oxygen drops. Sleep quality tanking. This LIGE Smart Fitness Band tracks all of it in real-time: heart rate, blood oxygen (SpO2), ECG, stress levels, sleep stages, and 188 sport modes. 20–30 day battery. Waterproof. Works with any Android or iOS phone. In USA, Germany, UK, Brazil & Korea, health-conscious people wear this every day — not as a gadget, but as a daily health guardian. Know your body. Before your body has to tell you the hard way."
+    description: "Your bedroom shouldn't feel boring. In 10 seconds, this astronaut galaxy projector turns any ceiling into a swirling nebula of stars — 8 galaxy modes, 16 million colors, and 18 lighting effects you control with a remote. Set the timer and drift off under the cosmos, or pair it with the built-in Bluetooth speaker for the ultimate cozy movie-night or party vibe. It's the #1 cozy-bedroom aesthetic of 2026 — going viral across Pinterest & TikTok — and it makes an unforgettable gift for kids, teens, gamers and dreamers alike. Over 5,000 sold with a 4.7-star rating. Free shipping to USA, UK, Canada & beyond. Bring the galaxy home tonight."
   },
   {
     id: 8,
@@ -328,7 +328,7 @@ export const products = [
     rating: 4.9,
     reviews: 8000,
     soldCount: "Popular on AliExpress",
-    affiliateLink: "https://s.click.aliexpress.com/e/_c3V22X8r",
+    affiliateLink: "https://s.click.aliexpress.com/e/_c3U5WBi7",
     affiliateId: "aliexpress",
     productId: "aroma-diffuser",
     features: [
@@ -412,7 +412,7 @@ export const products = [
     rating: 4.5,
     reviews: 5000,
     soldCount: "Popular on AliExpress",
-    affiliateLink: "https://s.click.aliexpress.com/e/_c3Cir231",
+    affiliateLink: "https://s.click.aliexpress.com/e/_c33wm9ET",
     affiliateId: "aliexpress",
     productId: "mini-projector",
     features: [
@@ -576,38 +576,38 @@ export const products = [
   },
   {
     id: 17,
-    name: "EMS Microcurrent Face Roller",
-    shortName: "EMS Face Roller",
-    tagline: "$300 Salon Skin Tightening — At Home — For Under $15",
-    price: "$12 – $25",
+    name: "7-Color LED + EMS Face & Neck Lifting Device",
+    shortName: "LED + EMS Face Device",
+    tagline: "Salon Skin-Lifting at Home — LED + EMS + Heat",
+    price: "$11 – $25",
     priceNote: "1 piece | USB rechargeable | Free shipping",
     badge: "💆 Beauty Tech 2026",
     badgeColor: "emerald",
     emoji: "💆",
     category: "Skincare & Beauty Devices",
     rating: 4.9,
-    reviews: 700,
-    soldCount: "Popular on AliExpress",
-    affiliateLink: "https://s.click.aliexpress.com/e/_c4aIv3rR",
+    reviews: 2283,
+    soldCount: "10,000+ sold on AliExpress",
+    affiliateLink: "https://s.click.aliexpress.com/e/_c3qiqhlZ",
     affiliateId: "aliexpress",
     productId: "ems-face-roller",
     features: [
-      "EMS microcurrent technology — clinically proven",
-      "3 adjustable intensity levels",
-      "Tones & lifts facial muscles",
-      "Reduces puffiness & fine lines",
-      "Defines jawline & cheekbones",
-      "USB rechargeable — 2-hour charge lasts weeks",
-      "Safe for all skin types",
-      "Auto shut-off after 10 minutes"
+      "7-color LED light therapy (red, blue & more)",
+      "EMS microcurrent muscle stimulation",
+      "Warm thermal massage for better absorption",
+      "7 modes + 3 adjustable intensity levels",
+      "Lifts & tightens face AND neck",
+      "Reduces wrinkles, puffiness & sagging",
+      "USB rechargeable — fully cordless",
+      "Ships fast from US warehouse"
     ],
     benefits: [
-      "Same tech as $300 salon microcurrent facials",
-      "4.9 stars — 700+ verified happy customers",
-      "Results visible in 2 weeks of daily use",
+      "3-in-1: LED + EMS + Heat in one device",
+      "4.9 stars — 2,283+ verified reviews",
+      "10,000+ sold — proven best-seller",
       "Ships FREE to USA, UK, Canada & worldwide"
     ],
-    targetAudience: "Women 25–55 | Skincare lovers · Anti-aging seekers · Beauty tech fans | USA · UK · Canada · Germany · Worldwide",
+    targetAudience: "Women 25–55 | Skincare lovers · Anti-aging seekers · Beauty tech fans | USA · UK · Canada · Australia · Worldwide",
     images: [
       "/images/EMS-ROLLER-1.jpg",
       "/images/EMS-ROLLER-2.jpg",
@@ -618,7 +618,7 @@ export const products = [
     fallback: "/images/EMS-ROLLER-1.jpg",
     accent: "#10b981",
     accentLight: "#ecfdf5",
-    description: "You've noticed it. The slight softening around the jaw. The puffiness that won't go away. The fine lines that keep showing up no matter how much you spend on skincare. Dermatologists use microcurrent technology in $300 sessions because it works. It stimulates facial muscles, lifts and tones, reduces puffiness, and triggers collagen production. This EMS Microcurrent Face Roller delivers that exact technology in a USB-rechargeable device that fits in your hand. 10 minutes a day. 3 intensity levels. Works on all skin types. 700+ women across USA, UK & Canada swear by it — many saying they've noticed results in under 2 weeks. Your jawline. Your cheekbones. Your confidence. Starting at under $15. The question is: what are you waiting for?"
+    description: "That softening jawline. The neck lines creeping in. The puffiness no cream can fix. This 3-in-1 device brings the salon home — 7-color LED light therapy, EMS microcurrent muscle stimulation, and warm thermal massage — for BOTH your face and neck. 7 modes, 3 intensity levels, fully cordless and USB-rechargeable. Just 10 minutes a day lifts, tones and smooths. Over 10,000 sold with a 4.9-star rating from 2,283+ reviewers across USA, UK & Canada. Salon-level skin-lifting for the price of a single facial. Your jawline, your neck, your glow — starting tonight."
   },
   {
     id: 18,
@@ -680,7 +680,7 @@ export const products = [
     rating: 4.9,
     reviews: 278,
     soldCount: "Popular on AliExpress",
-    affiliateLink: "https://s.click.aliexpress.com/e/_c4TMPT0D",
+    affiliateLink: "https://s.click.aliexpress.com/e/_c3Fekib1",
     affiliateId: "aliexpress",
     productId: "diamond-french-nails",
     features: [
@@ -1210,4 +1210,4 @@ export const archivedProducts = [
 ]
 
 // Inferred from the source data so the type never drifts (FR-019).
-export type Product = (typeof products)[number]
+export type Product = (typeof pro

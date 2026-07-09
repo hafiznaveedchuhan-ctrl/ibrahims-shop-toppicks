@@ -22,7 +22,7 @@ const PRODUCT_COLORS: Record<string, string> = {
   fathers_gift_set:     '#F59E0B',
   neck_massager:        '#0891B2',
   ice_roller:           '#2563EB',
-  fitness_band:         '#7C3AED',
+  galaxy_projector:     '#7C3AED',
   led_strip:            '#DC2626',
   aroma_diffuser:       '#EA580C',
   tumbler:              '#0891B2',
@@ -50,7 +50,7 @@ const PRODUCT_LABELS: Record<string, string> = {
   fathers_gift_set:     '🎁 Father\'s Day Gift Set',
   neck_massager:        '💆 Neck Massager',
   ice_roller:           '❄️ Ice Roller & Gua Sha',
-  fitness_band:         '⌚ Smart Fitness Band',
+  galaxy_projector:     '🌌 Galaxy Star Projector',
   led_strip:            '🌈 RGB LED Strip Lights',
   aroma_diffuser:       '🕯️ Aroma Diffuser',
   tumbler:              '🥤 Insulated Tumbler',
@@ -60,7 +60,7 @@ const PRODUCT_LABELS: Record<string, string> = {
   balloon_garland:      '🎈 Balloon Garland Kit',
   holographic_bag:      '🌈 Holographic Travel Bag',
   essential_oil:        '🌸 Essential Oil Kit',
-  ems_roller:           '💆 EMS Face Roller',
+  ems_roller:           '💆 LED + EMS Face Device',
   gothic_eyeshadow:     '🖤 Gothic Eyeshadow',
   diamond_nails:        '💅 Diamond French Nails',
   pinterest_profit:     '📌 Pinterest to Profit System',
@@ -77,7 +77,7 @@ const PRODUCT_ROUTES: Record<string, string> = {
   fathers_gift_set:     '/products/fathers-day-gift',
   neck_massager:        '/products/neck-massager',
   ice_roller:           '/products/ice-roller-gua-sha',
-  fitness_band:         '/products/smart-fitness-band',
+  galaxy_projector:     '/products/galaxy-star-projector',
   led_strip:            '/products/rgb-led-strip-lights',
   aroma_diffuser:       '/products/aroma-diffuser',
   tumbler:              '/products/insulated-tumbler',
@@ -377,6 +377,4 @@ export default function ChatWidget() {
           </div>
         </div>
       )}
-    </>
-  )
-}
+ 
