@@ -42,6 +42,7 @@ export default function Navbar() {
     ['Reviews', '/reviews'],
     ['Blog', '/blog'],
     ['Shopify Studio', '/shopify-studio'],
+    ['Ecosystem', '/ecosystem'],
     ['About', '/about'],
     ['Contact', '/contact'],
   ]
@@ -56,6 +57,7 @@ export default function Navbar() {
     ['Lookbook', '/lookbook'],
     ['Reviews', '/reviews'],
     ['Shopify Studio', '/shopify-studio'],
+    ['Ecosystem', '/ecosystem'],
     ['About', '/about'],
   ]
 
