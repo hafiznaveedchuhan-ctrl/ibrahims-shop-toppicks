@@ -1,0 +1,146 @@
+// Etsy showcase catalog — instant-download printables & trackers.
+// Products go live on Etsy soon; per-item links are added once each listing is published.
+// Strategy: hyper-niche, high-demand + low-competition (see ADR 0008).
+
+export const ETSY_SHOP = 'https://www.etsy.com/shop/Ibrahimtoppicks'
+
+export type EtsyItem = {
+  id: number
+  name: string
+  tagline: string
+  description: string
+  price: string
+  category: 'Health Trackers' | 'Pet Trackers' | 'Finance Trackers' | 'Planners & Journals' | 'Printables & Templates'
+  icon: string          // lucide icon name (mapped in EtsyClient)
+  accent: string        // hex
+  badge?: string
+  link?: string         // added when the Etsy listing is live; empty = "Coming soon"
+}
+
+export const etsyItems: EtsyItem[] = [
+  // ---------- HEALTH TRACKERS (winning: high demand, low competition) ----------
+  {
+    id: 1, category: 'Health Trackers', icon: 'Pill', accent: '#e11d48', badge: 'Top Pick',
+    name: 'Migraine & Headache Tracker',
+    tagline: 'Finally see what triggers your migraines',
+    description: 'A printable migraine diary to log attacks, triggers, foods, sleep, weather, medication and relief — so you (and your doctor) can spot the pattern and take back control.',
+    price: '$8 – $12',
+  },
+  {
+    id: 2, category: 'Health Trackers', icon: 'HeartPulse', accent: '#db2777', badge: 'Top Pick',
+    name: 'PCOS Symptom & Meal Tracker',
+    tagline: 'Understand your body, one day at a time',
+    description: 'Track PCOS symptoms, cycle, mood, cravings and meals in one calm, low-stress layout. Built for women who want clarity, not overwhelm.',
+    price: '$9 – $14',
+  },
+  {
+    id: 3, category: 'Health Trackers', icon: 'Activity', accent: '#9333ea',
+    name: 'Chronic Illness Symptom Tracker',
+    tagline: 'For the days no one else understands',
+    description: 'A gentle daily symptom, pain and energy tracker for chronic illness (fibromyalgia, endometriosis, autoimmune). Log flares, meds and good days — bring real data to every appointment.',
+    price: '$9 – $14',
+  },
+  {
+    id: 4, category: 'Health Trackers', icon: 'Brain', accent: '#7c3aed',
+    name: 'ADHD Daily Focus Tracker',
+    tagline: 'Clear, low-stimulus, actually usable',
+    description: 'An ADHD-friendly daily tracker with simple layouts, priority focus, habit dots and a brain-dump space — designed for neurodivergent minds, not against them.',
+    price: '$8 – $12',
+  },
+  {
+    id: 5, category: 'Health Trackers', icon: 'Sparkles', accent: '#0d9488',
+    name: 'Recovery & Sobriety Tracker',
+    tagline: 'Celebrate every single day',
+    description: 'An affirming sobriety & recovery tracker with milestone counter, trigger log, gratitude and journaling — supportive language, works with AA, SMART & personal programs.',
+    price: '$8 – $12',
+  },
+  // ---------- PET TRACKERS (big underserved gap) ----------
+  {
+    id: 6, category: 'Pet Trackers', icon: 'Dog', accent: '#b45309', badge: 'Rare Find',
+    name: 'Senior Dog Health Log',
+    tagline: 'Peace of mind for large-breed seniors',
+    description: 'A caring health log for senior dogs — vet visits, meds, weight, mobility, appetite and daily notes. Built for the worried pet parent who wants nothing missed.',
+    price: '$8 – $12',
+  },
+  {
+    id: 7, category: 'Pet Trackers', icon: 'PawPrint', accent: '#ca8a04',
+    name: 'New Puppy Schedule & Tracker',
+    tagline: 'Survive the first weeks, calmly',
+    description: 'Feeding, potty, training, vaccines and sleep — all in one printable puppy planner made for busy working owners bringing home a new pup.',
+    price: '$7 – $10',
+  },
+  {
+    id: 8, category: 'Pet Trackers', icon: 'Cat', accent: '#d97706',
+    name: 'Pet Weight & Vet Visit Tracker',
+    tagline: 'For cats, dogs & the small ones too',
+    description: 'A simple functional tracker for weight, feeding, vet visits and medication — including small pets (guinea pigs, rabbits) that almost no one makes trackers for.',
+    price: '$6 – $9',
+  },
+  // ---------- FINANCE TRACKERS (niche beats generic) ----------
+  {
+    id: 9, category: 'Finance Trackers', icon: 'Wallet', accent: '#047857',
+    name: 'Freelancer Budget & Tax Tracker',
+    tagline: 'Made for irregular income',
+    description: 'Track freelance income, expenses, set-aside tax and monthly profit — built for freelancers and self-employed creators, not 9-to-5 budgets.',
+    price: '$9 – $14',
+  },
+  {
+    id: 10, category: 'Finance Trackers', icon: 'PiggyBank', accent: '#059669',
+    name: 'Debt Payoff & Savings Tracker',
+    tagline: 'Watch the numbers actually move',
+    description: 'Visual debt-payoff and sinking-funds tracker with progress charts that keep you motivated month after month until you are free.',
+    price: '$7 – $12',
+  },
+  // ---------- PLANNERS & JOURNALS ----------
+  {
+    id: 11, category: 'Planners & Journals', icon: 'CalendarCheck', accent: '#ec4899', badge: 'Best Seller',
+    name: '30-Day Fat Loss Planner for Busy Women',
+    tagline: 'Lose fat without the gym or starving',
+    description: 'A complete 30-day system — workout guide, 7-day meal plan, progress tracker, mindset journal and quick recipes. Built for real life and busy moms.',
+    price: '$9 – $15',
+  },
+  {
+    id: 12, category: 'Planners & Journals', icon: 'ClipboardList', accent: '#8b5cf6',
+    name: 'Wellness & Self-Care Journal',
+    tagline: 'Small habits, real change',
+    description: 'A guided printable wellness journal — mood, water, sleep, gratitude and self-care prompts — for anyone building a calmer, healthier routine.',
+    price: '$7 – $12',
+  },
+  // ---------- PRINTABLES & TEMPLATES ----------
+  {
+    id: 13, category: 'Printables & Templates', icon: 'Palette', accent: '#0ea5e9',
+    name: 'Printable Wall Art Sets',
+    tagline: 'Instant aesthetic for any room',
+    description: 'Curated printable wall-art sets in one cohesive aesthetic (boho, neutral, minimalist) — download, print and transform a space in minutes.',
+    price: '$8 – $15',
+  },
+  {
+    id: 14, category: 'Printables & Templates', icon: 'LayoutTemplate', accent: '#6366f1',
+    name: 'Canva Social Media Templates',
+    tagline: 'Pro graphics without a designer',
+    description: 'Editable Canva template packs for Instagram, Pinterest and small business — for coaches and creators who want a polished, consistent brand fast.',
+    price: '$12 – $25',
+  },
+  {
+    id: 15, category: 'Printables & Templates', icon: 'PartyPopper', accent: '#f59e0b',
+    name: 'Themed Party Printables',
+    tagline: 'A whole party in one download',
+    description: 'Complete printable party kits by theme — banners, cupcake toppers, tags and signs. Every birthday, baby shower and event is a new buyer.',
+    price: '$8 – $15',
+  },
+  {
+    id: 16, category: 'Printables & Templates', icon: 'Sticker', accent: '#14b8a6',
+    name: 'Digital Planner Stickers',
+    tagline: 'The little touch that sells on repeat',
+    description: 'Themed digital & printable planner sticker sheets — cute, functional and endlessly collectible. Low price, high volume, loyal repeat buyers.',
+    price: '$4 – $8',
+  },
+]
+
+export const ETSY_CATEGORIES = [
+  'Health Trackers',
+  'Pet Trackers',
+  'Finance Trackers',
+  'Planners & Journals',
+  'Printables & Templates',
+] as const
