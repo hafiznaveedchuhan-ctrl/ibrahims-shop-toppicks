@@ -8,6 +8,7 @@ import { accessibleText } from '@/lib/colors'
 import { track } from '@/lib/analytics'
 import NewsletterSignup from '@/components/NewsletterSignup'
 import StudioPromo from '@/components/StudioPromo'
+import EtsyPromo from '@/components/EtsyPromo'
 
 export default function Home() {
   return (
@@ -193,6 +194,9 @@ export default function Home() {
 
       {/* ── SHOPIFY STUDIO (own services) ── */}
       <StudioPromo />
+
+      {/* ── ETSY SHOP (digital printables & trackers) ── */}
+      <EtsyPromo />
 
       <section className="py-16 px-6">
         <NewsletterSignup />
