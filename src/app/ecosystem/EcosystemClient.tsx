@@ -64,11 +64,13 @@ export default function EcosystemClient() {
       {/* Video */}
       <section className="px-6 pb-14">
         <div className="max-w-4xl mx-auto">
-          <div className="rounded-3xl overflow-hidden shadow-xl border border-slate-100 bg-black">
-            <video controls preload="metadata" poster="/media/ibrahim-overview-poster.jpg" className="w-full h-auto block">
-              <source src="/media/ibrahim-overview.mp4" type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
+          <div className="relative w-full rounded-3xl overflow-hidden shadow-xl border border-slate-100 bg-black" style={{ paddingTop: '56.25%' }}>
+            <iframe className="absolute inset-0 w-full h-full"
+              src="https://www.youtube.com/embed/XN6GvgKmZcA"
+              title="What is Ibrahim's Shop? - Overview"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen />
           </div>
           <p className="text-center text-sm text-slate-500 mt-3 inline-flex items-center gap-1.5 justify-center w-full">
             <Play className="w-4 h-4 text-purple-600" /> A quick overview of the Ibrahim’s Shop ecosystem
