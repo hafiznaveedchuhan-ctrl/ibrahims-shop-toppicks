@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ShieldCheck, Globe2, Star, Truck, HeartPulse, Sparkles, Tv, Gem, TrendingUp, Store, Download, FileText, ArrowRight, Check, Play } from 'lucide-react'
+import { ShieldCheck, Globe2, Star, Truck, HeartPulse, Sparkles, Tv, Gem, TrendingUp, Store, Download, FileText, ArrowRight, Check, Play, BookOpen } from 'lucide-react'
 
 const pillars = [
   {
@@ -68,7 +68,7 @@ export default function EcosystemClient() {
           <p className="text-center text-slate-500 mb-6 max-w-xl mx-auto">A quick tour of the whole Ibrahim’s Shop ecosystem — products, digital tools &amp; services.</p>
           <div className="relative w-full rounded-3xl overflow-hidden shadow-xl border border-slate-100 bg-black" style={{ paddingTop: '56.25%' }}>
             <iframe className="absolute inset-0 w-full h-full"
-              src="https://www.youtube.com/embed/XN6GvgKmZcA"
+              src="https://www.youtube.com/embed/LxhtF0HfrbY"
               title="What is Ibrahim's Shop? - Overview"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerPolicy="strict-origin-when-cross-origin"
@@ -137,7 +137,7 @@ export default function EcosystemClient() {
       <section className="px-6 pb-16">
         <div className="max-w-5xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-extrabold text-center text-slate-900 mb-8">Explore more</h2>
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <a href="/media/ibrahim-2026-ecosystem.pdf" target="_blank" rel="noopener noreferrer"
               className="group bg-white rounded-2xl p-6 border border-slate-100 shadow-sm flex items-center gap-4 transition-all hover:-translate-y-1 hover:shadow-lg">
               <span className="inline-flex w-12 h-12 rounded-xl items-center justify-center shrink-0" style={{ background: 'rgba(124,58,237,0.1)' }}>
@@ -159,6 +159,17 @@ export default function EcosystemClient() {
                 <p className="text-sm text-slate-500">Why Your Living Room Is the New Luxury Spa — 5 Trends of 2026.</p>
               </div>
               <ArrowRight className="w-5 h-5 text-slate-400 group-hover:text-pink-600 transition-colors" />
+            </a>
+            <a href="/media/ibrahim-2026-lookbook.pdf" target="_blank" rel="noopener noreferrer"
+              className="group bg-white rounded-2xl p-6 border border-slate-100 shadow-sm flex items-center gap-4 transition-all hover:-translate-y-1 hover:shadow-lg">
+              <span className="inline-flex w-12 h-12 rounded-xl items-center justify-center shrink-0" style={{ background: 'rgba(245,158,11,0.12)' }}>
+                <BookOpen className="w-6 h-6 text-amber-600" />
+              </span>
+              <div className="flex-1">
+                <h3 className="font-bold text-slate-900">2026 Lookbook</h3>
+                <p className="text-sm text-slate-500">The full visual product lookbook (PDF).</p>
+              </div>
+              <ArrowRight className="w-5 h-5 text-slate-400 group-hover:text-amber-600 transition-colors" />
             </a>
           </div>
         </div>
