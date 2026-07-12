@@ -3,7 +3,15 @@ import { useState } from 'react'
 import Link from 'next/link'
 import { ShoppingCart, Star, Shield, Zap, Download, ArrowRight, Check, Sparkles, Trophy, Users, Clock, Heart, TrendingUp, Lock, Gift } from 'lucide-react'
 
-const products = [
+type Product = {
+  id: number; emoji: string; badge: string; name: string; shortName: string
+  tagline: string; hook: string; description: string; price: number; originalPrice: number
+  target: string; link: string; image: string; includes: string[]
+  accent: string; accentLight: string; gradient: string; glow: string
+  story?: string; rating?: number; reviews?: number; sold?: string; urgency?: string; isNew?: boolean
+}
+
+const products: Product[] = [
   {
     id: 1,
     emoji: '📌',
@@ -112,6 +120,33 @@ const products = [
     glow: 'rgba(236,72,153,0.3)',
     urgency: '2,100+ women already transformed',
   },
+  {
+    id: 5,
+    emoji: '🧠',
+    badge: '✨ New Launch',
+    name: 'Migraine & Headache Tracker',
+    shortName: 'Migraine Tracker',
+    tagline: 'Finally See What Triggers Your Migraines — and Take Back Control',
+    hook: "You can’t fix what you can’t see — this is how you finally spot your triggers.",
+    description: 'A complete 14-page printable migraine diary to log every attack, uncover your hidden triggers, and walk into your next doctor visit fully prepared. 4 sizes and 3 calming colours included — print unlimited copies, forever.',
+    price: 5, originalPrice: 9,
+    target: 'Anyone living with migraines or chronic headaches — worldwide',
+    link: 'https://naveedster65.gumroad.com/l/gozeg',
+    image: '/images/etsy/migraine-hero.jpg',
+    includes: [
+      'Daily Migraine Log with visual head diagram & 10 headache types',
+      'Trigger Pattern Finder — reveal your Top 3 triggers',
+      'Weekly, Monthly & full-Year overview pages',
+      'Food & Sleep tracker + Medication & Treatment log',
+      'Self-Care & Recovery page (affirmations + mood)',
+      'Doctor Visit Summary — walk into appointments prepared',
+      '4 sizes (US Letter, A4, A5, Half Letter) × 3 colours = 12 PDFs',
+    ],
+    accent: '#7C3AED', accentLight: '#F5F3FF',
+    gradient: 'linear-gradient(135deg, #6d5f9c, #c78fb0)',
+    glow: 'rgba(124,58,237,0.3)',
+    isNew: true,
+  },
 ]
 
 export default function DigitalStorePage() {
@@ -130,7 +165,7 @@ export default function DigitalStorePage() {
           <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full mb-8 text-sm font-semibold"
             style={{ background: 'rgba(124,58,237,0.2)', border: '1px solid rgba(124,58,237,0.4)', color: '#a78bfa' }}>
             <Sparkles className="w-4 h-4" />
-            4 AI-Powered Digital Products — Instant Download Worldwide
+            5 Instant-Download Digital Products — Worldwide
             <Sparkles className="w-4 h-4" />
           </div>
 
@@ -145,7 +180,7 @@ export default function DigitalStorePage() {
             They have a <strong style={{ color: '#e2e8f0' }}>system.</strong> Not talent. Not luck. Not connections.<br />
             Just a proven, step-by-step system they follow every single day.
           </p>
-          <p className="text-lg mb-10" style={{ color: '#64748b' }}>These 4 digital products ARE those systems.</p>
+          <p className="text-lg mb-10" style={{ color: '#64748b' }}>Instant-download systems &amp; trackers — made once, yours forever.</p>
 
           <div className="flex flex-wrap justify-center gap-6 mb-4">
             {[
@@ -245,9 +280,16 @@ function ProductCard({ product: p, reverse }: { product: (typeof products)[numbe
         </div>
 
         {/* Urgency */}
-        <div className="mt-4 text-center text-sm font-semibold animate-pulse" style={{ color: p.accent }}>
-          ⚡ {p.urgency}
-        </div>
+        {p.urgency && (
+          <div className="mt-4 text-center text-sm font-semibold animate-pulse" style={{ color: p.accent }}>
+            ⚡ {p.urgency}
+          </div>
+        )}
+        {p.isNew && !p.urgency && (
+          <div className="mt-4 text-center text-sm font-semibold" style={{ color: p.accent }}>
+            ✨ Just launched — be among the first
+          </div>
+        )}
       </div>
 
       {/* CONTENT SIDE */}
@@ -273,6 +315,7 @@ function ProductCard({ product: p, reverse }: { product: (typeof products)[numbe
         </div>
 
         {/* Story */}
+        {p.story && (
         <div className="mb-5 p-4 rounded-2xl" style={{ background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.08)' }}>
           <div className="flex items-center gap-2 mb-2">
             <Heart className="w-4 h-4" style={{ color: p.accent }} />
@@ -280,6 +323,7 @@ function ProductCard({ product: p, reverse }: { product: (typeof products)[numbe
           </div>
           <p className="text-sm leading-relaxed" style={{ color: '#94a3b8' }}>{p.story}</p>
         </div>
+        )}
 
         {/* What's included */}
         <div className="mb-6">
@@ -298,14 +342,20 @@ function ProductCard({ product: p, reverse }: { product: (typeof products)[numbe
         </div>
 
         {/* Rating */}
+        {p.rating != null ? (
         <div className="flex items-center gap-3 mb-6">
           <div className="flex gap-0.5">
             {[1,2,3,4,5].map(s => <Star key={s} className="w-4 h-4 fill-amber-400 text-amber-400" />)}
           </div>
           <span className="font-bold text-white">{p.rating}</span>
-          <span style={{ color: '#64748b' }}>({p.reviews.toLocaleString()} reviews)</span>
+          <span style={{ color: '#64748b' }}>({(p.reviews ?? 0).toLocaleString()} reviews)</span>
           <span className="font-semibold" style={{ color: p.accent }}>• {p.sold} sold</span>
         </div>
+        ) : (
+        <div className="flex items-center gap-3 mb-6 text-sm font-semibold" style={{ color: p.accent }}>
+          <Sparkles className="w-4 h-4" /> New — instant download, print unlimited forever
+        </div>
+        )}
 
         {/* Price + CTA */}
         <div className="flex items-center gap-4 mb-4">
