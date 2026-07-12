@@ -93,7 +93,7 @@ export const services: Service[] = [
     description:
       'Custom Liquid sections, UI tweaks, and pixel-perfect design changes on any Shopify theme — free or premium.',
     features: ['Custom Liquid section development', 'Homepage & landing page design', 'Mobile-responsive adjustments', 'Speed & performance optimization'],
-    priceFrom: 149,
+    priceFrom: 35,
     eta: '~5 days',
     accent: '#f59e0b',
   },
@@ -189,8 +189,8 @@ export type PricingTier = {
 export const pricingTiers: PricingTier[] = [
   {
     name: 'Starter',
-    price: '$199',
-    summary: '7 days · 1 revision · Email only',
+    price: '$35',
+    summary: '3 days · 2 revisions · full store setup',
     accent: '#7c3aed',
     features: [
       'Free Shopify theme (Dawn / Refresh)',
@@ -203,8 +203,8 @@ export const pricingTiers: PricingTier[] = [
   },
   {
     name: 'Standard',
-    price: '$499',
-    summary: '10 days · 3 revisions · 1 month post-launch',
+    price: '$99',
+    summary: '5 days · 3 revisions · payments + SEO',
     popular: true,
     accent: '#e11d48',
     features: [
@@ -219,8 +219,8 @@ export const pricingTiers: PricingTier[] = [
   },
   {
     name: 'Premium',
-    price: '$999+',
-    summary: '14–21 days · 5 revisions · 30 days priority',
+    price: '$199',
+    summary: '7 days · unlimited revisions · 30-day support',
     accent: '#f59e0b',
     features: [
       'Headless (Next.js) or full custom theme',

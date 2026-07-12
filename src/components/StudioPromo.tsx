@@ -21,7 +21,7 @@ export default function StudioPromo() {
               </span>
               <h2 className="font-playfair text-2xl md:text-3xl font-bold text-white leading-snug">Shopify Studio — I Build Stores That Sell</h2>
               <p className="font-outfit text-sm md:text-base mt-2 max-w-xl" style={{ color: '#cbd5e1' }}>
-                Official Shopify Partner. COD/dropshipping, WooCommerce migration, headless Next.js & Claude-powered AI features — from $149.
+                Official Shopify Partner. COD/dropshipping, WooCommerce migration, headless Next.js & Claude-powered AI features — from $35.
               </p>
             </div>
             <div className="flex flex-col gap-3 w-full md:w-auto">
