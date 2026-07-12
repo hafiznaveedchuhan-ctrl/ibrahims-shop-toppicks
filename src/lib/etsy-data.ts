@@ -20,11 +20,12 @@ export type EtsyItem = {
 export const etsyItems: EtsyItem[] = [
   // ---------- HEALTH TRACKERS (winning: high demand, low competition) ----------
   {
-    id: 1, category: 'Health Trackers', icon: 'Pill', accent: '#e11d48', badge: 'Top Pick',
+    id: 1, category: 'Health Trackers', icon: 'Pill', accent: '#e11d48', badge: 'Now Live',
     name: 'Migraine & Headache Tracker',
     tagline: 'Finally see what triggers your migraines',
     description: 'A printable migraine diary to log attacks, triggers, foods, sleep, weather, medication and relief — so you (and your doctor) can spot the pattern and take back control.',
-    price: '$8 – $12',
+    price: '$3.99',
+    link: 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache',
   },
   {
     id: 2, category: 'Health Trackers', icon: 'HeartPulse', accent: '#db2777', badge: 'Top Pick',

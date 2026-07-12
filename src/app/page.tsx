@@ -32,10 +32,10 @@ export default function Home() {
             <span style={{color:'#0f172a'}}>That Actually Change Your Life</span>
           </h1>
 
-          <p className="text-xl mb-4 max-w-3xl mx-auto" style={{color:'#475569'}}>
+          <p className="text-lg sm:text-xl mb-4 max-w-3xl mx-auto" style={{color:'#475569'}}>
             Stop scrolling. Start living better. Every product here solves a real problem — backed by thousands of verified buyers from
           </p>
-          <p className="text-lg font-bold mb-10" style={{color:'#0f172a'}}>
+          <p className="text-base sm:text-lg font-bold mb-10" style={{color:'#0f172a'}}>
             🇺🇸 USA · 🇬🇧 UK · 🇩🇪 Germany · 🇧🇷 Brazil · 🇰🇷 Korea · 🇨🇦 Canada · 🌍 All Over the World
           </p>
 
@@ -78,7 +78,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <span className="section-label">🔥 Trending Worldwide 2026</span>
-            <h2 className="text-4xl font-bold mt-4 mb-4" style={{color:'#0f172a'}}>Products — Real Problems. Real Solutions.</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-4 mb-4" style={{color:'#0f172a'}}>Products — Real Problems. Real Solutions.</h2>
             <p style={{color:'#64748b'}}>Every product is handpicked for buyers in USA · UK · Germany · Brazil · Korea · Canada · France · Italy · Australia & 🌍 All Over the World</p>
           </div>
 
@@ -104,7 +104,7 @@ export default function Home() {
       {/* ── WHY TRUST US ── */}
       <section className="py-14 px-6" style={{background:'linear-gradient(135deg,#7c3aed,#f43f5e)'}}>
         <div className="max-w-5xl mx-auto text-center text-white">
-          <h2 className="text-3xl font-bold mb-10">Why Shoppers Choose IBRAHIM’S SHOP</h2>
+          <h2 className="text-2xl sm:text-3xl font-bold mb-10">Why Shoppers Choose IBRAHIM’S SHOP</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
             {[
               {icon:<Shield className="w-8 h-8"/>, title:"AliExpress Buyer Protection", desc:"Money-back guarantee on every order. 100% secure checkout. No risk."},
@@ -135,7 +135,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto">
           <div className="text-center mb-12">
             <span className="section-label">🛡️ Shop With Confidence</span>
-            <h2 className="text-4xl font-bold mt-4" style={{color:'#0f172a'}}>Why Buyers Trust These Picks</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mt-4" style={{color:'#0f172a'}}>Why Buyers Trust These Picks</h2>
             <p className="mt-2" style={{color:'#64748b'}}>Every product links to its AliExpress listing — read thousands of real verified buyer reviews & live ratings before you buy.</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -203,10 +203,10 @@ export default function Home() {
       </section>
 
       {/* ── FINAL CTA ── */}
-      <section className="py-20 px-6 text-center" style={{background:'linear-gradient(135deg,#0f172a,#1e1b4b)'}}>
+      <section className="py-16 sm:py-20 px-6 text-center" style={{background:'linear-gradient(135deg,#0f172a,#1e1b4b)'}}>
         <div className="max-w-3xl mx-auto">
           <span className="text-4xl mb-4 block">🛒</span>
-          <h2 className="text-4xl font-bold text-white mb-4">Ready to Change Your Life?</h2>
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">Ready to Change Your Life?</h2>
           <p className="text-lg mb-2" style={{color:'#94a3b8'}}>premium products. Verified suppliers. Ships free worldwide.</p>
           <p className="text-sm mb-8" style={{color:'#cbd5e1'}}>Curated for shoppers across USA, UK, Germany, Brazil & Korea</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

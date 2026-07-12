@@ -1,14 +1,112 @@
 'use client'
 import { useState } from 'react'
 import * as Lucide from 'lucide-react'
-import { ArrowRight, Download, Star, Check, Clock, Store } from 'lucide-react'
+import { ArrowRight, Download, Star, Check, Clock, Store, Play, Layers, Palette, FileText } from 'lucide-react'
 import { etsyItems, ETSY_CATEGORIES, ETSY_SHOP } from '@/lib/etsy-data'
 
 const ETSY_ORANGE = '#F1641E'
+const MIGRAINE_LINK = 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache'
 
 function Icon({ name, color }: { name: string; color: string }) {
   const Cmp = (Lucide as Record<string, any>)[name] ?? Lucide.Sparkles
   return <Cmp className="w-6 h-6" style={{ color }} strokeWidth={2} />
+}
+
+/* ---- Featured live product: Migraine Tracker ---- */
+const MEDIA: { type: 'video' | 'image'; src: string; poster?: string; label: string }[] = [
+  { type: 'video', src: '/media/migraine-tracker-preview.mp4', poster: '/media/migraine-preview-poster.jpg', label: 'Video' },
+  { type: 'image', src: '/images/etsy/migraine-hero.jpg', label: 'Cover' },
+  { type: 'image', src: '/images/etsy/migraine-inside.jpg', label: "What's inside" },
+  { type: 'image', src: '/images/etsy/migraine-sizes.jpg', label: 'Sizes' },
+  { type: 'image', src: '/images/etsy/migraine-colours.jpg', label: 'Colours' },
+  { type: 'image', src: '/images/etsy/migraine-lifestyle.jpg', label: 'In use' },
+]
+
+function FeaturedMigraine() {
+  const [active, setActive] = useState(0)
+  const cur = MEDIA[active]
+  return (
+    <section className="px-4 sm:px-6 pb-10">
+      <div className="max-w-6xl mx-auto">
+        <div className="rounded-3xl overflow-hidden border shadow-lg bg-white"
+          style={{ borderColor: 'rgba(241,100,30,0.18)' }}>
+          <div className="grid md:grid-cols-2">
+            {/* Gallery */}
+            <div className="p-4 sm:p-7" style={{ background: '#fff7f2' }}>
+              <div className="relative w-full rounded-2xl overflow-hidden border bg-white"
+                style={{ borderColor: 'rgba(241,100,30,0.15)', aspectRatio: '1 / 1' }}>
+                {cur.type === 'video' ? (
+                  <video key={cur.src} className="absolute inset-0 w-full h-full object-cover"
+                    src={cur.src} poster={cur.poster} controls playsInline preload="none" />
+                ) : (
+                  <img src={cur.src} alt={`Migraine Tracker — ${cur.label}`}
+                    className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+                )}
+              </div>
+              <div className="flex gap-2 mt-3 overflow-x-auto pb-1">
+                {MEDIA.map((m, i) => (
+                  <button key={m.src} onClick={() => setActive(i)}
+                    aria-label={m.label}
+                    className="relative shrink-0 w-16 h-16 rounded-xl overflow-hidden border-2 transition-all"
+                    style={{ borderColor: active === i ? ETSY_ORANGE : 'rgba(0,0,0,0.08)' }}>
+                    <img src={m.type === 'video' ? (m.poster as string) : m.src} alt={m.label}
+                      className="w-full h-full object-cover" loading="lazy" />
+                    {m.type === 'video' && (
+                      <span className="absolute inset-0 flex items-center justify-center bg-black/25">
+                        <Play className="w-5 h-5 text-white" fill="white" />
+                      </span>
+                    )}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Details */}
+            <div className="p-6 sm:p-9 flex flex-col justify-center">
+              <span className="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full text-xs font-bold mb-4"
+                style={{ background: 'rgba(16,185,129,0.12)', color: '#059669', border: '1px solid rgba(16,185,129,0.3)' }}>
+                <span className="w-2 h-2 rounded-full" style={{ background: '#10b981' }} /> NEW · LIVE ON ETSY
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight mb-2">
+                Migraine &amp; Headache Tracker
+              </h2>
+              <p className="text-slate-600 mb-4 leading-relaxed">
+                A complete printable diary to log every attack, uncover your triggers, and walk into your
+                next doctor visit fully prepared.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-5">
+                {[[FileText, '14 Pages'], [Layers, '4 Sizes'], [Palette, '3 Colours'], [Download, 'Instant Download']].map(([Ic, t], i) => {
+                  const I = Ic as any
+                  return (
+                    <span key={i} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold"
+                      style={{ background: 'rgba(241,100,30,0.08)', color: '#b8461a', border: '1px solid rgba(241,100,30,0.2)' }}>
+                      <I className="w-3.5 h-3.5" /> {t as string}
+                    </span>
+                  )
+                })}
+              </div>
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 mb-6">
+                {['Daily & weekly logs', 'Monthly + yearly overview', 'Trigger Pattern Finder',
+                  'Food & sleep tracker', 'Doctor visit summary', 'Self-care & affirmations'].map(t => (
+                  <li key={t} className="flex items-start gap-2 text-sm text-slate-700">
+                    <Check className="w-4 h-4 mt-0.5 shrink-0" style={{ color: ETSY_ORANGE }} /> {t}
+                  </li>
+                ))}
+              </ul>
+              <div className="flex flex-wrap items-center gap-4">
+                <span className="text-3xl font-extrabold text-slate-900">$3.99</span>
+                <a href={MIGRAINE_LINK} target="_blank" rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white shadow-lg transition-transform hover:scale-105"
+                  style={{ background: ETSY_ORANGE }}>
+                  <Store className="w-5 h-5" /> Buy on Etsy <ArrowRight className="w-4 h-4" />
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
 }
 
 export default function EtsyClient() {
@@ -20,16 +118,16 @@ export default function EtsyClient() {
     <main className="min-h-screen" style={{ background: 'linear-gradient(180deg,#fff7f2 0%,#ffffff 40%)' }}>
 
       {/* Hero */}
-      <section className="pt-28 pb-12 px-6">
+      <section className="pt-28 pb-10 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto text-center">
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-5"
-            style={{ background: 'rgba(241,100,30,0.12)', color: ETSY_ORANGE, border: '1px solid rgba(241,100,30,0.3)' }}>
-            <Store className="w-4 h-4" /> Coming soon on Etsy
+            style={{ background: 'rgba(16,185,129,0.12)', color: '#059669', border: '1px solid rgba(16,185,129,0.3)' }}>
+            <Store className="w-4 h-4" /> Now live on Etsy
           </span>
-          <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4" style={{ color: '#1f1f1f' }}>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-4" style={{ color: '#1f1f1f' }}>
             Instant-Download <span style={{ color: ETSY_ORANGE }}>Printables &amp; Trackers</span>
           </h1>
-          <p className="text-lg text-slate-600 max-w-2xl mx-auto mb-7">
+          <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto mb-7">
             Beautifully simple digital downloads that solve real problems — health &amp; pet trackers,
             planners, printables and templates. Made once, yours forever, ready to print in minutes.
           </p>
@@ -48,8 +146,11 @@ export default function EtsyClient() {
         </div>
       </section>
 
+      {/* Featured live product */}
+      <FeaturedMigraine />
+
       {/* Category filter */}
-      <section className="px-6">
+      <section className="px-4 sm:px-6">
         <div className="max-w-6xl mx-auto flex flex-wrap justify-center gap-2.5 mb-10">
           {cats.map(c => (
             <button key={c} onClick={() => setActive(c)}
@@ -64,8 +165,8 @@ export default function EtsyClient() {
       </section>
 
       {/* Grid */}
-      <section className="px-6 pb-20">
-        <div className="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <section className="px-4 sm:px-6 pb-20">
+        <div className="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {shown.map(item => (
             <div key={item.id}
               className="group bg-white rounded-2xl p-6 flex flex-col border border-slate-100 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
@@ -106,12 +207,12 @@ export default function EtsyClient() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="px-6 pb-24">
-        <div className="max-w-3xl mx-auto text-center rounded-3xl p-10"
+      <section className="px-4 sm:px-6 pb-24">
+        <div className="max-w-3xl mx-auto text-center rounded-3xl p-8 sm:p-10"
           style={{ background: 'linear-gradient(135deg,#F1641E,#ff8a4c)' }}>
-          <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-3">Launching on Etsy soon</h2>
+          <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-3">More trackers dropping every week</h2>
           <p className="text-white/90 mb-6 max-w-xl mx-auto">
-            New trackers and printables drop every week. Follow along and be first to grab them the day they go live.
+            New trackers and printables drop regularly. Follow along and be first to grab them the day they go live.
           </p>
           <a href={ETSY_SHOP} target="_blank" rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-white px-6 py-3 rounded-xl font-bold shadow-lg transition-transform hover:scale-105"

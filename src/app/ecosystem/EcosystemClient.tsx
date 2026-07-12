@@ -64,6 +64,8 @@ export default function EcosystemClient() {
       {/* Video */}
       <section className="px-6 pb-14">
         <div className="max-w-4xl mx-auto">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-center text-slate-900 mb-2">Watch the full story</h2>
+          <p className="text-center text-slate-500 mb-6 max-w-xl mx-auto">A quick tour of the whole Ibrahim’s Shop ecosystem — products, digital tools &amp; services.</p>
           <div className="relative w-full rounded-3xl overflow-hidden shadow-xl border border-slate-100 bg-black" style={{ paddingTop: '56.25%' }}>
             <iframe className="absolute inset-0 w-full h-full"
               src="https://www.youtube.com/embed/XN6GvgKmZcA"
