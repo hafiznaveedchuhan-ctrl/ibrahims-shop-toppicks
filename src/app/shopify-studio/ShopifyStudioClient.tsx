@@ -62,6 +62,11 @@ function Hero() {
             style={{ background: BRAND, boxShadow: '0 10px 30px rgba(124,58,237,0.45)' }}>
             <MessageCircle className="w-5 h-5" /> Get a Free Store Audit <ArrowRight className="w-5 h-5" />
           </a>
+          <a href={STUDIO_CONTACT.fiverr} target="_blank" rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl font-bold text-white text-lg transition-all hover:scale-105"
+            style={{ background: 'linear-gradient(135deg,#10b981,#059669)', boxShadow: '0 10px 30px rgba(16,185,129,0.4)' }}>
+            <Store className="w-5 h-5" /> Order on Fiverr <ArrowRight className="w-5 h-5" />
+          </a>
           <a href="#pricing"
             className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl font-bold text-lg transition-all hover:scale-105"
             style={{ background: 'rgba(255,255,255,0.08)', color: 'white', border: '2px solid rgba(255,255,255,0.2)' }}>
@@ -300,6 +305,7 @@ function Contact() {
     { icon: Mail, label: 'Email', sub: STUDIO_CONTACT.email, href: `mailto:${STUDIO_CONTACT.email}`, accent: '#f43f5e', external: false },
     { icon: Linkedin, label: 'LinkedIn', sub: 'Connect & message', href: STUDIO_CONTACT.linkedin, accent: '#0ea5e9', external: true },
     { icon: Briefcase, label: 'Upwork', sub: 'Hire via platform', href: STUDIO_CONTACT.upwork, accent: '#7c3aed', external: true },
+    { icon: Store, label: 'Fiverr', sub: 'Order your store now', href: STUDIO_CONTACT.fiverr, accent: '#10b981', external: true },
   ]
   return (
     <section className="py-20 px-6 text-center" style={{ background: 'linear-gradient(135deg,#0f0a1a,#1a0a2e)' }}>

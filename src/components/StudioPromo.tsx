@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { Sparkles, ArrowRight, ExternalLink } from 'lucide-react'
-import { STUDIO } from '@/lib/studio'
+import { STUDIO, STUDIO_CONTACT } from '@/lib/studio'
 
 /**
  * Reusable "Need your own Shopify store?" promo banner for the owner's Shopify Studio services.
@@ -30,6 +30,11 @@ export default function StudioPromo() {
                 style={{ background: 'linear-gradient(135deg,#7c3aed,#f43f5e,#f59e0b)', boxShadow: '0 10px 30px rgba(124,58,237,0.45)' }}>
                 Explore Shopify Studio <ArrowRight className="w-5 h-5" />
               </Link>
+              <a href={STUDIO_CONTACT.fiverr} target="_blank" rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-2xl font-bold text-white whitespace-nowrap transition-all hover:gap-3"
+                style={{ background: 'linear-gradient(135deg,#10b981,#059669)', boxShadow: '0 10px 30px rgba(16,185,129,0.4)' }}>
+                Order on Fiverr <ArrowRight className="w-5 h-5" />
+              </a>
               <a href={STUDIO.liveSite} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-1.5 text-sm font-semibold whitespace-nowrap transition-colors" style={{ color: '#c4b5fd' }}>
                 View live portfolio site <ExternalLink className="w-3.5 h-3.5" />

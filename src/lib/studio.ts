@@ -28,6 +28,7 @@ export const STUDIO_CONTACT = {
   email: 'hafiznaveedchuhan@gmail.com',
   linkedin: 'https://www.linkedin.com/in/hafiznaveeduddin',
   upwork: 'https://www.upwork.com/freelancers/hafiznaveed',
+  fiverr: 'http://www.fiverr.com/s/qDEV065',
 }
 
 // Capability-based stats only (Constitution II: no unbacked performance metrics / fabricated proof).

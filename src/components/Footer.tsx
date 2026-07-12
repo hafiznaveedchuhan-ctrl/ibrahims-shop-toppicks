@@ -66,6 +66,12 @@ export default function Footer() {
               <Store className="w-3.5 h-3.5" />
               Shopify Studio 🛍️
             </Link>
+            <a href="http://www.fiverr.com/s/qDEV065" target="_blank" rel="noopener noreferrer"
+              className="flex items-center gap-1.5 font-outfit text-sm font-bold py-2.5 hover:translate-x-1 transform duration-200 transition-all"
+              style={{ color: '#10b981' }}>
+              <Store className="w-3.5 h-3.5" />
+              Order on Fiverr 🚀
+            </a>
           </div>
 
           {/* AliExpress Products */}
