@@ -64,14 +64,14 @@ export default function Navbar() {
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'navbar-colorful py-2.5' : 'py-4'}`}
       style={!isScrolled ? {background: 'rgba(255,255,255,0.85)', backdropFilter: 'blur(20px)'} : {}}>
-      <div className="max-w-7xl mx-auto px-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
         {/* ── ROW 1: logo · main links · actions ── */}
         <div className="flex items-center justify-between gap-6">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2.5 mr-4 shrink-0">
+          <Link href="/" className="flex items-center gap-2 min-w-0 shrink">
             <IbrahimLogo />
-            <span className="font-bold text-lg whitespace-nowrap tracking-tight" style={{color: '#0f172a'}}>
+            <span className="font-bold text-base sm:text-lg tracking-tight truncate" style={{color: '#0f172a'}}>
               IBRAHIM’S <span className="ib-word-grad">SHOP</span>
             </span>
           </Link>
@@ -124,7 +124,7 @@ export default function Navbar() {
           </div>
 
           {/* Mobile menu button */}
-          <button onClick={() => setMobileOpen(!mobileOpen)} className="md:hidden p-2 rounded-lg" style={{color: '#0f172a'}}
+          <button onClick={() => setMobileOpen(!mobileOpen)} className="md:hidden p-2 -mr-1 rounded-lg shrink-0" style={{color: '#0f172a'}}
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'} aria-expanded={mobileOpen} aria-controls="mobile-menu">
             {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
