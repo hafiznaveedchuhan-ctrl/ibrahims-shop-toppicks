@@ -61,22 +61,34 @@ export default function EcosystemClient() {
         </div>
       </section>
 
-      {/* Video */}
+      {/* Videos — English + Urdu/Hindi */}
       <section className="px-6 pb-14">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-5xl mx-auto">
           <h2 className="text-2xl sm:text-3xl font-extrabold text-center text-slate-900 mb-2">Watch the full story</h2>
-          <p className="text-center text-slate-500 mb-6 max-w-xl mx-auto">A quick tour of the whole Ibrahim’s Shop ecosystem — products, digital tools &amp; services.</p>
-          <div className="relative w-full rounded-3xl overflow-hidden shadow-xl border border-slate-100 bg-black" style={{ paddingTop: '56.25%' }}>
-            <iframe className="absolute inset-0 w-full h-full"
-              src="https://www.youtube.com/embed/LxhtF0HfrbY"
-              title="What is Ibrahim's Shop? - Overview"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerPolicy="strict-origin-when-cross-origin"
-              allowFullScreen />
+          <p className="text-center text-slate-500 mb-8 max-w-xl mx-auto">A quick tour of the whole Ibrahim’s Shop ecosystem — pick your language.</p>
+          <div className="grid md:grid-cols-2 gap-6">
+            {[
+              { id: 'XN6GvgKmZcA', label: 'English', flag: '🇬🇧 🇺🇸' },
+              { id: 'LxhtF0HfrbY', label: 'Urdu / Hindi', flag: '🇵🇰 🇮🇳' },
+            ].map(v => (
+              <div key={v.id}>
+                <div className="flex items-center justify-center mb-3">
+                  <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-sm font-bold"
+                    style={{ background: 'rgba(124,58,237,0.1)', color: '#7c3aed', border: '1px solid rgba(124,58,237,0.25)' }}>
+                    <Play className="w-3.5 h-3.5" /> {v.label} <span aria-hidden>{v.flag}</span>
+                  </span>
+                </div>
+                <div className="relative w-full rounded-3xl overflow-hidden shadow-xl border border-slate-100 bg-black" style={{ paddingTop: '56.25%' }}>
+                  <iframe className="absolute inset-0 w-full h-full"
+                    src={`https://www.youtube.com/embed/${v.id}`}
+                    title={`Ibrahim's Shop overview — ${v.label}`}
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allowFullScreen />
+                </div>
+              </div>
+            ))}
           </div>
-          <p className="text-center text-sm text-slate-500 mt-3 inline-flex items-center gap-1.5 justify-center w-full">
-            <Play className="w-4 h-4 text-purple-600" /> A quick overview of the Ibrahim’s Shop ecosystem
-          </p>
         </div>
       </section>
 
