@@ -59,7 +59,7 @@ export const services: Service[] = [
     description:
       'A complete Shopify store built from scratch with a conversion-optimized theme, product pages, and payment setup.',
     features: ['Free Dawn/Refresh theme', 'Up to 20 products configured', 'Pakistan COD setup', 'Mobile-responsive design'],
-    priceFrom: 199,
+    priceFrom: 49,
     eta: '~7 days',
     accent: '#7c3aed',
   },
@@ -70,7 +70,7 @@ export const services: Service[] = [
     description:
       'Shopify store with a Cash-on-Delivery workflow and AliExpress / CJ Dropshipping supplier automation.',
     features: ['COD payment + local courier integration', 'AliExpress or CJ Dropshipping automation', 'Automated order fulfillment', 'Product import & bulk listing'],
-    priceFrom: 299,
+    priceFrom: 79,
     eta: '~10 days',
     accent: '#e11d48',
     badge: 'Pakistan Ready',
@@ -82,7 +82,7 @@ export const services: Service[] = [
     description:
       'Zero-downtime migration from WooCommerce to Shopify, preserving products, customers, order history, and SEO URLs.',
     features: ['Products, variants & images migrated', 'Customer data & order history preserved', 'SEO URL redirects set up', 'Meta tags & descriptions carried over'],
-    priceFrom: 399,
+    priceFrom: 99,
     eta: '~10 days',
     accent: '#0ea5e9',
   },
@@ -104,7 +104,7 @@ export const services: Service[] = [
     description:
       'A blazing-fast headless Shopify storefront built with Next.js or Shopify Hydrogen for maximum performance and SEO.',
     features: ['Next.js or Hydrogen frontend', 'Shopify Storefront API integration', 'Custom UI design', 'Core Web Vitals optimized'],
-    priceFrom: 999,
+    priceFrom: 199,
     eta: '~21 days',
     accent: '#10b981',
     badge: 'Premium',
@@ -116,7 +116,7 @@ export const services: Service[] = [
     description:
       'Claude AI integrated into your Shopify store — smart product recommendations, AI chat support, and automated workflows.',
     features: ['Claude API chat widget', 'AI product recommendations', 'Smart search & filtering', 'Automated FAQ responses'],
-    priceFrom: 799,
+    priceFrom: 149,
     eta: '~14 days',
     accent: '#8b5cf6',
     badge: 'NEW ✦',
