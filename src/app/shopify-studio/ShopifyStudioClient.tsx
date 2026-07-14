@@ -28,6 +28,7 @@ export default function ShopifyStudioClient() {
       <Portfolio />
       <WhyMe />
       <Pricing />
+      <FiverrOrder />
       <Process />
       <Contact />
     </div>
@@ -229,6 +230,41 @@ function WhyMe() {
 }
 
 /* ─────────────────────────── PRICING ─────────────────────────── */
+function FiverrOrder() {
+  return (
+    <section className="py-20 px-6" style={{ background: 'linear-gradient(135deg,#052e26,#064e3b)' }}>
+      <div className="max-w-4xl mx-auto text-center">
+        <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-5" style={{ background: 'rgba(16,185,129,0.15)', color: '#6ee7b7', border: '1px solid rgba(16,185,129,0.35)' }}>
+          <Store className="w-4 h-4" /> Order safely on Fiverr
+        </span>
+        <h2 className="font-playfair text-3xl md:text-4xl font-bold text-white mb-4">Ready to Order? It&apos;s Simple &amp; 100% Safe</h2>
+        <p className="text-base md:text-lg mb-10 max-w-2xl mx-auto" style={{ color: '#a7f3d0' }}>
+          I take every order through Fiverr, so your payment is protected by Fiverr&apos;s secure escrow — you only pay when you&apos;re happy with the work.
+        </p>
+        <div className="grid sm:grid-cols-3 gap-5 mb-10 text-left">
+          {[['1','Pick your package','Starter $35 · Business $99 · Complete $199'],['2','Share your details','Store name, brand & products — I guide you'],['3','I build & deliver','Your store, on time, revisions included']].map(([n,t,d]) => (
+            <div key={n} className="rounded-2xl p-6" style={{ background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.1)' }}>
+              <span className="inline-flex w-10 h-10 rounded-full items-center justify-center font-bold text-white mb-3" style={{ background: 'linear-gradient(135deg,#10b981,#059669)' }}>{n}</span>
+              <h3 className="font-bold text-white mb-1">{t}</h3>
+              <p className="text-sm" style={{ color: '#a7f3d0' }}>{d}</p>
+            </div>
+          ))}
+        </div>
+        <a href={STUDIO_CONTACT.fiverr} target="_blank" rel="noopener noreferrer"
+          className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl font-bold text-white text-lg transition-all hover:scale-105"
+          style={{ background: 'linear-gradient(135deg,#10b981,#059669)', boxShadow: '0 10px 30px rgba(16,185,129,0.4)' }}>
+          <Store className="w-5 h-5" /> Order on Fiverr <ArrowRight className="w-5 h-5" />
+        </a>
+        <p className="mt-4 text-sm flex flex-wrap items-center justify-center gap-4" style={{ color: '#6ee7b7' }}>
+          <span className="inline-flex items-center gap-1.5"><BadgeCheck className="w-4 h-4" /> Buyer protection</span>
+          <span className="inline-flex items-center gap-1.5"><Check className="w-4 h-4" /> On-time delivery</span>
+          <span className="inline-flex items-center gap-1.5"><Shield className="w-4 h-4" /> Secure escrow</span>
+        </p>
+      </div>
+    </section>
+  )
+}
+
 function Pricing() {
   return (
     <section id="pricing" className="py-20 px-6" style={{ background: 'linear-gradient(135deg,#faf5ff,#fff1f2)' }}>
