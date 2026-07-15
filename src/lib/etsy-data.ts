@@ -28,11 +28,12 @@ export const etsyItems: EtsyItem[] = [
     link: 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache',
   },
   {
-    id: 2, category: 'Health Trackers', icon: 'HeartPulse', accent: '#db2777', badge: 'Top Pick',
-    name: 'PCOS Symptom & Meal Tracker',
-    tagline: 'Understand your body, one day at a time',
-    description: 'Track PCOS symptoms, cycle, mood, cravings and meals in one calm, low-stress layout. Built for women who want clarity, not overwhelm.',
-    price: '$9 – $14',
+    id: 2, category: 'Health Trackers', icon: 'HeartPulse', accent: '#db2777', badge: 'Now Live',
+    name: 'PCOS Balance & Symptom Tracker',
+    tagline: 'Understand your cycle, insulin & symptoms',
+    description: 'An 18-page printable to log symptoms, cycle, blood sugar and labs — with an insulin log and pattern finder most trackers skip. Spot your triggers and walk into every appointment prepared.',
+    price: '$9',
+    link: 'https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-printable-insulin',
   },
   {
     id: 3, category: 'Health Trackers', icon: 'Activity', accent: '#9333ea',
