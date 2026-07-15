@@ -287,6 +287,226 @@ export const blogPosts: BlogPost[] = [
   { slug:"ems-face-roller", pid:"ems-face-roller", t:"EMS Microcurrent Face Roller Review — Does It Really Work?", cat:"Skincare", min:"8 min", emoji:"💆", tag:"Editor's Pick", desc:"Dermatologists charge $300 per microcurrent session. This USB-rechargeable roller uses the same technology. My 3-week honest results." },
   { slug:"gothic-eyeshadow-palette", pid:"gothic-eyeshadow-palette", t:"9-Color Gothic Eyeshadow Palette Review — The Dark Makeup Palette Pinterest Can't Stop Searching", cat:"Makeup", min:"6 min", emoji:"🖤", tag:"Trending", desc:"Vamp Romantic makeup searches are up 160% on Pinterest in 2026. This 9-shade ultra-pigmented palette delivers the perfect dark smoky eye in minutes." },
   { slug:"diamond-french-nails", pid:"diamond-french-nails", t:"Diamond French Press-On Nails Review 2026 — Salon Nails at Home in 10 Minutes", cat:"Nails & Beauty", min:"5 min", emoji:"💅", tag:"Most Popular", desc:"Summer Nails 2026 searches are surging on Pinterest. These diamond-embellished French press-ons look like an $80 salon set. Full before/after review." },
+
+  // ===== Added: remaining product reviews + own-product editorial posts (2026-07-15) =====
+  { slug:"moissanite-tennis-necklace", pid:"moissanite-tennis-necklace", t:"Moissanite Tennis Necklace Review 2026 — Looks Like $3,000 of Diamonds for Under $40", cat:"Fashion", min:"6 min", emoji:"💎", tag:"Editor's Pick", desc:"Quiet luxury &amp; old-money aesthetic is Pinterest's 2026 obsession. This moissanite tennis necklace passes as fine jewelry — for a tiny fraction of the price." },
+  { slug:"no-pull-dog-harness", pid:"no-pull-dog-harness", t:"No-Pull Dog Harness Review 2026 — The Harness That Finally Made Walks Enjoyable", cat:"Pets", min:"6 min", emoji:"🐕", tag:"New", desc:"If your dog drags you down the street, this no-pull harness fixes it humanely. Reflective, adjustable and escape-proof. Honest review from a real dog owner." },
+  { slug:"cat-eye-gel-nail-polish", pid:"cat-eye-gel-nail-polish", t:"Cat-Eye Magnetic Gel Nail Polish Review 2026 — The 3D Effect Everyone's Obsessed With", cat:"Nails & Beauty", min:"5 min", emoji:"🐱", tag:"Trending", desc:"That mesmerizing 3D cat-eye shimmer is all over Pinterest. This magnetic gel polish creates it in seconds at home. Full review + how it works." },
+  { slug:"portable-neck-fan", pid:"portable-neck-fan", t:"Bladeless Neck Fan Review 2026 — Hands-Free Cooling That Actually Works", cat:"Gadgets", min:"5 min", emoji:"🌀", tag:"Trending", desc:"Commutes, workouts, hot kitchens — this hands-free bladeless neck fan keeps you cool anywhere. Rechargeable, quiet and hair-safe. Honest review." },
+  { slug:"beaded-hair-claw-clip", pid:"beaded-hair-claw-clip", t:"Retro Beaded Hair Claw Clip Review 2026 — The Vintage Clip That Holds Thick Hair All Day", cat:"Fashion", min:"4 min", emoji:"💇", tag:"New", desc:"The retro beaded claw clip is Pinterest's 2026 hair-accessory darling. Pretty enough to compliment, strong enough for thick hair. Full review." },
+  { slug:"electric-foot-callus-remover", pid:"electric-foot-callus-remover", t:"Electric Foot Callus Remover Review 2026 — Salon-Soft Feet at Home in Minutes", cat:"Beauty & Wellness", min:"5 min", emoji:"🦶", tag:"Most Popular", desc:"Sandal season is here. This rechargeable electric foot file buffs away rough calluses in minutes — no pricey pedicure needed. Honest results inside." },
+  { slug:"cat-eye-nail-magnet-pen", pid:"cat-eye-nail-magnet-pen", t:"Cat-Eye Nail Magnet Pen Review 2026 — Pro Cat-Eye Nail Art Without a Salon", cat:"Nails & Beauty", min:"4 min", emoji:"🖊️", tag:"Trending", desc:"The double-head magnet pen is the secret behind those 3D cat-eye nails. Create swirls, waves and deep effects at home. Full how-to review." },
+  { slug:"innza-ipl-hair-removal", pid:"innza-ipl-hair-removal", t:"INNZA Ice-Cooling IPL Hair Removal Review 2026 — Painless Salon Results at Home", cat:"Beauty & Wellness", min:"8 min", emoji:"✨", tag:"Editor's Pick", desc:"Laser hair removal costs thousands. This ice-cooling IPL handset delivers salon-style results at home, painlessly. My honest multi-week review." },
+  {
+    slug:"migraine-tracker-printable", t:"Migraine Tracker Printable 2026 — Find Your Triggers & Take Back Control", cat:"Health & Printables", min:"6 min", emoji:"🧠", tag:"New",
+    desc:"A 14-page printable migraine & headache tracker to log attacks, uncover hidden triggers and walk into your doctor visit prepared. Instant download.", author:"IBRAHIM'S SHOP", date:"2026-07-15",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>If migraines run your life, this one printable can help you finally see the pattern behind them.</strong></p>
+
+<p class="mb-6">Most people who get migraines never find out what actually triggers them — because they try to remember it all in their head. This 14-page printable Migraine & Headache Tracker fixes that. You log every attack, food, sleep, weather and medication in one calm layout, and within weeks the hidden pattern starts to appear. It is an instant download — buy once, print unlimited copies forever.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/etsy/migraine-hero.jpg" alt="Migraine & Headache Tracker printable" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Why paper beats a phone app here</h2>
+<p class="mb-6">Health apps buzz, distract and get ignored. Paper does not. This tracker gives you a daily log with an intensity scale and head-map, a trigger finder that reveals your Top 3 triggers, food and sleep logs, a medication tracker to see what actually relieves your pain, plus a doctor-visit summary so every appointment starts with real data instead of guesses. It comes in 4 print sizes and 3 calming colours — 12 ready-to-print PDF files in one download.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>14 thoughtfully designed pages</li>
+  <li>Daily log with intensity scale + head diagram</li>
+  <li>Trigger Pattern Finder (reveals your Top 3)</li>
+  <li>Food, sleep, weather &amp; medication logs</li>
+  <li>Doctor Visit Summary page</li>
+  <li>4 sizes + 3 colours = 12 PDF files</li>
+  <li>Print unlimited copies, forever</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Anyone living with migraines or chronic headaches — and anyone who wants to give their doctor real data for faster answers.</p>
+
+<div class="text-center my-8">
+<a href="https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#e11d48">Get It on Etsy — $3.99</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This tracker is a self-management tool, not medical advice — always share your results with a qualified doctor.</p></div>
+
+<p class="mb-6">Explore more at <a href="/etsy" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+  },
+  {
+    slug:"pinterest-to-profit-system", t:"Pinterest to Profit System 2026 — Turn Pins Into a Real Income Stream", cat:"Make Money Online", min:"7 min", emoji:"📌", tag:"Most Popular",
+    desc:"A step-by-step system to sell digital products with free Pinterest traffic — niche selection, done-for-you pin templates and 150+ AI prompts.", author:"IBRAHIM'S SHOP", date:"2026-07-15",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>People are making $300–$2,500 a month selling digital products on Pinterest. They are not luckier than you — they just have a system.</strong></p>
+
+<p class="mb-6">This IS that system. Every step mapped out, every tool included, every pin template designed for you. Instead of guessing what to post, you follow a proven path: pick a product, create pins that get clicks, and turn free Pinterest traffic into sales — without ads and without a big following.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/DIGITAL-P2P-COVER.jpg" alt="Pinterest to Profit System" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What makes it different from free advice</h2>
+<p class="mb-6">Free advice gives you scattered pieces. This gives you the whole machine, in order. You get the exact niche-and-product selection method, done-for-you pin templates, 150+ AI prompts that write your pin titles and descriptions, and a simple daily workflow so you always know the next step. No fluff — just what moves the needle.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>Complete Pinterest-to-sales system</li>
+  <li>Done-for-you high-CTR pin templates</li>
+  <li>150+ AI prompts (titles &amp; descriptions written)</li>
+  <li>Product &amp; niche selection method</li>
+  <li>Simple daily posting workflow</li>
+  <li>Beginner-friendly — no experience needed</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Beginners who want a real online income stream, side-hustlers, and anyone who wants free Pinterest traffic instead of paid ads.</p>
+
+<div class="text-center my-8">
+<a href="https://naveedster65.gumroad.com/l/dcmqsv" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#e60023">Get the System — $47 (was $97)</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This is my own product — the exact Pinterest system I use and recommend.</p></div>
+
+<p class="mb-6">Explore more at <a href="/digital-store" class="font-semibold text-violet-600 underline">our digital store</a>.</p>`
+  },
+  {
+    slug:"ai-solopreneur-toolkit", t:"AI Solopreneur Toolkit 2026 — Same Income, Half the Hours (300+ AI Prompts)", cat:"AI & Productivity", min:"6 min", emoji:"⚡", tag:"Trending",
+    desc:"300+ engineered AI prompts for every business task — copy, paste, done. Email sequences, content and client work that looks 10x better.", author:"IBRAHIM'S SHOP", date:"2026-07-15",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>Stop working 60-hour weeks. Same income, half the hours — with AI doing the heavy lifting.</strong></p>
+
+<p class="mb-6">This toolkit is 300+ engineered AI prompts for every task in your business — copy, paste, done. Email sequences that run while you sleep. Content that writes itself. Client work that looks 10x better, so you can charge more and work less.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/DIGITAL-AI-TOOLKIT.jpg" alt="AI Solopreneur Toolkit 2026" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Built for real work, not for playing with AI</h2>
+<p class="mb-6">Most people open ChatGPT and stare at a blank box. This toolkit removes that. Every prompt is written and tested for a real business task — offers, emails, content, proposals, social posts. You paste, tweak one line, and you are done. It is the difference between owning AI and being overwhelmed by it.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>300+ ready-to-use engineered AI prompts</li>
+  <li>Email sequences that sell on autopilot</li>
+  <li>Content prompts (posts, blogs, captions)</li>
+  <li>Client-work prompts that raise your quality</li>
+  <li>Organised by task — find what you need fast</li>
+  <li>Works with ChatGPT, Claude &amp; Gemini</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Freelancers, solopreneurs, coaches and small-business owners who want the same income in far fewer hours.</p>
+
+<div class="text-center my-8">
+<a href="https://naveedster65.gumroad.com/l/ruzolg" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#7c3aed">Get the Toolkit — $37 (was $77)</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This is my own product, built from the exact prompts I use daily to run this business.</p></div>
+
+<p class="mb-6">Explore more at <a href="/digital-store" class="font-semibold text-violet-600 underline">our digital store</a>.</p>`
+  },
+  {
+    slug:"ai-automation-playbook", t:"AI Automation Playbook 2026 — Save 15+ Hours a Week (No Tech Skills)", cat:"AI & Productivity", min:"6 min", emoji:"🤖", tag:"New",
+    desc:"5 chapters, 25 copy-paste AI prompts, a 30-day roadmap and the 15 best AI tools — written for business owners, not developers.", author:"IBRAHIM'S SHOP", date:"2026-07-15",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>Save 15+ hours per week in your business — without any tech skills.</strong></p>
+
+<p class="mb-6">This playbook shows real business owners — not tech people — how to hand the repetitive work to AI and keep only the work that matters. 5 chapters, 25 copy-paste AI prompts, a 30-day roadmap, and the 15 best AI tools to use, all in plain language.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/DIGITAL-AI-AUTOMATION.jpg" alt="AI Automation Playbook 2026" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">From always-busy to actually-free</h2>
+<p class="mb-6">There are two kinds of business owners: the ones drowning in small tasks, and the ones who quietly automated them. This playbook moves you permanently into the second group. Follow the 30-day roadmap, plug in 25 done-for-you prompts, and set up simple automations that keep running after you close your laptop.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>5 clear chapters — zero jargon</li>
+  <li>25 copy-paste AI automation prompts</li>
+  <li>30-day step-by-step roadmap</li>
+  <li>The 15 best AI tools (and when to use each)</li>
+  <li>Written for owners, not developers</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Busy business owners, shop owners and creators who feel stuck doing everything themselves.</p>
+
+<div class="text-center my-8">
+<a href="https://naveedster65.gumroad.com/l/hlzlnf" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#0ea5e9">Get the Playbook — $35 (was $67)</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This is my own product — the same automation approach that lets me run multiple channels solo.</p></div>
+
+<p class="mb-6">Explore more at <a href="/digital-store" class="font-semibold text-violet-600 underline">our digital store</a>.</p>`
+  },
+  {
+    slug:"30-day-fat-loss-women", t:"30-Day Fat Loss System for Busy Women 2026 — No Gym, No Starving", cat:"Health & Fitness", min:"6 min", emoji:"💪", tag:"Trending",
+    desc:"10-minute at-home workouts, simple filling meals and a habit tracker — a realistic 30-day fat-loss system built for busy women and moms.", author:"IBRAHIM'S SHOP", date:"2026-07-15",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>Lose fat without the gym, without starving, and without giving up your life.</strong></p>
+
+<p class="mb-6">You have tried the 5am gym routines (lasted 2 weeks) and the 1,200-calorie diets (lasted 9 days). The truth: it was never your fault — the plans were wrong. This one was built for your REAL life: 10-minute workouts, simple meals, and sustainable habits you can actually keep.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/DIGITAL-FAT-LOSS.jpg" alt="30-Day Fat Loss System for Busy Women" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Why the extreme plans keep failing you</h2>
+<p class="mb-6">Extreme plans work for photoshoots, not for real life with a job and a family. This 30-day system flips it: short at-home workouts, a simple approach to food that never leaves you starving, and a daily habit tracker that builds momentum instead of guilt. Small, doable, repeatable — that is what finally works.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>30-day guided fat-loss system</li>
+  <li>10-minute at-home workouts (no equipment)</li>
+  <li>Simple, filling meal approach</li>
+  <li>Progress + habit tracker</li>
+  <li>Mindset support for the hard days</li>
+  <li>Built for busy women &amp; moms</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Busy women and moms who are done with crash diets and want a realistic way to lose fat at home.</p>
+
+<div class="text-center my-8">
+<a href="https://naveedster65.gumroad.com/l/ufumk" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#10b981">Start the System — $47 (was $97)</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This is a lifestyle and habit system, not medical advice — check with your doctor before starting any new fitness or nutrition plan.</p></div>
+
+<p class="mb-6">Explore more at <a href="/digital-store" class="font-semibold text-violet-600 underline">our digital store</a>.</p>`
+  },
+  {
+    slug:"shopify-studio-store-builds", t:"Need a Shopify Store Built? Official Partner Store Builds from $35", cat:"Shopify & Ecommerce", min:"6 min", emoji:"🛍️", tag:"Editor's Pick",
+    desc:"An official Shopify Partner builds fast, conversion-focused stores — starter to headless (Next.js/Hydrogen) — with PK & international payments. From $35.", author:"IBRAHIM'S SHOP", date:"2026-07-15",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>A store that just looks nice does not sell. A store built to convert does. That is what I build.</strong></p>
+
+<p class="mb-6">I am an official Shopify Partner and I build stores that are fast, beautiful and made to sell — from a clean starter store to a full headless (Next.js / Hydrogen) build with AI product recommendations. COD, EasyPaisa and JazzCash for Pakistan clients; Stripe and PayPal for US, UK, CA and UAE. Builds start from just $35.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/og-image.png" alt="Ibrahim's Shopify Studio — store builds" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you actually get</h2>
+<p class="mb-6">You get a partner who treats your store like a real project, not a template dump. It starts with a 5-minute brief, then a clear spec with timeline and price (zero surprises), then the build with checkpoint updates, a private staging link to review, and a proper launch with DNS, payments and a post-launch support window. Three simple packages: Starter $35, Standard $99, Premium $199.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>Official Shopify Partner — built by someone Shopify trusts</li>
+  <li>Store setup, COD/dropshipping, or full headless build</li>
+  <li>AI product recommendations &amp; smart search</li>
+  <li>PK payments (COD, EasyPaisa, JazzCash) + Stripe/PayPal</li>
+  <li>Clear spec, staging link &amp; revisions included</li>
+  <li>Post-launch support window</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Anyone launching or upgrading a Shopify store — dropshippers, brands and shop owners in Pakistan or internationally.</p>
+
+<div class="text-center my-8">
+<a href="http://www.fiverr.com/s/qDEV065" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#059669">Order on Fiverr — from $35</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This is my own service. Prefer to see details and past work first? Everything is on the studio page.</p></div>
+
+<p class="mb-6">Explore more at <a href="/shopify-studio" class="font-semibold text-violet-600 underline">the Shopify Studio page</a>.</p>`
+  },
 ]
 
 export const getPost = (slug: string) => blogPosts.find(p => p.slug === slug)
