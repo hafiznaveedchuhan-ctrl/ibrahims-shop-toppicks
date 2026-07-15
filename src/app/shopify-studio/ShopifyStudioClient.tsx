@@ -258,7 +258,7 @@ function FiverrOrder() {
         <p className="mt-4 text-sm flex flex-wrap items-center justify-center gap-4" style={{ color: '#6ee7b7' }}>
           <span className="inline-flex items-center gap-1.5"><BadgeCheck className="w-4 h-4" /> Buyer protection</span>
           <span className="inline-flex items-center gap-1.5"><Check className="w-4 h-4" /> On-time delivery</span>
-          <span className="inline-flex items-center gap-1.5"><Shield className="w-4 h-4" /> Secure escrow</span>
+          <span className="inline-flex items-center gap-1.5"><Check className="w-4 h-4" /> Secure escrow</span>
         </p>
       </div>
     </section>
