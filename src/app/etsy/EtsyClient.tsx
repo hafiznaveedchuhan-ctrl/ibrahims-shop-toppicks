@@ -5,97 +5,128 @@ import { ArrowRight, Download, Star, Check, Clock, Store, Play, Layers, Palette,
 import { etsyItems, ETSY_CATEGORIES, ETSY_SHOP } from '@/lib/etsy-data'
 
 const ETSY_ORANGE = '#F1641E'
-const MIGRAINE_LINK = 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache'
 
 function Icon({ name, color }: { name: string; color: string }) {
   const Cmp = (Lucide as Record<string, any>)[name] ?? Lucide.Sparkles
   return <Cmp className="w-6 h-6" style={{ color }} strokeWidth={2} />
 }
 
-/* ---- Featured live product: Migraine Tracker ---- */
-const MEDIA: { type: 'video' | 'image'; src: string; poster?: string; label: string }[] = [
-  { type: 'video', src: '/media/migraine-tracker-preview.mp4', poster: '/media/migraine-preview-poster.jpg', label: 'Video' },
-  { type: 'image', src: '/images/etsy/migraine-hero.jpg', label: 'Cover' },
-  { type: 'image', src: '/images/etsy/migraine-inside.jpg', label: "What's inside" },
-  { type: 'image', src: '/images/etsy/migraine-sizes.jpg', label: 'Sizes' },
-  { type: 'image', src: '/images/etsy/migraine-colours.jpg', label: 'Colours' },
-  { type: 'image', src: '/images/etsy/migraine-lifestyle.jpg', label: 'In use' },
+/* ---- Featured live products ---- */
+type Media = { type: 'video' | 'image'; src: string; poster?: string; label: string }
+type Tracker = { key: string; name: string; blurb: string; price: string; link: string; pages: string; features: string[]; media: Media[] }
+
+const TRACKERS: Tracker[] = [
+  {
+    key: 'migraine',
+    name: 'Migraine & Headache Tracker',
+    blurb: 'A complete printable diary to log every attack, uncover your triggers, and walk into your next doctor visit fully prepared.',
+    price: '$3.99',
+    link: 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache',
+    pages: '14 Pages',
+    features: ['Daily & weekly logs', 'Monthly + yearly overview', 'Trigger Pattern Finder', 'Food & sleep tracker', 'Doctor visit summary', 'Self-care & affirmations'],
+    media: [
+      { type: 'video', src: '/media/migraine-tracker-preview.mp4', poster: '/media/migraine-preview-poster.jpg', label: 'Video' },
+      { type: 'image', src: '/images/etsy/migraine-hero.jpg', label: 'Cover' },
+      { type: 'image', src: '/images/etsy/migraine-inside.jpg', label: "What's inside" },
+      { type: 'image', src: '/images/etsy/migraine-sizes.jpg', label: 'Sizes' },
+      { type: 'image', src: '/images/etsy/migraine-colours.jpg', label: 'Colours' },
+      { type: 'image', src: '/images/etsy/migraine-lifestyle.jpg', label: 'In use' },
+    ],
+  },
+  {
+    key: 'pcos',
+    name: 'PCOS Balance & Symptom Tracker',
+    blurb: 'An 18-page printable to log symptoms, cycle, blood sugar and labs — with an insulin log and pattern finder most trackers skip. Spot your triggers and walk in prepared.',
+    price: '$9',
+    link: 'https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-printable-insulin',
+    pages: '18 Pages',
+    features: ['Daily symptom + cycle log', 'Insulin & blood-sugar log', 'Labs & bloodwork tracker', 'Symptom Pattern Finder', 'Meal & movement logs', 'Doctor visit summary'],
+    media: [
+      { type: 'video', src: '/media/pcos-preview.mp4', poster: '/images/etsy/pcos-preview-poster.jpg', label: 'Video' },
+      { type: 'image', src: '/images/etsy/pcos-hero.jpg', label: 'Cover' },
+      { type: 'image', src: '/images/etsy/pcos-inside.jpg', label: "What's inside" },
+      { type: 'image', src: '/images/etsy/pcos-bloodsugar.jpg', label: 'Blood sugar' },
+      { type: 'image', src: '/images/etsy/pcos-labs.jpg', label: 'Labs' },
+      { type: 'image', src: '/images/etsy/pcos-sizes.jpg', label: 'Sizes' },
+      { type: 'image', src: '/images/etsy/pcos-colours.jpg', label: 'Colours' },
+    ],
+  },
+  {
+    key: 'chronic',
+    name: 'Chronic Illness Symptom & Flare Tracker',
+    blurb: 'An 18-page printable for pain, fatigue and flares — with a body map, energy/spoons tracker and doctor summary. For the days no one else understands.',
+    price: '$9',
+    link: 'https://www.etsy.com/listing/4538829864/chronic-illness-symptom-tracker-pain',
+    pages: '18 Pages',
+    features: ['Daily pain & fatigue log', 'Energy / spoons tracker', 'Pain body map', 'Flare tracker', 'Trigger Pattern Finder', 'Doctor visit summary'],
+    media: [
+      { type: 'video', src: '/media/chronic-preview.mp4', poster: '/images/etsy/chronic-preview-poster.jpg', label: 'Video' },
+      { type: 'image', src: '/images/etsy/chronic-hero.jpg', label: 'Cover' },
+      { type: 'image', src: '/images/etsy/chronic-bodymap.jpg', label: 'Body map' },
+      { type: 'image', src: '/images/etsy/chronic-spoons.jpg', label: 'Spoons' },
+      { type: 'image', src: '/images/etsy/chronic-flare.jpg', label: 'Flare' },
+      { type: 'image', src: '/images/etsy/chronic-inside.jpg', label: "What's inside" },
+    ],
+  },
 ]
 
-function FeaturedMigraine() {
+function FeaturedTracker({ t }: { t: Tracker }) {
   const [active, setActive] = useState(0)
-  const cur = MEDIA[active]
+  const cur = t.media[active]
   return (
     <section className="px-4 sm:px-6 pb-10">
       <div className="max-w-6xl mx-auto">
-        <div className="rounded-3xl overflow-hidden border shadow-lg bg-white"
-          style={{ borderColor: 'rgba(241,100,30,0.18)' }}>
+        <div className="rounded-3xl overflow-hidden border shadow-lg bg-white" style={{ borderColor: 'rgba(241,100,30,0.18)' }}>
           <div className="grid md:grid-cols-2">
-            {/* Gallery */}
             <div className="p-4 sm:p-7" style={{ background: '#fff7f2' }}>
-              <div className="relative w-full rounded-2xl overflow-hidden border bg-white"
-                style={{ borderColor: 'rgba(241,100,30,0.15)', aspectRatio: '1 / 1' }}>
+              <div className="relative w-full rounded-2xl overflow-hidden border bg-white" style={{ borderColor: 'rgba(241,100,30,0.15)', aspectRatio: '1 / 1' }}>
                 {cur.type === 'video' ? (
-                  <video key={cur.src} className="absolute inset-0 w-full h-full object-cover"
-                    src={cur.src} poster={cur.poster} controls playsInline preload="none" />
+                  <video key={cur.src} className="absolute inset-0 w-full h-full object-cover" src={cur.src} poster={cur.poster} controls playsInline preload="none" />
                 ) : (
-                  <img src={cur.src} alt={`Migraine Tracker — ${cur.label}`}
-                    className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+                  <img src={cur.src} alt={`${t.name} — ${cur.label}`} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
                 )}
               </div>
               <div className="flex gap-2 mt-3 overflow-x-auto pb-1">
-                {MEDIA.map((m, i) => (
-                  <button key={m.src} onClick={() => setActive(i)}
-                    aria-label={m.label}
+                {t.media.map((m, i) => (
+                  <button key={m.src} onClick={() => setActive(i)} aria-label={m.label}
                     className="relative shrink-0 w-16 h-16 rounded-xl overflow-hidden border-2 transition-all"
                     style={{ borderColor: active === i ? ETSY_ORANGE : 'rgba(0,0,0,0.08)' }}>
-                    <img src={m.type === 'video' ? (m.poster as string) : m.src} alt={m.label}
-                      className="w-full h-full object-cover" loading="lazy" />
+                    <img src={m.type === 'video' ? (m.poster as string) : m.src} alt={m.label} className="w-full h-full object-cover" loading="lazy" />
                     {m.type === 'video' && (
-                      <span className="absolute inset-0 flex items-center justify-center bg-black/25">
-                        <Play className="w-5 h-5 text-white" fill="white" />
-                      </span>
+                      <span className="absolute inset-0 flex items-center justify-center bg-black/25"><Play className="w-5 h-5 text-white" fill="white" /></span>
                     )}
                   </button>
                 ))}
               </div>
             </div>
-
-            {/* Details */}
             <div className="p-6 sm:p-9 flex flex-col justify-center">
               <span className="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full text-xs font-bold mb-4"
                 style={{ background: 'rgba(16,185,129,0.12)', color: '#059669', border: '1px solid rgba(16,185,129,0.3)' }}>
-                <span className="w-2 h-2 rounded-full" style={{ background: '#10b981' }} /> NEW · LIVE ON ETSY
+                <span className="w-2 h-2 rounded-full" style={{ background: '#10b981' }} /> LIVE ON ETSY
               </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight mb-2">
-                Migraine &amp; Headache Tracker
-              </h2>
-              <p className="text-slate-600 mb-4 leading-relaxed">
-                A complete printable diary to log every attack, uncover your triggers, and walk into your
-                next doctor visit fully prepared.
-              </p>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight mb-2">{t.name}</h2>
+              <p className="text-slate-600 mb-4 leading-relaxed">{t.blurb}</p>
               <div className="flex flex-wrap gap-2 mb-5">
-                {[[FileText, '14 Pages'], [Layers, '4 Sizes'], [Palette, '3 Colours'], [Download, 'Instant Download']].map(([Ic, t], i) => {
+                {[[FileText, t.pages], [Layers, '4 Sizes'], [Palette, '3 Colours'], [Download, 'Instant Download']].map(([Ic, tx], i) => {
                   const I = Ic as any
                   return (
                     <span key={i} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold"
                       style={{ background: 'rgba(241,100,30,0.08)', color: '#b8461a', border: '1px solid rgba(241,100,30,0.2)' }}>
-                      <I className="w-3.5 h-3.5" /> {t as string}
+                      <I className="w-3.5 h-3.5" /> {tx as string}
                     </span>
                   )
                 })}
               </div>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 mb-6">
-                {['Daily & weekly logs', 'Monthly + yearly overview', 'Trigger Pattern Finder',
-                  'Food & sleep tracker', 'Doctor visit summary', 'Self-care & affirmations'].map(t => (
-                  <li key={t} className="flex items-start gap-2 text-sm text-slate-700">
-                    <Check className="w-4 h-4 mt-0.5 shrink-0" style={{ color: ETSY_ORANGE }} /> {t}
+                {t.features.map(f => (
+                  <li key={f} className="flex items-start gap-2 text-sm text-slate-700">
+                    <Check className="w-4 h-4 mt-0.5 shrink-0" style={{ color: ETSY_ORANGE }} /> {f}
                   </li>
                 ))}
               </ul>
               <div className="flex flex-wrap items-center gap-4">
-                <span className="text-3xl font-extrabold text-slate-900">$3.99</span>
-                <a href={MIGRAINE_LINK} target="_blank" rel="noopener noreferrer"
+                <span className="text-3xl font-extrabold text-slate-900">{t.price}</span>
+                <a href={t.link} target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white shadow-lg transition-transform hover:scale-105"
                   style={{ background: ETSY_ORANGE }}>
                   <Store className="w-5 h-5" /> Buy on Etsy <ArrowRight className="w-4 h-4" />
@@ -146,8 +177,8 @@ export default function EtsyClient() {
         </div>
       </section>
 
-      {/* Featured live product */}
-      <FeaturedMigraine />
+      {/* Featured live products */}
+      {TRACKERS.map(t => <FeaturedTracker key={t.key} t={t} />)}
 
       {/* Category filter */}
       <section className="px-4 sm:px-6">

@@ -36,11 +36,12 @@ export const etsyItems: EtsyItem[] = [
     link: 'https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-printable-insulin',
   },
   {
-    id: 3, category: 'Health Trackers', icon: 'Activity', accent: '#9333ea',
-    name: 'Chronic Illness Symptom Tracker',
+    id: 3, category: 'Health Trackers', icon: 'Activity', accent: '#0e7490', badge: 'Now Live',
+    name: 'Chronic Illness Symptom & Flare Tracker',
     tagline: 'For the days no one else understands',
-    description: 'A gentle daily symptom, pain and energy tracker for chronic illness (fibromyalgia, endometriosis, autoimmune). Log flares, meds and good days — bring real data to every appointment.',
-    price: '$9 – $14',
+    description: 'An 18-page printable for pain, fatigue and flares — with a body map, energy/spoons tracker and doctor summary. Bring real, dated data to every appointment.',
+    price: '$9',
+    link: 'https://www.etsy.com/listing/4538829864/chronic-illness-symptom-tracker-pain',
   },
   {
     id: 4, category: 'Health Trackers', icon: 'Brain', accent: '#7c3aed',
