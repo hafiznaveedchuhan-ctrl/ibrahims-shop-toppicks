@@ -44,11 +44,12 @@ export const etsyItems: EtsyItem[] = [
     link: 'https://www.etsy.com/listing/4538829864/chronic-illness-symptom-tracker-pain',
   },
   {
-    id: 4, category: 'Health Trackers', icon: 'Brain', accent: '#7c3aed',
-    name: 'ADHD Daily Focus Tracker',
-    tagline: 'Clear, low-stimulus, actually usable',
-    description: 'An ADHD-friendly daily tracker with simple layouts, priority focus, habit dots and a brain-dump space — designed for neurodivergent minds, not against them.',
-    price: '$8 – $12',
+    id: 4, category: 'Health Trackers', icon: 'Brain', accent: '#7c3aed', badge: 'Now Live',
+    name: 'ADHD Command Center',
+    tagline: 'A planner + tracker built for your brain',
+    description: 'A bold 19-page ADHD Focus Planner + Dopamine & Habit Tracker — daily launch pad, dopamine menu, done list, focus log and overwhelm reset. Built for how ADHD brains actually work.',
+    price: '$12',
+    link: 'https://www.etsy.com/listing/4538837295/adhd-planner-printable-focus-planner-and',
   },
   {
     id: 5, category: 'Health Trackers', icon: 'Sparkles', accent: '#0d9488',

@@ -68,6 +68,25 @@ const TRACKERS: Tracker[] = [
       { type: 'image', src: '/images/etsy/chronic-inside.jpg', label: "What's inside" },
     ],
   },
+  {
+    key: 'adhd',
+    name: 'ADHD Command Center',
+    blurb: 'A bold planner + tracker built for how ADHD brains actually work — daily launch pad, dopamine menu, done list, habit streaks and an overwhelm reset.',
+    price: '$12',
+    link: 'https://www.etsy.com/listing/4538837295/adhd-planner-printable-focus-planner-and',
+    pages: '19 Pages',
+    features: ['Daily Launch Pad (60-sec plan)', 'Dopamine Menu', 'The DONE List', 'Focus & body-doubling log', 'Habit streaks + reward bank', 'Overwhelm Reset'],
+    media: [
+      { type: 'video', src: '/media/adhd-preview.mp4', poster: '/images/etsy/adhd-preview-poster.jpg', label: 'Video' },
+      { type: 'image', src: '/images/etsy/adhd-hero.jpg', label: 'Cover' },
+      { type: 'image', src: '/images/etsy/adhd-dopamine.jpg', label: 'Dopamine Menu' },
+      { type: 'image', src: '/images/etsy/adhd-inside.jpg', label: "What's inside" },
+      { type: 'image', src: '/images/etsy/adhd-done.jpg', label: 'Done List' },
+      { type: 'image', src: '/images/etsy/adhd-habit.jpg', label: 'Habits' },
+      { type: 'image', src: '/images/etsy/adhd-sizes.jpg', label: 'Sizes' },
+      { type: 'image', src: '/images/etsy/adhd-colours.jpg', label: 'Colours' },
+    ],
+  },
 ]
 
 function FeaturedTracker({ t }: { t: Tracker }) {
