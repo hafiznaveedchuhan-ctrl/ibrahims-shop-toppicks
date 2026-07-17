@@ -507,6 +507,116 @@ export const blogPosts: BlogPost[] = [
 
 <p class="mb-6">Explore more at <a href="/shopify-studio" class="font-semibold text-violet-600 underline">the Shopify Studio page</a>.</p>`
   },
+
+  // ===== Etsy tracker product blogs (PCOS, Chronic, ADHD) — 2026-07-17 =====
+  {
+    slug:'pcos-tracker-printable', t:'PCOS Symptom Tracker Printable 2026 — Understand Your Cycle, Insulin & Symptoms', cat:'Health & Printables', min:'6 min', emoji:'🩺', tag:'New',
+    desc:'An 18-page printable PCOS tracker to log symptoms, cycle, blood sugar and labs — with an insulin log most trackers skip. Instant download.', author:"IBRAHIM'S SHOP", date:"2026-07-17",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>If PCOS makes you feel like you're guessing, this printable helps you finally see the pattern.</strong></p>
+
+<p class="mb-6">PCOS affects 1 in 10 women, and most spend years being dismissed with “your tests look normal.” This 18-page printable PCOS Balance & Symptom Tracker helps you log symptoms, cycle, blood sugar and labs in one calm layout — so the pattern behind your symptoms finally appears. Instant download, print unlimited copies forever.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/etsy/pcos-hero.jpg" alt="PCOS Balance & Symptom Tracker printable" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What makes this different</h2>
+<p class="mb-6">Insulin resistance affects up to 80% of women with PCOS, yet almost no tracker includes it. This one does — plus a labs tracker for testosterone, LH/FSH, AMH and HbA1c, a Symptom Pattern Finder that reveals your Top 3 triggers, and a doctor-visit summary. It comes in 4 print sizes and 3 calming colours.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>18 thoughtfully designed pages</li>
+  <li>Insulin & blood-sugar log</li>
+  <li>Labs & bloodwork tracker</li>
+  <li>Symptom Pattern Finder</li>
+  <li>Meal, movement & cycle logs</li>
+  <li>Doctor Visit Summary</li>
+  <li>Print unlimited, forever</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Any woman living with PCOS who wants clarity instead of confusion — and real data to bring to her doctor.</p>
+
+<div class="text-center my-8">
+<a href="https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-printable-insulin" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#0d9488">Get It on Etsy — $9</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This tracker is a self-management tool, not medical advice or a diagnosis. Always work with your doctor or dietitian.</p></div>
+
+<p class="mb-6">Explore more at <a href="/etsy" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+  },
+  {
+    slug:'chronic-illness-tracker-printable', t:'Chronic Illness Symptom & Flare Tracker Printable 2026 — For the Days No One Understands', cat:'Health & Printables', min:'6 min', emoji:'💜', tag:'New',
+    desc:'An 18-page printable chronic illness tracker with a pain body map, energy/spoons tracker and flare log. Be believed by your doctor. Instant download.', author:"IBRAHIM'S SHOP", date:"2026-07-17",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>Living with a chronic illness is exhausting in a way that's hard to explain — this printable gives you one calm place to record it all.</strong></p>
+
+<p class="mb-6">Pain, fatigue, brain fog, and flares that appear from nowhere. This 18-page Chronic Illness Symptom & Flare Tracker helps you log it, see your patterns, pace your energy, and walk into every appointment with real, dated proof. Built for fibromyalgia, endometriosis, lupus, ME/CFS, POTS and more.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/etsy/chronic-hero.jpg" alt="Chronic Illness Symptom & Flare Tracker printable" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Made for real chronic illness (not a generic planner)</h2>
+<p class="mb-6">A Pain Body Map to show exactly where it hurts, an Energy/Spoons tracker to pace your day and avoid the push-crash cycle, a Flare Tracker to catch triggers, and a Doctor Visit Summary so you're finally believed. In 4 sizes and 3 calming colours.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>Daily pain & fatigue log (1-10 scales)</li>
+  <li>Energy / spoons tracker (pacing)</li>
+  <li>Pain body map (front & back)</li>
+  <li>Flare tracker + trigger pattern finder</li>
+  <li>Doctor visit summary</li>
+  <li>4 sizes + 3 colours</li>
+  <li>Print unlimited, forever</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Anyone living with chronic or invisible illness who wants to understand their body and be believed by their doctor.</p>
+
+<div class="text-center my-8">
+<a href="https://www.etsy.com/listing/4538829864/chronic-illness-symptom-tracker-pain" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#7e22ce">Get It on Etsy — $9</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This is a self-management and communication tool, not medical advice. Always work with your medical team.</p></div>
+
+<p class="mb-6">Explore more at <a href="/etsy" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+  },
+  {
+    slug:'adhd-planner-printable', t:'ADHD Planner Printable 2026 — A Focus Planner + Dopamine & Habit Tracker Built for Your Brain', cat:'Planners & Focus', min:'6 min', emoji:'⚡', tag:"Editor's Pick",
+    desc:'A bold 19-page ADHD planner + tracker: daily launch pad, dopamine menu, done list, habit streaks and an overwhelm reset. Instant download.', author:"IBRAHIM'S SHOP", date:"2026-07-17",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>If regular planners make you feel like you're failing, it's not you — they were built for a different brain.</strong></p>
+
+<p class="mb-6">The ADHD Command Center is a bold 19-page Planner + Tracker designed the way ADHD brains actually work: low-clutter, high-dopamine, and impossible to ignore. It's a Planner and a Tracker in one — the combo that top ADHD sellers use. Print unlimited, forever.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/etsy/adhd-hero.jpg" alt="ADHD Command Center planner printable" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Built for how ADHD brains really work</h2>
+<p class="mb-6">A 60-second Daily Launch Pad (top 3, brain-dump, time-blocks), a real Dopamine Menu for low-motivation days, a DONE list that celebrates wins, habit streaks, a reward bank, and an Overwhelm Reset for the hard days. In 4 sizes and 3 bold colour themes.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>19 bold, low-clutter pages</li>
+  <li>Daily Launch Pad (60-sec plan)</li>
+  <li>Dopamine Menu (appetizers to desserts)</li>
+  <li>The DONE list + habit streaks</li>
+  <li>Reward bank + focus / body-doubling log</li>
+  <li>Overwhelm Reset</li>
+  <li>4 sizes + 3 colours</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Adults with ADHD who want a planner that works with their wiring, not against it.</p>
+
+<div class="text-center my-8">
+<a href="https://www.etsy.com/listing/4538837295/adhd-planner-printable-focus-planner-and" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#141414">Get It on Etsy — $12</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This is a planning & self-management tool, not medical advice. If you suspect ADHD, seek a professional assessment.</p></div>
+
+<p class="mb-6">Explore more at <a href="/etsy" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+  },
 ]
 
 export const getPost = (slug: string) => blogPosts.find(p => p.slug === slug)
