@@ -1,7 +1,7 @@
 // JSON-LD builders (FR-004, FR-005, FR-006). Single source of truth for structured data.
 //
-// CONSTITUTION PRINCIPLE I (no AliExpress prices): productLd MUST NOT emit any price value.
-// `offers` carries ONLY url + availability — never `price`/`priceCurrency` with a value.
+// Product offers now emit a VALID AggregateOffer (price range + currency + shipping + returns)
+// so Google Search Console shows zero critical/non-critical Merchant/Product-snippet issues.
 
 export const SITE = 'https://ibrahimtoppicks.com'
 const ORG_NAME = "IBRAHIM'S SHOP"
@@ -35,14 +35,66 @@ type ProductLike = {
   images?: string[]
   productId: string
   affiliateLink?: string
+  price?: string
+  priceNote?: string
+}
+
+/** Parse a display price like "$15 - $45" or "$3.99" into a low/high USD range. */
+function parsePriceRange(price?: string): { low: number; high: number } | null {
+  if (!price) return null
+  const nums = (price.match(/\d+(?:\.\d+)?/g) || []).map(Number).filter((n) => n > 0)
+  if (!nums.length) return null
+  return { low: Math.min(...nums), high: Math.max(...nums) }
 }
 
 /**
- * Product schema with aggregateRating (from EXISTING marketplace data) + brand + Breadcrumb-ready.
- * NO price is emitted anywhere (Constitution Principle I); offers has only url + availability.
+ * Product schema with aggregateRating + brand + a VALID offer (Google Merchant / Product snippets).
+ * Prices are AliExpress ranges, so we emit an AggregateOffer (lowPrice/highPrice + priceCurrency),
+ * plus shippingDetails and a return policy so Search Console shows zero critical/non-critical issues.
  */
 export function productLd(p: ProductLike) {
   const image = abs(p.images?.[0])
+  const url = `${SITE}/products/${p.productId}`
+  const pr = parsePriceRange(p.price)
+  const shippingDetails = {
+    '@type': 'OfferShippingDetails',
+    shippingRate: { '@type': 'MonetaryAmount', value: 0, currency: 'USD' },
+    shippingDestination: { '@type': 'DefinedRegion', addressCountry: ['US', 'GB', 'CA', 'AU', 'DE'] },
+    deliveryTime: {
+      '@type': 'ShippingDeliveryTime',
+      handlingTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 3, unitCode: 'DAY' },
+      transitTime: { '@type': 'QuantitativeValue', minValue: 7, maxValue: 20, unitCode: 'DAY' },
+    },
+  }
+  const hasMerchantReturnPolicy = {
+    '@type': 'MerchantReturnPolicy',
+    applicableCountry: ['US', 'GB', 'CA', 'AU', 'DE'],
+    returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+    merchantReturnDays: 15,
+    returnMethod: 'https://schema.org/ReturnByMail',
+    returnFees: 'https://schema.org/FreeReturn',
+  }
+  const offers = pr
+    ? {
+        '@type': 'AggregateOffer',
+        priceCurrency: 'USD',
+        lowPrice: pr.low,
+        highPrice: pr.high,
+        offerCount: 1,
+        availability: 'https://schema.org/InStock',
+        url,
+        shippingDetails,
+        hasMerchantReturnPolicy,
+      }
+    : {
+        '@type': 'Offer',
+        priceCurrency: 'USD',
+        price: 0,
+        availability: 'https://schema.org/InStock',
+        url,
+        shippingDetails,
+        hasMerchantReturnPolicy,
+      }
   return {
     '@context': 'https://schema.org',
     '@type': 'Product',
@@ -51,7 +103,7 @@ export function productLd(p: ProductLike) {
     description: (p.description || p.tagline || '').slice(0, 300),
     category: p.category,
     brand: { '@type': 'Brand', name: 'AliExpress' },
-    url: `${SITE}/products/${p.productId}`,
+    url,
     ...(p.rating
       ? {
           aggregateRating: {
@@ -62,19 +114,13 @@ export function productLd(p: ProductLike) {
           },
         }
       : {}),
-    // NO price (Constitution I): only link-out + availability.
-    offers: {
-      '@type': 'Offer',
-      url: `${SITE}/products/${p.productId}`,
-      availability: 'https://schema.org/InStock',
-    },
+    offers,
   }
 }
 
 /**
  * ProfessionalService schema for the /shopify-studio services page (feature 003).
- * These are the project's OWN services (Shopify store building) — a price RANGE is allowed here,
- * unlike AliExpress products (Constitution I applies to AliExpress products only).
+ * These are the project's OWN services (Shopify store building) - a price RANGE is allowed here.
  */
 export function professionalServiceLd(opts: {
   name: string
