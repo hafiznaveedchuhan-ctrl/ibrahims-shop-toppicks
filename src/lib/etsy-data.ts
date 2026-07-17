@@ -52,6 +52,14 @@ export const etsyItems: EtsyItem[] = [
     link: 'https://www.etsy.com/listing/4538837295/adhd-planner-printable-focus-planner-and',
   },
   {
+    id: 40, category: 'Health Trackers', icon: 'HeartHandshake', accent: '#ef6f57', badge: 'Now Live',
+    name: 'The 30-Day Body Reset',
+    tagline: 'Sustainable fat loss for every woman',
+    description: 'A kind, no-crash-diet 19-page planner + tracker for women of every age, size and shape. Track the 5 habits that drive fat loss — protein, movement, steps, water and sleep — plus measurements and the wins the scale can’t see. 3 colours × 4 sizes.',
+    price: '$9',
+    link: 'https://www.etsy.com/listing/4539383141/30-day-body-reset-planner-habit-fat-loss',
+  },
+  {
     id: 5, category: 'Health Trackers', icon: 'Sparkles', accent: '#0d9488',
     name: 'Recovery & Sobriety Tracker',
     tagline: 'Celebrate every single day',

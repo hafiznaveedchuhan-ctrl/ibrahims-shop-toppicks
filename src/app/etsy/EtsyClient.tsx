@@ -87,6 +87,26 @@ const TRACKERS: Tracker[] = [
       { type: 'image', src: '/images/etsy/adhd-colours.jpg', label: 'Colours' },
     ],
   },
+  {
+    key: 'reset',
+    name: 'The 30-Day Body Reset',
+    blurb: 'A kind, sustainable fat-loss + healthy-habit planner and tracker for women of every age, size and shape — no crash diets. Track the 5 habits that actually work, plus the wins the scale can’t see.',
+    price: '$9',
+    link: 'https://www.etsy.com/listing/4539383141/30-day-body-reset-planner-habit-fat-loss',
+    pages: '19 Pages',
+    features: ['Daily planner + tracker', 'The 5 daily fat-loss levers', '30-day habit grid (8 habits)', 'Measurements & non-scale wins', 'Meal, movement & sleep logs', 'Protein + fibre cheat sheet'],
+    media: [
+      { type: 'video', src: '/media/reset-preview.mp4', poster: '/images/etsy/reset-preview-poster.jpg', label: 'Video' },
+      { type: 'image', src: '/images/etsy/reset-hero.jpg', label: 'Cover' },
+      { type: 'image', src: '/images/etsy/reset-levers.jpg', label: '5 Levers' },
+      { type: 'image', src: '/images/etsy/reset-daily.jpg', label: 'Daily tracker' },
+      { type: 'image', src: '/images/etsy/reset-habit.jpg', label: 'Habit grid' },
+      { type: 'image', src: '/images/etsy/reset-measure.jpg', label: 'Measurements' },
+      { type: 'image', src: '/images/etsy/reset-inside.jpg', label: "What's inside" },
+      { type: 'image', src: '/images/etsy/reset-sizes.jpg', label: 'Sizes' },
+      { type: 'image', src: '/images/etsy/reset-colours.jpg', label: 'Colours' },
+    ],
+  },
 ]
 
 function FeaturedTracker({ t }: { t: Tracker }) {
