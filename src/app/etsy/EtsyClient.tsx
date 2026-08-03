@@ -14,14 +14,14 @@ function Icon({ name, color, className }: { name: string; color: string; classNa
 /* ---- Featured live products ---- */
 type Media = { type: 'video' | 'youtube' | 'image'; src: string; poster?: string; label: string }
 type Badge = { icon: string; label: string }
-type Tracker = { key: string; name: string; blurb: string; price: string; link: string; badges: Badge[]; features: string[]; media: Media[] }
+type Tracker = { key: string; name: string; blurb: string; price: string; originalPrice?: string; link: string; badges: Badge[]; features: string[]; media: Media[] }
 
 const TRACKERS: Tracker[] = [
   {
     key: 'migraine',
     name: 'Migraine & Headache Tracker',
     blurb: 'A complete printable diary to log every attack, uncover your triggers, and walk into your next doctor visit fully prepared.',
-    price: '$3.99',
+    price: '$5.69', originalPrice: '$9.99',
     link: 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache',
     badges: [{ icon: 'FileText', label: '14 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily & weekly logs', 'Monthly + yearly overview', 'Trigger Pattern Finder', 'Food & sleep tracker', 'Doctor visit summary', 'Self-care & affirmations'],
@@ -38,8 +38,8 @@ const TRACKERS: Tracker[] = [
     key: 'pcos',
     name: 'PCOS Balance & Symptom Tracker',
     blurb: 'An 18-page printable to log symptoms, cycle, blood sugar and labs — with an insulin log and pattern finder most trackers skip. Spot your triggers and walk in prepared.',
-    price: '$9',
-    link: 'https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-printable-insulin',
+    price: '$5.13', originalPrice: '$9.00',
+    link: 'https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-insulin-cycle',
     badges: [{ icon: 'FileText', label: '18 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily symptom + cycle log', 'Insulin & blood-sugar log', 'Labs & bloodwork tracker', 'Symptom Pattern Finder', 'Meal & movement logs', 'Doctor visit summary'],
     media: [
@@ -56,7 +56,7 @@ const TRACKERS: Tracker[] = [
     key: 'chronic',
     name: 'Chronic Illness Symptom & Flare Tracker',
     blurb: 'An 18-page printable for pain, fatigue and flares — with a body map, energy/spoons tracker and doctor summary. For the days no one else understands.',
-    price: '$9',
+    price: '$5.13', originalPrice: '$9.00',
     link: 'https://www.etsy.com/listing/4538829864/chronic-illness-symptom-tracker-pain',
     badges: [{ icon: 'FileText', label: '18 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily pain & fatigue log', 'Energy / spoons tracker', 'Pain body map', 'Flare tracker', 'Trigger Pattern Finder', 'Doctor visit summary'],
@@ -73,8 +73,8 @@ const TRACKERS: Tracker[] = [
     key: 'adhd',
     name: 'ADHD Command Center',
     blurb: 'A bold planner + tracker built for how ADHD brains actually work — daily launch pad, dopamine menu, done list, habit streaks and an overwhelm reset.',
-    price: '$12',
-    link: 'https://www.etsy.com/listing/4538837295/adhd-planner-printable-focus-planner-and',
+    price: '$6.84', originalPrice: '$12.00',
+    link: 'https://www.etsy.com/listing/4538837295/adhd-planner-printable-dopamine-habit',
     badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily Launch Pad (60-sec plan)', 'Dopamine Menu', 'The DONE List', 'Focus & body-doubling log', 'Habit streaks + reward bank', 'Overwhelm Reset'],
     media: [
@@ -92,7 +92,7 @@ const TRACKERS: Tracker[] = [
     key: 'reset',
     name: 'The 30-Day Body Reset',
     blurb: 'A kind, sustainable fat-loss + healthy-habit planner and tracker for women of every age, size and shape — no crash diets. Track the 5 habits that actually work, plus the wins the scale can’t see.',
-    price: '$9',
+    price: '$5.13', originalPrice: '$9.00',
     link: 'https://www.etsy.com/listing/4539383141/30-day-body-reset-planner-habit-fat-loss',
     badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily planner + tracker', 'The 5 daily fat-loss levers', '30-day habit grid (8 habits)', 'Measurements & non-scale wins', 'Meal, movement & sleep logs', 'Protein + fibre cheat sheet'],
@@ -112,7 +112,7 @@ const TRACKERS: Tracker[] = [
     key: 'achar',
     name: 'The Authentic Achar Bible',
     blurb: 'The recipe your mother or grandmother never wrote down — now it is. 35 traditional Pakistani & Indian achar recipes explained simply enough for a first-timer, with the real science behind why pickles actually last.',
-    price: '$7.98',
+    price: '$7.98', originalPrice: '$14.00',
     link: 'https://www.etsy.com/listing/4540552216/authentic-pakistani-indian-achar-recipes',
     badges: [{ icon: 'BookOpen', label: '44 Pages' }, { icon: 'ChefHat', label: '35 Recipes' }, { icon: 'FileText', label: '3 PDF Files' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Punjabi Aam ka Achar & Sindhi Shikarpuri', 'The 4 Pillars of Achar — salt, oil, acid, spice', 'Full troubleshooting guide (mould, bitterness, soft pickles)', 'Every recipe in grams/ml + US cups/oz', 'Clickable table of contents', 'Spice glossary + jar sterilisation guide'],
@@ -131,7 +131,7 @@ const TRACKERS: Tracker[] = [
     key: 'fitness',
     name: 'Fitness Coach Instagram Templates',
     blurb: '70 editable Canva templates built for fitness, personal training and wellness coaches who want a premium, consistent feed that actually attracts clients — swap the text and photos, then post.',
-    price: '$13.68',
+    price: '$13.68', originalPrice: '$24.00',
     link: 'https://www.etsy.com/listing/4546422979/fitness-coach-instagram-templates-canva',
     badges: [{ icon: 'LayoutTemplate', label: '70 Templates' }, { icon: 'Palette', label: '3 Colourways' }, { icon: 'Instagram', label: 'Feed + Stories + Carousels' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Feed posts — quotes, tips, before & after', 'Nutrition & workout content', 'Client-getters — free call, lead magnet, challenge promo', 'Carousels that get saved & shared', 'Stories — polls, Q&A, link-in-bio', 'Works in free Canva, no subscription'],
@@ -207,7 +207,11 @@ function FeaturedTracker({ t }: { t: Tracker }) {
                 ))}
               </ul>
               <div className="flex flex-wrap items-center gap-4">
-                <span className="text-3xl font-extrabold text-slate-900">{t.price}</span>
+                <span className="flex items-baseline gap-2">
+                  <span className="text-3xl font-extrabold text-slate-900">{t.price}</span>
+                  {t.originalPrice && <span className="text-base font-medium text-slate-400 line-through">{t.originalPrice}</span>}
+                  {t.originalPrice && <span className="text-xs font-bold" style={{ color: '#059669' }}>43% off</span>}
+                </span>
                 <a href={t.link} target="_blank" rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white shadow-lg transition-transform hover:scale-105"
                   style={{ background: ETSY_ORANGE }}>
@@ -300,7 +304,10 @@ export default function EtsyClient() {
               <p className="text-sm font-medium text-slate-500 mb-3">{item.tagline}</p>
               <p className="text-sm text-slate-600 leading-relaxed mb-5 flex-1">{item.description}</p>
               <div className="flex items-center justify-between pt-4 border-t border-slate-100">
-                <span className="text-base font-extrabold" style={{ color: '#1f1f1f' }}>{item.price}</span>
+                <span className="flex items-baseline gap-1.5">
+                  <span className="text-base font-extrabold" style={{ color: '#1f1f1f' }}>{item.price}</span>
+                  {item.originalPrice && <span className="text-xs font-medium text-slate-400 line-through">{item.originalPrice}</span>}
+                </span>
                 {item.link ? (
                   <a href={item.link} target="_blank" rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-sm font-semibold text-white px-4 py-2 rounded-lg transition-transform hover:scale-105"
