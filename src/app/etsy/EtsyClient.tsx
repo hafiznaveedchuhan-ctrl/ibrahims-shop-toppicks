@@ -86,7 +86,7 @@ const TRACKERS: Tracker[] = [
     badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily Launch Pad (60-sec plan)', 'Dopamine Menu', 'The DONE List', 'Focus & body-doubling log', 'Habit streaks + reward bank', 'Overwhelm Reset'],
     media: [
-      { type: 'video', src: '/media/adhd-preview.mp4', poster: '/images/etsy/adhd-preview-poster.jpg', label: 'Video' },
+      { type: 'youtube', src: 'QrpsxEMBhis', label: 'Video' },
       { type: 'image', src: '/images/etsy/adhd-hero.jpg', label: 'Cover' },
       { type: 'image', src: '/images/etsy/adhd-dopamine.jpg', label: 'Dopamine Menu' },
       { type: 'image', src: '/images/etsy/adhd-inside.jpg', label: "What's inside" },
@@ -105,7 +105,7 @@ const TRACKERS: Tracker[] = [
     badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily planner + tracker', 'The 5 daily fat-loss levers', '30-day habit grid (8 habits)', 'Measurements & non-scale wins', 'Meal, movement & sleep logs', 'Protein + fibre cheat sheet'],
     media: [
-      { type: 'video', src: '/media/reset-preview.mp4', poster: '/images/etsy/reset-preview-poster.jpg', label: 'Video' },
+      { type: 'youtube', src: 'GaTJ_5maBHw', label: 'Video' },
       { type: 'image', src: '/images/etsy/reset-hero.jpg', label: 'Cover' },
       { type: 'image', src: '/images/etsy/reset-levers.jpg', label: '5 Levers' },
       { type: 'image', src: '/images/etsy/reset-daily.jpg', label: 'Daily tracker' },
@@ -144,7 +144,7 @@ const TRACKERS: Tracker[] = [
     badges: [{ icon: 'LayoutTemplate', label: '70 Templates' }, { icon: 'Palette', label: '3 Colourways' }, { icon: 'Instagram', label: 'Feed + Stories + Carousels' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Feed posts — quotes, tips, before & after', 'Nutrition & workout content', 'Client-getters — free call, lead magnet, challenge promo', 'Carousels that get saved & shared', 'Stories — polls, Q&A, link-in-bio', 'Works in free Canva, no subscription'],
     media: [
-      { type: 'video', src: '/media/fitness-preview.mp4', poster: '/images/etsy/fitness-preview-poster.jpg', label: 'Video' },
+      { type: 'youtube', src: '30Z50QRg97g', label: 'Video' },
       { type: 'image', src: '/images/etsy/fitness-hero.jpg', label: 'Cover' },
       { type: 'image', src: '/images/etsy/fitness-feed.jpg', label: 'Feed preview' },
       { type: 'image', src: '/images/etsy/fitness-inside.jpg', label: "What's inside" },
