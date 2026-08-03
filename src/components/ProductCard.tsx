@@ -84,7 +84,7 @@ export default function ProductCard({ product, featured = false }: { product: Pr
             <ShoppingCart className="w-4 h-4" />
             Buy on AliExpress
           </a>
-          <Link href={`/products#product-${product.id}`}
+          <Link href={`/products/#product-${product.id}`}
             className="px-4 py-3 rounded-xl border border-slate-700 hover:border-emerald-500/50 text-slate-500 hover:text-slate-800 transition-all flex items-center">
             <ExternalLink className="w-4 h-4" />
           </Link>

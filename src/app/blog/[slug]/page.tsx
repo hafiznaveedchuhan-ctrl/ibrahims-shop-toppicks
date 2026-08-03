@@ -55,7 +55,7 @@ export default function BlogArticle({ params }: { params: { slug: string } }) {
         <section className="relative pt-32 pb-10 overflow-hidden">
           <div className="absolute inset-0 bg-dots opacity-20" />
           <div className="relative max-w-3xl mx-auto px-6">
-            <Link href="/blog" className="inline-flex items-center gap-1.5 text-sm font-outfit text-slate-500 hover:text-slate-800 mb-6 transition-colors">
+            <Link href="/blog/" className="inline-flex items-center gap-1.5 text-sm font-outfit text-slate-500 hover:text-slate-800 mb-6 transition-colors">
               <ArrowLeft className="w-4 h-4" /> All Articles
             </Link>
             <div className="flex items-center gap-3 mb-4">
@@ -99,7 +99,7 @@ export default function BlogArticle({ params }: { params: { slug: string } }) {
       <section className="relative pt-32 pb-10 overflow-hidden">
         <div className="absolute inset-0 bg-dots opacity-20" />
         <div className="relative max-w-3xl mx-auto px-6">
-          <Link href="/blog" className="inline-flex items-center gap-1.5 text-sm font-outfit text-slate-500 hover:text-slate-800 mb-6 transition-colors">
+          <Link href="/blog/" className="inline-flex items-center gap-1.5 text-sm font-outfit text-slate-500 hover:text-slate-800 mb-6 transition-colors">
             <ArrowLeft className="w-4 h-4" /> All Articles
           </Link>
           <div className="flex items-center gap-3 mb-4">

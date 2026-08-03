@@ -116,7 +116,7 @@ export default function Navbar() {
                 <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current"><path d="M23 7.5a3 3 0 0 0-2.1-2.1C19 5 12 5 12 5s-7 0-8.9.4A3 3 0 0 0 1 7.5 31 31 0 0 0 .6 12 31 31 0 0 0 1 16.5a3 3 0 0 0 2.1 2.1C5 19 12 19 12 19s7 0 8.9-.4a3 3 0 0 0 2.1-2.1A31 31 0 0 0 23.4 12 31 31 0 0 0 23 7.5zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg>
               </a>
             </div>
-            <a href="/shop-now"
+            <a href="/shop-now/"
               className="btn-primary text-sm font-semibold px-5 py-2.5 rounded-xl flex items-center gap-2">
               <ShoppingCart className="w-4 h-4" />
               Shop Now
@@ -133,7 +133,7 @@ export default function Navbar() {
         {/* ── ROW 2: featured pills (desktop) ── */}
         <div className="hidden md:flex items-center justify-center gap-5 mt-3 pt-3"
           style={{ borderTop: '1px solid rgba(15,23,42,0.06)' }}>
-          <Link href="/promotions"
+          <Link href="/promotions/"
             className="text-sm font-bold flex items-center gap-1.5 px-4 py-1.5 rounded-xl transition-all duration-200 hover:scale-105"
             style={{
               background: 'linear-gradient(135deg, rgba(244,63,94,0.12), rgba(184,134,11,0.12))',
@@ -143,7 +143,7 @@ export default function Navbar() {
             <Tag className="w-3.5 h-3.5" />
             Promotions
           </Link>
-          <Link href="/digital-store"
+          <Link href="/digital-store/"
             className="text-sm font-bold flex items-center gap-1.5 px-4 py-1.5 rounded-xl transition-all duration-200 hover:scale-105"
             style={{
               background: 'linear-gradient(135deg, rgba(124,58,237,0.1), rgba(244,63,94,0.1))',
@@ -153,7 +153,7 @@ export default function Navbar() {
             <Package className="w-3.5 h-3.5" />
             Digital Store
           </Link>
-          <Link href="/etsy"
+          <Link href="/etsy/"
             className="text-sm font-bold flex items-center gap-1.5 px-4 py-1.5 rounded-xl transition-all duration-200 hover:scale-105"
             style={{
               background: 'linear-gradient(135deg, rgba(241,100,30,0.12), rgba(255,138,76,0.12))',
@@ -175,25 +175,25 @@ export default function Navbar() {
               {label}
             </Link>
           ))}
-          <Link href="/promotions" onClick={() => setMobileOpen(false)}
+          <Link href="/promotions/" onClick={() => setMobileOpen(false)}
             className="text-sm font-bold py-2.5 px-4 rounded-xl flex items-center gap-2"
             style={{ background: 'linear-gradient(135deg, rgba(244,63,94,0.08), rgba(184,134,11,0.08))', color: '#e11d48', border: '1px solid rgba(244,63,94,0.25)' }}>
             <Tag className="w-4 h-4" />
             Promotions 🔥
           </Link>
-          <Link href="/digital-store" onClick={() => setMobileOpen(false)}
+          <Link href="/digital-store/" onClick={() => setMobileOpen(false)}
             className="text-sm font-bold py-2.5 px-4 rounded-xl flex items-center gap-2"
             style={{ background: 'linear-gradient(135deg, rgba(124,58,237,0.08), rgba(244,63,94,0.08))', color: '#7c3aed', border: '1px solid rgba(124,58,237,0.2)' }}>
             <Package className="w-4 h-4" />
             Digital Store ✨
           </Link>
-          <Link href="/etsy" onClick={() => setMobileOpen(false)}
+          <Link href="/etsy/" onClick={() => setMobileOpen(false)}
             className="text-sm font-bold py-2.5 px-4 rounded-xl flex items-center gap-2"
             style={{ background: 'linear-gradient(135deg, rgba(241,100,30,0.1), rgba(255,138,76,0.1))', color: '#F1641E', border: '1px solid rgba(241,100,30,0.25)' }}>
             <Store className="w-4 h-4" />
             Etsy Shop
           </Link>
-          <a href="/shop-now" className="btn-primary text-sm font-semibold px-5 py-3 rounded-xl text-center flex items-center justify-center gap-2">
+          <a href="/shop-now/" className="btn-primary text-sm font-semibold px-5 py-3 rounded-xl text-center flex items-center justify-center gap-2">
             <ShoppingCart className="w-4 h-4" />
             Shop Now
           </a>

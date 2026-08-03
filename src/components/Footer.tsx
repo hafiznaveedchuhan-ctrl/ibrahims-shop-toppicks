@@ -46,21 +46,21 @@ export default function Footer() {
               </Link>
             ))}
             {/* ── NEW: Promotions in footer nav ── */}
-            <Link href="/promotions"
+            <Link href="/promotions/"
               className="flex items-center gap-1.5 font-outfit text-sm font-bold py-2.5 hover:translate-x-1 transform duration-200 transition-all mt-1"
               style={{ color: '#fb7185' }}>
               <Tag className="w-3.5 h-3.5" />
               Promotions 🔥
             </Link>
             {/* ── NEW: Digital Store in footer nav ── */}
-            <Link href="/digital-store"
+            <Link href="/digital-store/"
               className="flex items-center gap-1.5 font-outfit text-sm font-bold py-2.5 hover:translate-x-1 transform duration-200 transition-all mt-1"
               style={{ color: '#a78bfa' }}>
               <Package className="w-3.5 h-3.5" />
               Digital Store ✨
             </Link>
             {/* ── NEW: Shopify Studio (own services) in footer nav ── */}
-            <Link href="/shopify-studio"
+            <Link href="/shopify-studio/"
               className="flex items-center gap-1.5 font-outfit text-sm font-bold py-2.5 hover:translate-x-1 transform duration-200 transition-all mt-1"
               style={{ color: '#34d399' }}>
               <Store className="w-3.5 h-3.5" />

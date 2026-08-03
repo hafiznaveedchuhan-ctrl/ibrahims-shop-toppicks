@@ -70,7 +70,7 @@ export default function ContactPage() {
             {/* Product Links */}
             <div className="glass rounded-3xl p-6 border border-emerald-500/20 hover-lift hover-glow-green transition-all">
               <p className="font-outfit text-sm text-slate-500 mb-4">Browse all products on one page:</p>
-              <a href="/products"
+              <a href="/products/"
                 className="flex items-center justify-center gap-2 py-3 rounded-xl text-white font-outfit font-semibold text-sm w-full"
                 style={{ background: 'linear-gradient(135deg, #047857, #065f46)' }}>
                 Shop All Products <ExternalLink className="w-4 h-4" />

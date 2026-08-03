@@ -230,7 +230,7 @@ export default function DigitalStorePage() {
       {/* PHYSICAL PRODUCTS CTA */}
       <section className="py-16 px-6 text-center" style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}>
         <p className="text-slate-400 mb-4 font-outfit">Also looking for physical products?</p>
-        <Link href="/products"
+        <Link href="/products/"
           className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-bold text-white transition-all hover:scale-105"
           style={{ background: 'linear-gradient(135deg, #7c3aed, #f43f5e)' }}>
           Browse All AliExpress Products <ArrowRight className="w-5 h-5" />

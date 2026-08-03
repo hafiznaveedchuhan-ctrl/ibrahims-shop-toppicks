@@ -55,7 +55,7 @@ export default function ProductDetail({ product: p, allProducts }: { product: Pr
         <nav className="flex items-center gap-2 text-sm font-outfit text-slate-400">
           <Link href="/" className="hover:text-slate-600">Home</Link>
           <span>/</span>
-          <Link href="/products" className="hover:text-slate-600">Products</Link>
+          <Link href="/products/" className="hover:text-slate-600">Products</Link>
           <span>/</span>
           <span className="text-slate-600">{p.shortName || p.name}</span>
         </nav>
@@ -63,7 +63,7 @@ export default function ProductDetail({ product: p, allProducts }: { product: Pr
 
       {/* Back nav */}
       <div className="pb-4 px-6 max-w-7xl mx-auto">
-        <Link href="/products" className="inline-flex items-center gap-2 text-slate-400 hover:text-slate-600 transition-colors font-outfit text-sm">
+        <Link href="/products/" className="inline-flex items-center gap-2 text-slate-400 hover:text-slate-600 transition-colors font-outfit text-sm">
           <ArrowLeft className="w-4 h-4" /> Back to All Products
         </Link>
       </div>

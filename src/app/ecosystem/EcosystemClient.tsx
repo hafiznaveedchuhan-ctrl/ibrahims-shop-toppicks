@@ -193,10 +193,10 @@ export default function EcosystemClient() {
           <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-3">Start with the best picks</h2>
           <p className="text-white/90 mb-6 max-w-xl mx-auto">Browse hand-picked products, digital tools and trackers — all curated, all trusted.</p>
           <div className="flex flex-wrap items-center justify-center gap-3">
-            <Link href="/products" className="inline-flex items-center gap-2 bg-white px-6 py-3 rounded-xl font-bold shadow-lg transition-transform hover:scale-105 text-purple-700">
+            <Link href="/products/" className="inline-flex items-center gap-2 bg-white px-6 py-3 rounded-xl font-bold shadow-lg transition-transform hover:scale-105 text-purple-700">
               <Star className="w-5 h-5" /> Explore Products
             </Link>
-            <Link href="/etsy" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-white border border-white/40 transition-colors hover:bg-white/10">
+            <Link href="/etsy/" className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-bold text-white border border-white/40 transition-colors hover:bg-white/10">
               <Store className="w-5 h-5" /> Etsy Digital Shop
             </Link>
           </div>

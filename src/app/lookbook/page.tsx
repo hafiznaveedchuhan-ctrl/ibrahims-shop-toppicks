@@ -112,10 +112,10 @@ export default function LookbookPage() {
             🇺🇸 USA · 🇬🇧 UK · 🇩🇪 Germany · 🇧🇷 Brazil · 🇰🇷 Korea · 🇨🇦 Canada · 🌍 Worldwide
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/products" className="btn-primary inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-semibold text-lg">
+            <Link href="/products/" className="btn-primary inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-semibold text-lg">
               🛒 Shop All Products
             </Link>
-            <Link href="/shop-now" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-semibold text-lg"
+            <Link href="/shop-now/" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-semibold text-lg"
               style={{ background: 'white', color: '#0f172a', border: '2px solid #e2e8f0', boxShadow: '0 4px 15px rgba(0,0,0,0.08)' }}>
               ⚡ Quick Shop All Links
             </Link>
@@ -177,7 +177,7 @@ export default function LookbookPage() {
               <p className="text-sm" style={{ color: '#64748b' }}>
                 💡 Slides auto-advance every 3 seconds. Click arrows to navigate manually.
               </p>
-              <Link href="/products" className="text-sm font-semibold" style={{ color: '#7c3aed' }}>
+              <Link href="/products/" className="text-sm font-semibold" style={{ color: '#7c3aed' }}>
                 View All Products →
               </Link>
             </div>
@@ -318,12 +318,12 @@ export default function LookbookPage() {
             Full buyer protection on every order. Zero risk.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link href="/products"
+            <Link href="/products/"
               className="inline-flex items-center gap-2 px-10 py-4 rounded-2xl font-bold text-lg"
               style={{ background: 'white', color: '#7c3aed' }}>
               🛒 See All Products
             </Link>
-            <Link href="/shop-now"
+            <Link href="/shop-now/"
               className="inline-flex items-center gap-2 px-10 py-4 rounded-2xl font-bold text-lg"
               style={{ background: 'rgba(255,255,255,0.15)', color: 'white', border: '2px solid rgba(255,255,255,0.3)' }}>
               ⚡ Quick Shop All Links

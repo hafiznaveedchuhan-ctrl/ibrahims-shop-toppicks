@@ -328,17 +328,17 @@ export default function ChatWidget() {
 
             {/* Quick links */}
             <div className="px-4 pt-3 pb-1 flex gap-2" style={{ background: '#0b1020' }}>
-              <Link href="/promotions" onClick={() => setIsOpen(false)}
+              <Link href="/promotions/" onClick={() => setIsOpen(false)}
                 className="flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full transition-all hover:scale-105"
                 style={{ background: 'rgba(244,63,94,0.14)', border: '1px solid rgba(244,63,94,0.4)', color: '#fb7185' }}>
                 <Tag className="w-3.5 h-3.5" /> Promotions
               </Link>
-              <Link href="/digital-store" onClick={() => setIsOpen(false)}
+              <Link href="/digital-store/" onClick={() => setIsOpen(false)}
                 className="flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full transition-all hover:scale-105"
                 style={{ background: 'rgba(124,58,237,0.14)', border: '1px solid rgba(124,58,237,0.4)', color: '#a78bfa' }}>
                 <Package className="w-3.5 h-3.5" /> Digital Store
               </Link>
-              <Link href="/shopify-studio" onClick={() => setIsOpen(false)}
+              <Link href="/shopify-studio/" onClick={() => setIsOpen(false)}
                 className="flex items-center gap-1.5 text-xs font-bold px-3 py-1.5 rounded-full transition-all hover:scale-105"
                 style={{ background: 'rgba(16,185,129,0.14)', border: '1px solid rgba(16,185,129,0.4)', color: '#34d399' }}>
                 <Store className="w-3.5 h-3.5" /> Shopify Studio

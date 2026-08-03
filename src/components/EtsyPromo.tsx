@@ -32,7 +32,7 @@ export default function EtsyPromo() {
               </div>
             </div>
             <div className="flex flex-col gap-3 w-full md:w-auto">
-              <Link href="/etsy"
+              <Link href="/etsy/"
                 className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-2xl font-bold whitespace-nowrap transition-all hover:gap-3 bg-white"
                 style={{ color: '#F1641E', boxShadow: '0 10px 30px rgba(0,0,0,0.15)' }}>
                 Explore our Etsy shop <ArrowRight className="w-5 h-5" />

@@ -133,7 +133,7 @@ export default function PromotionsPage() {
       {/* CROSS CTA */}
       <section className="py-16 px-6 text-center" style={{ borderTop: '1px solid rgba(255,255,255,0.06)' }}>
         <p className="text-[#94a3b8] mb-4">Looking for more hand-picked finds?</p>
-        <Link href="/products"
+        <Link href="/products/"
           className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-bold text-white transition-all hover:scale-105"
           style={{ background: 'linear-gradient(135deg, #7c3aed, #f43f5e)' }}>
           Browse All Products <ArrowRight className="w-5 h-5" />

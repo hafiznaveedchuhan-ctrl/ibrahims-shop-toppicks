@@ -40,11 +40,11 @@ export default function Home() {
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="/products" className="btn-primary inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-semibold text-lg">
+            <a href="/products/" className="btn-primary inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-semibold text-lg">
               <Eye className="w-5 h-5" />
               View All Products
             </a>
-            <a href="/shop-now" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-semibold text-lg"
+            <a href="/shop-now/" className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl font-semibold text-lg"
               style={{background:'white',color:'#0f172a',border:'2px solid #e2e8f0',boxShadow:'0 4px 15px rgba(0,0,0,0.08)'}}>
               Quick Shop All Links
               <ExternalLink className="w-4 h-4" />
@@ -90,7 +90,7 @@ export default function Home() {
 
           {/* View All CTA */}
           <div className="text-center mt-12">
-            <a href="/products" className="inline-flex items-center gap-3 px-10 py-4 rounded-2xl font-bold text-lg text-white"
+            <a href="/products/" className="inline-flex items-center gap-3 px-10 py-4 rounded-2xl font-bold text-lg text-white"
               style={{background:'linear-gradient(135deg,#7c3aed,#f43f5e)',boxShadow:'0 8px 30px rgba(124,58,237,0.3)'}}>
               <Eye className="w-5 h-5" />
               Read Full Details — All Products
@@ -185,7 +185,7 @@ export default function Home() {
             ))}
           </div>
           <div className="text-center mt-8">
-            <Link href="/digital-store" className="font-outfit text-sm font-semibold text-slate-600 hover:text-slate-900 inline-flex items-center gap-1.5">
+            <Link href="/digital-store/" className="font-outfit text-sm font-semibold text-slate-600 hover:text-slate-900 inline-flex items-center gap-1.5">
               See full details <ChevronRight className="w-4 h-4" />
             </Link>
           </div>
@@ -210,12 +210,12 @@ export default function Home() {
           <p className="text-lg mb-2" style={{color:'#94a3b8'}}>premium products. Verified suppliers. Ships free worldwide.</p>
           <p className="text-sm mb-8" style={{color:'#cbd5e1'}}>Curated for shoppers across USA, UK, Germany, Brazil & Korea</p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="/products" className="btn-primary inline-flex items-center gap-2 px-10 py-4 rounded-2xl font-bold text-lg">
+            <a href="/products/" className="btn-primary inline-flex items-center gap-2 px-10 py-4 rounded-2xl font-bold text-lg">
               <Eye className="w-5 h-5" />
               See All Products
               <ChevronRight className="w-5 h-5" />
             </a>
-            <a href="/shop-now" className="inline-flex items-center gap-2 px-10 py-4 rounded-2xl font-bold text-lg"
+            <a href="/shop-now/" className="inline-flex items-center gap-2 px-10 py-4 rounded-2xl font-bold text-lg"
               style={{background:'rgba(255,255,255,0.1)',color:'white',border:'2px solid rgba(255,255,255,0.2)'}}>
               Quick Shop All Links
               <ExternalLink className="w-4 h-4" />
