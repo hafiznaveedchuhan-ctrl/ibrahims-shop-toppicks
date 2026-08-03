@@ -331,7 +331,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This tracker is a self-management tool, not medical advice — always share your results with a qualified doctor.</p></div>
 
-<p class="mb-6">Explore more at <a href="/etsy" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+<p class="mb-6">Explore more at <a href="/etsy/" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
   },
   {
     slug:"pinterest-to-profit-system", t:"Pinterest to Profit System 2026 — Turn Pins Into a Real Income Stream", cat:"Make Money Online", min:"7 min", emoji:"📌", tag:"Most Popular",
@@ -543,7 +543,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This tracker is a self-management tool, not medical advice or a diagnosis. Always work with your doctor or dietitian.</p></div>
 
-<p class="mb-6">Explore more at <a href="/etsy" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+<p class="mb-6">Explore more at <a href="/etsy/" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
   },
   {
     slug:'chronic-illness-tracker-printable', t:'Chronic Illness Symptom & Flare Tracker Printable 2026 — For the Days No One Understands', cat:'Health & Printables', min:'6 min', emoji:'💜', tag:'New',
@@ -579,7 +579,7 @@ export const blogPosts: BlogPost[] = [
 
 <div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This is a self-management and communication tool, not medical advice. Always work with your medical team.</p></div>
 
-<p class="mb-6">Explore more at <a href="/etsy" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+<p class="mb-6">Explore more at <a href="/etsy/" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
   },
   {
     slug:'adhd-planner-printable', t:'ADHD Planner Printable 2026 — A Focus Planner + Dopamine & Habit Tracker Built for Your Brain', cat:'Planners & Focus', min:'6 min', emoji:'⚡', tag:"Editor's Pick",
@@ -615,7 +615,109 @@ export const blogPosts: BlogPost[] = [
 
 <div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This is a planning & self-management tool, not medical advice. If you suspect ADHD, seek a professional assessment.</p></div>
 
-<p class="mb-6">Explore more at <a href="/etsy" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+<p class="mb-6">Explore more at <a href="/etsy/" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+  },
+  {
+    slug:'30-day-body-reset-printable', t:'30-Day Body Reset Planner 2026 — Sustainable Fat Loss for Every Woman', cat:'Health & Printables', min:'6 min', emoji:'🌿', tag:'New',
+    desc:'A kind, no-crash-diet 19-page planner + tracker for women of every age, size and shape. Track the 5 habits that drive fat loss — protein, movement, steps, water and sleep. Instant download.', author:"IBRAHIM'S SHOP", date:"2026-07-28",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>This is not a crash diet, and it never asks you to starve.</strong> It's a 19-page planner + tracker built around 5 daily habits that actually move the needle.</p>
+
+<p class="mb-6">The 30-Day Body Reset is a habit-first planner for women of every age, size and shape. Instead of a rigid meal plan, it tracks the 5 daily levers that drive sustainable fat loss — protein, movement, steps, water and sleep — plus the wins the scale can't show. Print unlimited, forever.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/etsy/reset-hero.jpg" alt="30-Day Body Reset planner and tracker" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Built around habits, not restriction</h2>
+<p class="mb-6">A daily planner + tracker for meals, water and the 5 core habits, a 30-day habit grid (8 habits), a body measurements tracker, a non-scale victories page, a cravings & emotional-eating check-in, and a weekly reflection & reset. In 3 colour themes and 4 sizes.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What you get</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>19 pages — planner + tracker in one</li>
+  <li>The 5 daily fat-loss levers (protein, movement, steps, water, sleep)</li>
+  <li>30-day habit grid + body measurements tracker</li>
+  <li>Non-scale victories + cravings check-in</li>
+  <li>Sleep & recovery log, weekly reflection & reset</li>
+  <li>Protein + fibre cheat sheet</li>
+  <li>3 colours (Coral, Sage, Berry) + 4 sizes</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Women who want a sustainable, shame-free way to build habits and track real progress — not another crash diet.</p>
+
+<div class="text-center my-8">
+<a href="https://www.etsy.com/listing/4539383141/30-day-body-reset-planner-habit-fat-loss" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#ef6f57">Get It on Etsy — $5.13</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Honest note:</strong> This planner is a wellness and habit-tracking tool for general education and motivation, not medical advice. If you're pregnant, breastfeeding, have a medical condition, or a history of disordered eating, please talk to a healthcare professional first.</p></div>
+
+<p class="mb-6">Explore more at <a href="/etsy/" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+  },
+  {
+    slug:'authentic-achar-bible-recipes', t:'The Authentic Achar Bible 2026 — 35 Traditional Pakistani & Indian Achar Recipes', cat:'Recipes & Cookbooks', min:'6 min', emoji:'🥭', tag:'New',
+    desc:'A 44-page digital cookbook of 35 traditional Pakistani & Indian achar recipes — from Punjabi Aam ka Achar to Sindhi Shikarpuri — plus the real science of pickling. Instant download.', author:"IBRAHIM'S SHOP", date:"2026-07-28",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>The jar your mother or grandmother never wrote the recipe down for — now it is.</strong></p>
+
+<p class="mb-6">The Authentic Achar Bible is a 44-page digital cookbook with 35 traditional Pakistani and Indian achar recipes — from the legendary Punjabi Aam ka Achar to Sindh's famous Shikarpuri, plus quick 15-minute pickles. No shortcuts, no fake flavours — real family methods, explained simply enough for a complete beginner. Every recipe is written in both grams/ml and US cups/oz.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/etsy/achar-hero.jpg" alt="The Authentic Achar Bible digital cookbook" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Why this book is different</h2>
+<p class="mb-6">It teaches the WHY, not just the steps — the 4 Pillars of Achar (salt, oil, acid, spice) so your pickles actually last. A full troubleshooting chapter covers mould, bitterness, soft pickles and cloudy oil. Jar sterilisation and safety are done properly, and a clickable table of contents lets you jump straight to any recipe.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What's inside (44 pages)</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>The 4 Pillars of Achar — the science of preserving</li>
+  <li>Spice glossary + jar sterilisation and safety</li>
+  <li>The secret of sun-maturing + a full troubleshooting guide</li>
+  <li>35 recipes — mango, citrus, chilli & garlic, mixed & regional, vegetable specialties, instant & everyday, chutneys and bonus recipes</li>
+  <li>Master Achar Masala base recipe + shelf-life chart</li>
+  <li>3 PDF files: full-colour digital, ink-friendly printable, and setup instructions</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Anyone who wants to make real, traditional achar at home — or misses the taste of a jar that used to sit on the windowsill.</p>
+
+<div class="text-center my-8">
+<a href="https://www.etsy.com/listing/4540552216/authentic-pakistani-indian-achar-recipes" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#b91c1c">Get It on Etsy — $7.98</a>
+</div>
+
+<div class="glass rounded-2xl p-5 border border-violet-500/20 mb-6"><p class="text-sm"><strong>Good to know:</strong> Vegan and gluten-free, no artificial preservatives. This is a digital product — no physical item is shipped, and for personal use only.</p></div>
+
+<p class="mb-6">Explore more at <a href="/etsy/" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
+  },
+  {
+    slug:'fitness-coach-instagram-templates', t:'Fitness Coach Instagram Templates 2026 — 70 Editable Canva Templates for Coaches', cat:'Templates & Canva', min:'6 min', emoji:'💪', tag:'New',
+    desc:'70 editable Canva templates for fitness, personal training and wellness coaches — feed posts, carousels, stories and client-getters. Works in free Canva, no subscription needed.', author:"IBRAHIM'S SHOP", date:"2026-07-28",
+    body:`<p class="text-lg text-slate-800 mb-6"><strong>Post like a pro in minutes, not hours — without spending your evenings in Canva.</strong></p>
+
+<p class="mb-6">This editable Canva bundle is made for fitness, personal training and wellness coaches who want a consistent, premium feed that actually attracts clients. Open it in Canva, swap the text and photos, and post. That's it.</p>
+
+<div class="my-8">
+<img src="https://ibrahimtoppicks.com/images/etsy/fitness-hero.jpg" alt="Fitness Coach Instagram Templates in Canva" class="w-full rounded-2xl" />
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">70 editable templates, 3 colourways</h2>
+<p class="mb-6">Feed posts (quotes, tips, myth vs fact, before & after, testimonials), nutrition and workout content, client-getters (free-call bookings, lead magnets, challenge promos), carousels that get saved and shared, Stories (polls, Q&amp;A, link-in-bio) and a blank on-brand base — all in Sage, Terracotta and Cream.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Why coaches love it</h2>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>Works in FREE Canva — no paid subscription needed</li>
+  <li>Fully editable text, photos, colours and fonts</li>
+  <li>A cohesive, premium look that makes your profile stand out</li>
+  <li>Batch a month of content in one sitting</li>
+</ul>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Who it is for</h2>
+<p class="mb-6">Fitness coaches, personal trainers, online coaches, wellness &amp; health coaches, nutritionists, gym owners and studios.</p>
+
+<div class="text-center my-8">
+<a href="https://www.etsy.com/listing/4546422979/fitness-coach-instagram-templates-canva" target="_blank" rel="noopener" class="inline-block font-semibold text-white px-7 py-3.5 rounded-xl" style="background:#6366f1">Get It on Etsy — $13.68</a>
+</div>
+
+<p class="mb-6">Explore more at <a href="/etsy/" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
   },
 ]
 

@@ -1,5 +1,6 @@
 'use client'
 import { useState } from 'react'
+import Link from 'next/link'
 import * as Lucide from 'lucide-react'
 import { ArrowRight, Download, Star, Check, Clock, Store, Play } from 'lucide-react'
 import { etsyItems, ETSY_CATEGORIES, ETSY_SHOP } from '@/lib/etsy-data'
@@ -22,7 +23,7 @@ function Sparkle({ className, color = ETSY_ORANGE }: { className?: string; color
 /* ---- Featured live products ---- */
 type Media = { type: 'video' | 'youtube' | 'image'; src: string; poster?: string; label: string }
 type Badge = { icon: string; label: string }
-type Tracker = { key: string; name: string; blurb: string; price: string; originalPrice?: string; link: string; badges: Badge[]; features: string[]; media: Media[] }
+type Tracker = { key: string; name: string; blurb: string; price: string; originalPrice?: string; link: string; blogSlug: string; badges: Badge[]; features: string[]; media: Media[] }
 
 const TRACKERS: Tracker[] = [
   {
@@ -31,6 +32,7 @@ const TRACKERS: Tracker[] = [
     blurb: 'A complete printable diary to log every attack, uncover your triggers, and walk into your next doctor visit fully prepared.',
     price: '$5.69', originalPrice: '$9.99',
     link: 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache',
+    blogSlug: 'migraine-tracker-printable',
     badges: [{ icon: 'FileText', label: '14 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily & weekly logs', 'Monthly + yearly overview', 'Trigger Pattern Finder', 'Food & sleep tracker', 'Doctor visit summary', 'Self-care & affirmations'],
     media: [
@@ -48,6 +50,7 @@ const TRACKERS: Tracker[] = [
     blurb: 'An 18-page printable to log symptoms, cycle, blood sugar and labs — with an insulin log and pattern finder most trackers skip. Spot your triggers and walk in prepared.',
     price: '$5.13', originalPrice: '$9.00',
     link: 'https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-insulin-cycle',
+    blogSlug: 'pcos-tracker-printable',
     badges: [{ icon: 'FileText', label: '18 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily symptom + cycle log', 'Insulin & blood-sugar log', 'Labs & bloodwork tracker', 'Symptom Pattern Finder', 'Meal & movement logs', 'Doctor visit summary'],
     media: [
@@ -66,6 +69,7 @@ const TRACKERS: Tracker[] = [
     blurb: 'An 18-page printable for pain, fatigue and flares — with a body map, energy/spoons tracker and doctor summary. For the days no one else understands.',
     price: '$5.13', originalPrice: '$9.00',
     link: 'https://www.etsy.com/listing/4538829864/chronic-illness-symptom-tracker-pain',
+    blogSlug: 'chronic-illness-tracker-printable',
     badges: [{ icon: 'FileText', label: '18 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily pain & fatigue log', 'Energy / spoons tracker', 'Pain body map', 'Flare tracker', 'Trigger Pattern Finder', 'Doctor visit summary'],
     media: [
@@ -83,6 +87,7 @@ const TRACKERS: Tracker[] = [
     blurb: 'A bold planner + tracker built for how ADHD brains actually work — daily launch pad, dopamine menu, done list, habit streaks and an overwhelm reset.',
     price: '$6.84', originalPrice: '$12.00',
     link: 'https://www.etsy.com/listing/4538837295/adhd-planner-printable-dopamine-habit',
+    blogSlug: 'adhd-planner-printable',
     badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily Launch Pad (60-sec plan)', 'Dopamine Menu', 'The DONE List', 'Focus & body-doubling log', 'Habit streaks + reward bank', 'Overwhelm Reset'],
     media: [
@@ -102,6 +107,7 @@ const TRACKERS: Tracker[] = [
     blurb: 'A kind, sustainable fat-loss + healthy-habit planner and tracker for women of every age, size and shape — no crash diets. Track the 5 habits that actually work, plus the wins the scale can’t see.',
     price: '$5.13', originalPrice: '$9.00',
     link: 'https://www.etsy.com/listing/4539383141/30-day-body-reset-planner-habit-fat-loss',
+    blogSlug: '30-day-body-reset-printable',
     badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily planner + tracker', 'The 5 daily fat-loss levers', '30-day habit grid (8 habits)', 'Measurements & non-scale wins', 'Meal, movement & sleep logs', 'Protein + fibre cheat sheet'],
     media: [
@@ -122,6 +128,7 @@ const TRACKERS: Tracker[] = [
     blurb: 'The recipe your mother or grandmother never wrote down — now it is. 35 traditional Pakistani & Indian achar recipes explained simply enough for a first-timer, with the real science behind why pickles actually last.',
     price: '$7.98', originalPrice: '$14.00',
     link: 'https://www.etsy.com/listing/4540552216/authentic-pakistani-indian-achar-recipes',
+    blogSlug: 'authentic-achar-bible-recipes',
     badges: [{ icon: 'BookOpen', label: '44 Pages' }, { icon: 'ChefHat', label: '35 Recipes' }, { icon: 'FileText', label: '3 PDF Files' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Punjabi Aam ka Achar & Sindhi Shikarpuri', 'The 4 Pillars of Achar — salt, oil, acid, spice', 'Full troubleshooting guide (mould, bitterness, soft pickles)', 'Every recipe in grams/ml + US cups/oz', 'Clickable table of contents', 'Spice glossary + jar sterilisation guide'],
     media: [
@@ -141,6 +148,7 @@ const TRACKERS: Tracker[] = [
     blurb: '70 editable Canva templates built for fitness, personal training and wellness coaches who want a premium, consistent feed that actually attracts clients — swap the text and photos, then post.',
     price: '$13.68', originalPrice: '$24.00',
     link: 'https://www.etsy.com/listing/4546422979/fitness-coach-instagram-templates-canva',
+    blogSlug: 'fitness-coach-instagram-templates',
     badges: [{ icon: 'LayoutTemplate', label: '70 Templates' }, { icon: 'Palette', label: '3 Colourways' }, { icon: 'Instagram', label: 'Feed + Stories + Carousels' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Feed posts — quotes, tips, before & after', 'Nutrition & workout content', 'Client-getters — free call, lead magnet, challenge promo', 'Carousels that get saved & shared', 'Stories — polls, Q&A, link-in-bio', 'Works in free Canva, no subscription'],
     media: [
@@ -160,7 +168,7 @@ function FeaturedTracker({ t }: { t: Tracker }) {
   const [active, setActive] = useState(0)
   const cur = t.media[active]
   return (
-    <section className="px-4 sm:px-6 pb-10">
+    <section id={t.key} className="px-4 sm:px-6 pb-10 scroll-mt-28">
       <div className="max-w-6xl mx-auto">
         <div className="rounded-3xl overflow-hidden border shadow-lg bg-white" style={{ borderColor: 'rgba(241,100,30,0.18)' }}>
           <div className="grid md:grid-cols-2">
@@ -225,6 +233,11 @@ function FeaturedTracker({ t }: { t: Tracker }) {
                   style={{ background: ETSY_ORANGE, boxShadow: '0 4px 0 #b8461a, 0 8px 16px rgba(241,100,30,0.22)' }}>
                   <Store className="w-5 h-5" /> Buy on Etsy <ArrowRight className="w-4 h-4" />
                 </a>
+                <Link href={`/blog/${t.blogSlug}/`}
+                  className="inline-flex items-center gap-2 px-5 py-3 rounded-full font-bold transition-all hover:-translate-y-0.5 active:translate-y-0.5"
+                  style={{ color: ETSY_ORANGE, border: `2px solid ${ETSY_ORANGE}`, background: 'transparent' }}>
+                  <Icon name="BookOpen" color={ETSY_ORANGE} className="w-4 h-4" /> Read the blog
+                </Link>
               </div>
             </div>
           </div>
@@ -291,13 +304,64 @@ export default function EtsyClient() {
           <div className="flex items-center gap-4 bg-white/90 backdrop-blur rounded-2xl pl-3 pr-5 py-3 shadow-lg border max-w-xl"
             style={{ borderColor: 'rgba(241,100,30,0.15)' }}>
             <img src="/images/etsy/founder-photo.jpg" alt="Hafiz — founder of Ibrahim's Shop"
-              className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-cover shrink-0" />
+              className="w-16 h-16 sm:w-20 sm:h-20 rounded-xl object-cover shrink-0" />
             <p className="text-left">
               <span className="font-serif italic block text-sm sm:text-base leading-snug text-slate-900">
                 “Every product here is made, tested and shipped by me — no dropshipping, no filler.”
               </span>
               <span className="text-xs sm:text-sm text-slate-500">— Hafiz, founder of Ibrahim&apos;s Shop</span>
             </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Meet the Creator */}
+      <section className="px-4 sm:px-6 py-14 sm:py-16">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold rotate-1 bg-white"
+              style={{ color: ETSY_ORANGE, border: '2px dashed rgba(241,100,30,0.35)' }}>
+              <Sparkle className="w-4 h-4" /> Meet the Creator
+            </span>
+          </div>
+          <div className="grid md:grid-cols-[300px_1fr] gap-8 md:gap-12 items-center">
+            <div className="relative mx-auto md:mx-0 group max-w-[280px] md:max-w-none">
+              <div className="absolute -inset-3 rounded-[2rem] opacity-60 blur-xl transition-opacity duration-500 group-hover:opacity-90"
+                style={{ background: `linear-gradient(135deg, ${ETSY_ORANGE}, #f59e0b)` }} />
+              <img src="/images/etsy/founder-photo.jpg" alt="Hafiz Naveed Uddin — founder and developer of Ibrahim's Shop"
+                className="relative w-full rounded-[1.75rem] object-cover shadow-2xl transition-transform duration-500 group-hover:scale-[1.02]"
+                style={{ aspectRatio: '3 / 4' }} />
+              <Sparkle className="hidden sm:block absolute -top-3 -right-3 w-8 h-8" color="#f59e0b" />
+            </div>
+            <div>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-1">Hafiz Naveed Uddin</h2>
+              <p className="font-serif italic text-base sm:text-lg mb-4" style={{ color: ETSY_ORANGE }}>
+                Agentic AI Developer &amp; Architect · Full-Stack Engineer · Cloud &amp; DevOps Architect · Cybersecurity Specialist
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-4">
+                By trade I build autonomous AI systems, production web apps and cloud infrastructure. Ibrahim&apos;s Shop
+                is where that same craft meets something more personal — every tracker, planner and template here is
+                designed, coded and shipped by me: the site you&apos;re browsing right now, and the printables themselves.
+              </p>
+              <p className="text-slate-600 leading-relaxed mb-6">
+                Think of me as equal parts <strong>digital creator</strong> and <strong>e-commerce specialist</strong> —
+                I don&apos;t just list products, I engineer the whole experience around them. No dropshipping, no filler,
+                just real files I&apos;d use myself.
+              </p>
+              <div className="flex flex-wrap gap-2 mb-6">
+                {['Agentic AI (MCP)', 'Full-Stack — Next.js & Python', 'Cloud & DevOps — AWS, GCP, Docker, K8s', 'Cybersecurity — SOC & SIEM'].map(skill => (
+                  <span key={skill}
+                    className="px-3 py-1.5 rounded-full text-xs font-semibold transition-all hover:-translate-y-0.5 hover:shadow-md cursor-default"
+                    style={{ background: `${ETSY_ORANGE}14`, color: '#b8461a', border: `1px solid ${ETSY_ORANGE}55` }}>
+                    {skill}
+                  </span>
+                ))}
+              </div>
+              <a href="https://my-journey-murex.vercel.app" target="_blank" rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 text-sm font-bold transition-colors hover:opacity-75" style={{ color: ETSY_ORANGE }}>
+                See my full developer portfolio <ArrowRight className="w-4 h-4" />
+              </a>
+            </div>
           </div>
         </div>
       </section>
