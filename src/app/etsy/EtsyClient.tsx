@@ -1,19 +1,20 @@
 'use client'
 import { useState } from 'react'
 import * as Lucide from 'lucide-react'
-import { ArrowRight, Download, Star, Check, Clock, Store, Play, Layers, Palette, FileText } from 'lucide-react'
+import { ArrowRight, Download, Star, Check, Clock, Store, Play } from 'lucide-react'
 import { etsyItems, ETSY_CATEGORIES, ETSY_SHOP } from '@/lib/etsy-data'
 
 const ETSY_ORANGE = '#F1641E'
 
-function Icon({ name, color }: { name: string; color: string }) {
+function Icon({ name, color, className }: { name: string; color: string; className?: string }) {
   const Cmp = (Lucide as Record<string, any>)[name] ?? Lucide.Sparkles
-  return <Cmp className="w-6 h-6" style={{ color }} strokeWidth={2} />
+  return <Cmp className={className ?? 'w-6 h-6'} style={{ color }} strokeWidth={2} />
 }
 
 /* ---- Featured live products ---- */
-type Media = { type: 'video' | 'image'; src: string; poster?: string; label: string }
-type Tracker = { key: string; name: string; blurb: string; price: string; link: string; pages: string; features: string[]; media: Media[] }
+type Media = { type: 'video' | 'youtube' | 'image'; src: string; poster?: string; label: string }
+type Badge = { icon: string; label: string }
+type Tracker = { key: string; name: string; blurb: string; price: string; link: string; badges: Badge[]; features: string[]; media: Media[] }
 
 const TRACKERS: Tracker[] = [
   {
@@ -22,10 +23,10 @@ const TRACKERS: Tracker[] = [
     blurb: 'A complete printable diary to log every attack, uncover your triggers, and walk into your next doctor visit fully prepared.',
     price: '$3.99',
     link: 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache',
-    pages: '14 Pages',
+    badges: [{ icon: 'FileText', label: '14 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily & weekly logs', 'Monthly + yearly overview', 'Trigger Pattern Finder', 'Food & sleep tracker', 'Doctor visit summary', 'Self-care & affirmations'],
     media: [
-      { type: 'video', src: '/media/migraine-tracker-preview.mp4', poster: '/media/migraine-preview-poster.jpg', label: 'Video' },
+      { type: 'youtube', src: 'p1gwZm_zqEY', label: 'Video' },
       { type: 'image', src: '/images/etsy/migraine-hero.jpg', label: 'Cover' },
       { type: 'image', src: '/images/etsy/migraine-inside.jpg', label: "What's inside" },
       { type: 'image', src: '/images/etsy/migraine-sizes.jpg', label: 'Sizes' },
@@ -39,10 +40,10 @@ const TRACKERS: Tracker[] = [
     blurb: 'An 18-page printable to log symptoms, cycle, blood sugar and labs — with an insulin log and pattern finder most trackers skip. Spot your triggers and walk in prepared.',
     price: '$9',
     link: 'https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-printable-insulin',
-    pages: '18 Pages',
+    badges: [{ icon: 'FileText', label: '18 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily symptom + cycle log', 'Insulin & blood-sugar log', 'Labs & bloodwork tracker', 'Symptom Pattern Finder', 'Meal & movement logs', 'Doctor visit summary'],
     media: [
-      { type: 'video', src: '/media/pcos-preview.mp4', poster: '/images/etsy/pcos-preview-poster.jpg', label: 'Video' },
+      { type: 'youtube', src: '6CFMMcgGHzs', label: 'Video' },
       { type: 'image', src: '/images/etsy/pcos-hero.jpg', label: 'Cover' },
       { type: 'image', src: '/images/etsy/pcos-inside.jpg', label: "What's inside" },
       { type: 'image', src: '/images/etsy/pcos-bloodsugar.jpg', label: 'Blood sugar' },
@@ -57,10 +58,10 @@ const TRACKERS: Tracker[] = [
     blurb: 'An 18-page printable for pain, fatigue and flares — with a body map, energy/spoons tracker and doctor summary. For the days no one else understands.',
     price: '$9',
     link: 'https://www.etsy.com/listing/4538829864/chronic-illness-symptom-tracker-pain',
-    pages: '18 Pages',
+    badges: [{ icon: 'FileText', label: '18 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily pain & fatigue log', 'Energy / spoons tracker', 'Pain body map', 'Flare tracker', 'Trigger Pattern Finder', 'Doctor visit summary'],
     media: [
-      { type: 'video', src: '/media/chronic-preview.mp4', poster: '/images/etsy/chronic-preview-poster.jpg', label: 'Video' },
+      { type: 'youtube', src: 'ur0HBVJkx1c', label: 'Video' },
       { type: 'image', src: '/images/etsy/chronic-hero.jpg', label: 'Cover' },
       { type: 'image', src: '/images/etsy/chronic-bodymap.jpg', label: 'Body map' },
       { type: 'image', src: '/images/etsy/chronic-spoons.jpg', label: 'Spoons' },
@@ -74,7 +75,7 @@ const TRACKERS: Tracker[] = [
     blurb: 'A bold planner + tracker built for how ADHD brains actually work — daily launch pad, dopamine menu, done list, habit streaks and an overwhelm reset.',
     price: '$12',
     link: 'https://www.etsy.com/listing/4538837295/adhd-planner-printable-focus-planner-and',
-    pages: '19 Pages',
+    badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily Launch Pad (60-sec plan)', 'Dopamine Menu', 'The DONE List', 'Focus & body-doubling log', 'Habit streaks + reward bank', 'Overwhelm Reset'],
     media: [
       { type: 'video', src: '/media/adhd-preview.mp4', poster: '/images/etsy/adhd-preview-poster.jpg', label: 'Video' },
@@ -93,7 +94,7 @@ const TRACKERS: Tracker[] = [
     blurb: 'A kind, sustainable fat-loss + healthy-habit planner and tracker for women of every age, size and shape — no crash diets. Track the 5 habits that actually work, plus the wins the scale can’t see.',
     price: '$9',
     link: 'https://www.etsy.com/listing/4539383141/30-day-body-reset-planner-habit-fat-loss',
-    pages: '19 Pages',
+    badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
     features: ['Daily planner + tracker', 'The 5 daily fat-loss levers', '30-day habit grid (8 habits)', 'Measurements & non-scale wins', 'Meal, movement & sleep logs', 'Protein + fibre cheat sheet'],
     media: [
       { type: 'video', src: '/media/reset-preview.mp4', poster: '/images/etsy/reset-preview-poster.jpg', label: 'Video' },
@@ -105,6 +106,44 @@ const TRACKERS: Tracker[] = [
       { type: 'image', src: '/images/etsy/reset-inside.jpg', label: "What's inside" },
       { type: 'image', src: '/images/etsy/reset-sizes.jpg', label: 'Sizes' },
       { type: 'image', src: '/images/etsy/reset-colours.jpg', label: 'Colours' },
+    ],
+  },
+  {
+    key: 'achar',
+    name: 'The Authentic Achar Bible',
+    blurb: 'The recipe your mother or grandmother never wrote down — now it is. 35 traditional Pakistani & Indian achar recipes explained simply enough for a first-timer, with the real science behind why pickles actually last.',
+    price: '$7.98',
+    link: 'https://www.etsy.com/listing/4540552216/authentic-pakistani-indian-achar-recipes',
+    badges: [{ icon: 'BookOpen', label: '44 Pages' }, { icon: 'ChefHat', label: '35 Recipes' }, { icon: 'FileText', label: '3 PDF Files' }, { icon: 'Download', label: 'Instant Download' }],
+    features: ['Punjabi Aam ka Achar & Sindhi Shikarpuri', 'The 4 Pillars of Achar — salt, oil, acid, spice', 'Full troubleshooting guide (mould, bitterness, soft pickles)', 'Every recipe in grams/ml + US cups/oz', 'Clickable table of contents', 'Spice glossary + jar sterilisation guide'],
+    media: [
+      { type: 'video', src: '/media/achar-preview.mp4', poster: '/images/etsy/achar-preview-poster.jpg', label: 'Video' },
+      { type: 'image', src: '/images/etsy/achar-hero.jpg', label: 'Cover' },
+      { type: 'image', src: '/images/etsy/achar-inside.jpg', label: "What's inside" },
+      { type: 'image', src: '/images/etsy/achar-families.jpg', label: 'Family recipes' },
+      { type: 'image', src: '/images/etsy/achar-recipe.jpg', label: 'Recipe page' },
+      { type: 'image', src: '/images/etsy/achar-spice.jpg', label: 'Spice science' },
+      { type: 'image', src: '/images/etsy/achar-lifestyle.jpg', label: 'In the kitchen' },
+      { type: 'image', src: '/images/etsy/achar-how.jpg', label: 'How it works' },
+    ],
+  },
+  {
+    key: 'fitness',
+    name: 'Fitness Coach Instagram Templates',
+    blurb: '70 editable Canva templates built for fitness, personal training and wellness coaches who want a premium, consistent feed that actually attracts clients — swap the text and photos, then post.',
+    price: '$13.68',
+    link: 'https://www.etsy.com/listing/4546422979/fitness-coach-instagram-templates-canva',
+    badges: [{ icon: 'LayoutTemplate', label: '70 Templates' }, { icon: 'Palette', label: '3 Colourways' }, { icon: 'Instagram', label: 'Feed + Stories + Carousels' }, { icon: 'Download', label: 'Instant Download' }],
+    features: ['Feed posts — quotes, tips, before & after', 'Nutrition & workout content', 'Client-getters — free call, lead magnet, challenge promo', 'Carousels that get saved & shared', 'Stories — polls, Q&A, link-in-bio', 'Works in free Canva, no subscription'],
+    media: [
+      { type: 'video', src: '/media/fitness-preview.mp4', poster: '/images/etsy/fitness-preview-poster.jpg', label: 'Video' },
+      { type: 'image', src: '/images/etsy/fitness-hero.jpg', label: 'Cover' },
+      { type: 'image', src: '/images/etsy/fitness-feed.jpg', label: 'Feed preview' },
+      { type: 'image', src: '/images/etsy/fitness-inside.jpg', label: "What's inside" },
+      { type: 'image', src: '/images/etsy/fitness-types.jpg', label: 'Template types' },
+      { type: 'image', src: '/images/etsy/fitness-freecanva.jpg', label: 'Free in Canva' },
+      { type: 'image', src: '/images/etsy/fitness-how.jpg', label: 'How it works' },
+      { type: 'image', src: '/images/etsy/fitness-whofor.jpg', label: 'Who it is for' },
     ],
   },
 ]
@@ -121,21 +160,28 @@ function FeaturedTracker({ t }: { t: Tracker }) {
               <div className="relative w-full rounded-2xl overflow-hidden border bg-white" style={{ borderColor: 'rgba(241,100,30,0.15)', aspectRatio: '1 / 1' }}>
                 {cur.type === 'video' ? (
                   <video key={cur.src} className="absolute inset-0 w-full h-full object-cover" src={cur.src} poster={cur.poster} controls playsInline preload="none" />
+                ) : cur.type === 'youtube' ? (
+                  <iframe key={cur.src} className="absolute inset-0 w-full h-full" src={`https://www.youtube.com/embed/${cur.src}`}
+                    title={`${t.name} — video`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen loading="lazy" />
                 ) : (
                   <img src={cur.src} alt={`${t.name} — ${cur.label}`} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
                 )}
               </div>
               <div className="flex gap-2 mt-3 overflow-x-auto pb-1">
-                {t.media.map((m, i) => (
-                  <button key={m.src} onClick={() => setActive(i)} aria-label={m.label}
-                    className="relative shrink-0 w-16 h-16 rounded-xl overflow-hidden border-2 transition-all"
-                    style={{ borderColor: active === i ? ETSY_ORANGE : 'rgba(0,0,0,0.08)' }}>
-                    <img src={m.type === 'video' ? (m.poster as string) : m.src} alt={m.label} className="w-full h-full object-cover" loading="lazy" />
-                    {m.type === 'video' && (
-                      <span className="absolute inset-0 flex items-center justify-center bg-black/25"><Play className="w-5 h-5 text-white" fill="white" /></span>
-                    )}
-                  </button>
-                ))}
+                {t.media.map((m, i) => {
+                  const thumb = m.type === 'video' ? (m.poster as string) : m.type === 'youtube' ? (m.poster ?? `https://img.youtube.com/vi/${m.src}/hqdefault.jpg`) : m.src
+                  return (
+                    <button key={m.src} onClick={() => setActive(i)} aria-label={m.label}
+                      className="relative shrink-0 w-16 h-16 rounded-xl overflow-hidden border-2 transition-all"
+                      style={{ borderColor: active === i ? ETSY_ORANGE : 'rgba(0,0,0,0.08)' }}>
+                      <img src={thumb} alt={m.label} className="w-full h-full object-cover" loading="lazy" />
+                      {(m.type === 'video' || m.type === 'youtube') && (
+                        <span className="absolute inset-0 flex items-center justify-center bg-black/25"><Play className="w-5 h-5 text-white" fill="white" /></span>
+                      )}
+                    </button>
+                  )
+                })}
               </div>
             </div>
             <div className="p-6 sm:p-9 flex flex-col justify-center">
@@ -146,15 +192,12 @@ function FeaturedTracker({ t }: { t: Tracker }) {
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight mb-2">{t.name}</h2>
               <p className="text-slate-600 mb-4 leading-relaxed">{t.blurb}</p>
               <div className="flex flex-wrap gap-2 mb-5">
-                {[[FileText, t.pages], [Layers, '4 Sizes'], [Palette, '3 Colours'], [Download, 'Instant Download']].map(([Ic, tx], i) => {
-                  const I = Ic as any
-                  return (
-                    <span key={i} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold"
-                      style={{ background: 'rgba(241,100,30,0.08)', color: '#b8461a', border: '1px solid rgba(241,100,30,0.2)' }}>
-                      <I className="w-3.5 h-3.5" /> {tx as string}
-                    </span>
-                  )
-                })}
+                {t.badges.map((b, i) => (
+                  <span key={i} className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold"
+                    style={{ background: 'rgba(241,100,30,0.08)', color: '#b8461a', border: '1px solid rgba(241,100,30,0.2)' }}>
+                    <Icon name={b.icon} color="#b8461a" className="w-3.5 h-3.5" /> {b.label}
+                  </span>
+                ))}
               </div>
               <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 mb-6">
                 {t.features.map(f => (

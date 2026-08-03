@@ -60,6 +60,14 @@ export const etsyItems: EtsyItem[] = [
     link: 'https://www.etsy.com/listing/4539383141/30-day-body-reset-planner-habit-fat-loss',
   },
   {
+    id: 41, category: 'Printables & Templates', icon: 'ChefHat', accent: '#b91c1c', badge: 'Now Live',
+    name: 'The Authentic Achar Bible',
+    tagline: 'Real family pickle recipes, finally written down',
+    description: 'A 44-page digital cookbook with 35 traditional Pakistani & Indian achar recipes — from Punjabi Aam ka Achar to Sindhi Shikarpuri — plus the science of pickling, a spice glossary and a full troubleshooting guide. Every recipe in grams/ml and US cups.',
+    price: '$7.98',
+    link: 'https://www.etsy.com/listing/4540552216/authentic-pakistani-indian-achar-recipes',
+  },
+  {
     id: 5, category: 'Health Trackers', icon: 'Sparkles', accent: '#0d9488',
     name: 'Recovery & Sobriety Tracker',
     tagline: 'Celebrate every single day',
@@ -127,11 +135,12 @@ export const etsyItems: EtsyItem[] = [
     price: '$8 – $15',
   },
   {
-    id: 14, category: 'Printables & Templates', icon: 'LayoutTemplate', accent: '#6366f1',
-    name: 'Canva Social Media Templates',
-    tagline: 'Pro graphics without a designer',
-    description: 'Editable Canva template packs for Instagram, Pinterest and small business — for coaches and creators who want a polished, consistent brand fast.',
-    price: '$12 – $25',
+    id: 14, category: 'Printables & Templates', icon: 'LayoutTemplate', accent: '#6366f1', badge: 'Now Live',
+    name: 'Fitness Coach Instagram Templates',
+    tagline: 'Post like a pro in minutes, not hours',
+    description: '70 editable Canva templates (Sage, Terracotta, Cream) for fitness, personal-training and wellness coaches — feed posts, carousels, stories, client-getters and nutrition content. Works in free Canva, no subscription needed.',
+    price: '$13.68',
+    link: 'https://www.etsy.com/listing/4546422979/fitness-coach-instagram-templates-canva',
   },
   {
     id: 15, category: 'Printables & Templates', icon: 'PartyPopper', accent: '#f59e0b',
