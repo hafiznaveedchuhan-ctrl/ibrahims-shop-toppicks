@@ -11,6 +11,14 @@ function Icon({ name, color, className }: { name: string; color: string; classNa
   return <Cmp className={className ?? 'w-6 h-6'} style={{ color }} strokeWidth={2} />
 }
 
+function Sparkle({ className, color = ETSY_ORANGE }: { className?: string; color?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" className={className} aria-hidden="true">
+      <path d="M12 0C12 6.627 17.373 12 24 12C17.373 12 12 17.373 12 24C12 17.373 6.627 12 0 12C6.627 12 12 6.627 12 0Z" fill={color} />
+    </svg>
+  )
+}
+
 /* ---- Featured live products ---- */
 type Media = { type: 'video' | 'youtube' | 'image'; src: string; poster?: string; label: string }
 type Badge = { icon: string; label: string }
@@ -185,8 +193,8 @@ function FeaturedTracker({ t }: { t: Tracker }) {
               </div>
             </div>
             <div className="p-6 sm:p-9 flex flex-col justify-center">
-              <span className="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full text-xs font-bold mb-4"
-                style={{ background: 'rgba(16,185,129,0.12)', color: '#059669', border: '1px solid rgba(16,185,129,0.3)' }}>
+              <span className="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full text-xs font-bold mb-4 -rotate-2 bg-white"
+                style={{ color: '#059669', border: '2px dashed rgba(16,185,129,0.4)' }}>
                 <span className="w-2 h-2 rounded-full" style={{ background: '#10b981' }} /> LIVE ON ETSY
               </span>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight mb-2">{t.name}</h2>
@@ -213,8 +221,8 @@ function FeaturedTracker({ t }: { t: Tracker }) {
                   {t.originalPrice && <span className="text-xs font-bold" style={{ color: '#059669' }}>43% off</span>}
                 </span>
                 <a href={t.link} target="_blank" rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white shadow-lg transition-transform hover:scale-105"
-                  style={{ background: ETSY_ORANGE }}>
+                  className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-white transition-all hover:-translate-y-0.5 active:translate-y-0.5"
+                  style={{ background: ETSY_ORANGE, boxShadow: '0 4px 0 #b8461a, 0 8px 16px rgba(241,100,30,0.22)' }}>
                   <Store className="w-5 h-5" /> Buy on Etsy <ArrowRight className="w-4 h-4" />
                 </a>
               </div>
@@ -235,14 +243,30 @@ export default function EtsyClient() {
     <main className="min-h-screen" style={{ background: 'linear-gradient(180deg,#fff7f2 0%,#ffffff 40%)' }}>
 
       {/* Hero */}
-      <section className="pt-28 pb-10 px-4 sm:px-6">
-        <div className="max-w-5xl mx-auto text-center">
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-5"
-            style={{ background: 'rgba(16,185,129,0.12)', color: '#059669', border: '1px solid rgba(16,185,129,0.3)' }}>
+      <section className="relative overflow-hidden pt-28 pb-14 px-4 sm:px-6">
+        {/* Background video */}
+        <div className="absolute inset-0 -z-10 bg-[#fff7f2]">
+          <video className="absolute inset-0 w-full h-full object-cover" autoPlay muted loop playsInline preload="auto">
+            <source src="/media/etsy-hero-bg.mp4" type="video/mp4" />
+          </video>
+          <div className="absolute inset-0" style={{ background: 'radial-gradient(ellipse 70% 90% at 50% 45%, rgba(255,250,246,0.95) 0%, rgba(255,248,244,0.9) 60%, rgba(255,247,242,0.75) 100%)' }} />
+          {/* Extra scrim over the top strip — hides the source clip's own caption burn-in */}
+          <div className="absolute inset-x-0 top-0" style={{ height: '32%', background: 'linear-gradient(180deg, rgba(255,248,244,0.97) 0%, rgba(255,248,244,0) 100%)' }} />
+          <div className="absolute inset-x-0 bottom-0 h-24" style={{ background: 'linear-gradient(180deg, rgba(255,255,255,0) 0%, #ffffff 100%)' }} />
+        </div>
+
+        {/* Decorative sparkles */}
+        <Sparkle className="hidden sm:block absolute top-24 left-[7%] w-6 h-6 opacity-70 animate-pulse" />
+        <Sparkle className="hidden sm:block absolute top-44 right-[9%] w-8 h-8 opacity-50 animate-pulse" color="#f59e0b" />
+        <Sparkle className="hidden md:block absolute bottom-10 left-[18%] w-5 h-5 opacity-50" color="#10b981" />
+
+        <div className="relative max-w-5xl mx-auto text-center">
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-5 -rotate-2 bg-white"
+            style={{ color: '#059669', border: '2px dashed rgba(16,185,129,0.45)' }}>
             <Store className="w-4 h-4" /> Now live on Etsy
           </span>
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight mb-4" style={{ color: '#1f1f1f' }}>
-            Instant-Download <span style={{ color: ETSY_ORANGE }}>Printables &amp; Trackers</span>
+            Instant-Download <span className="font-serif italic" style={{ color: ETSY_ORANGE }}>Printables &amp; Trackers</span>
           </h1>
           <p className="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto mb-7">
             Beautifully simple digital downloads that solve real problems — health &amp; pet trackers,
@@ -250,8 +274,8 @@ export default function EtsyClient() {
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <a href={ETSY_SHOP} target="_blank" rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-white shadow-lg transition-transform hover:scale-105"
-              style={{ background: ETSY_ORANGE }}>
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-bold text-white transition-all hover:-translate-y-0.5 active:translate-y-0.5"
+              style={{ background: ETSY_ORANGE, boxShadow: '0 5px 0 #b8461a, 0 10px 20px rgba(241,100,30,0.25)' }}>
               <Store className="w-5 h-5" /> Visit our Etsy shop <ArrowRight className="w-4 h-4" />
             </a>
           </div>
@@ -259,6 +283,21 @@ export default function EtsyClient() {
             <span className="inline-flex items-center gap-1.5"><Download className="w-4 h-4" style={{ color: ETSY_ORANGE }} /> Instant download</span>
             <span className="inline-flex items-center gap-1.5"><Check className="w-4 h-4" style={{ color: ETSY_ORANGE }} /> Print unlimited</span>
             <span className="inline-flex items-center gap-1.5"><Star className="w-4 h-4" style={{ color: ETSY_ORANGE }} /> Made with care</span>
+          </div>
+        </div>
+
+        {/* Founder card */}
+        <div className="relative flex justify-center mt-10 px-2">
+          <div className="flex items-center gap-4 bg-white/90 backdrop-blur rounded-2xl pl-3 pr-5 py-3 shadow-lg border max-w-xl"
+            style={{ borderColor: 'rgba(241,100,30,0.15)' }}>
+            <img src="/images/etsy/founder-photo.jpg" alt="Hafiz — founder of Ibrahim's Shop"
+              className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl object-cover shrink-0" />
+            <p className="text-left">
+              <span className="font-serif italic block text-sm sm:text-base leading-snug text-slate-900">
+                “Every product here is made, tested and shipped by me — no dropshipping, no filler.”
+              </span>
+              <span className="text-xs sm:text-sm text-slate-500">— Hafiz, founder of Ibrahim&apos;s Shop</span>
+            </p>
           </div>
         </div>
       </section>
@@ -293,8 +332,8 @@ export default function EtsyClient() {
                   <Icon name={item.icon} color={item.accent} />
                 </span>
                 {item.badge && (
-                  <span className="text-xs font-bold px-2.5 py-1 rounded-full"
-                    style={{ background: `${item.accent}14`, color: item.accent }}>{item.badge}</span>
+                  <span className="text-xs font-bold px-2.5 py-1 rounded-full rotate-2"
+                    style={{ background: `${item.accent}14`, color: item.accent, border: `1.5px dashed ${item.accent}55` }}>{item.badge}</span>
                 )}
               </div>
               <span className="text-xs font-semibold uppercase tracking-wide mb-1" style={{ color: item.accent }}>
@@ -310,8 +349,8 @@ export default function EtsyClient() {
                 </span>
                 {item.link ? (
                   <a href={item.link} target="_blank" rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-white px-4 py-2 rounded-lg transition-transform hover:scale-105"
-                    style={{ background: item.accent }}>
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-white px-4 py-2 rounded-full transition-all hover:-translate-y-0.5 active:translate-y-0.5"
+                    style={{ background: item.accent, boxShadow: `0 3px 0 ${item.accent}99` }}>
                     Get it <ArrowRight className="w-4 h-4" />
                   </a>
                 ) : (
@@ -327,16 +366,20 @@ export default function EtsyClient() {
       </section>
 
       {/* Bottom CTA */}
-      <section className="px-4 sm:px-6 pb-24">
-        <div className="max-w-3xl mx-auto text-center rounded-3xl p-8 sm:p-10"
+      <section className="relative px-4 sm:px-6 pb-24">
+        <div className="relative max-w-3xl mx-auto text-center rounded-3xl p-8 sm:p-10 overflow-hidden"
           style={{ background: 'linear-gradient(135deg,#F1641E,#ff8a4c)' }}>
-          <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-3">More trackers dropping every week</h2>
+          <Sparkle className="hidden sm:block absolute top-6 left-8 w-6 h-6 opacity-60" color="#fff" />
+          <Sparkle className="hidden sm:block absolute bottom-8 right-10 w-8 h-8 opacity-40" color="#fff" />
+          <h2 className="text-2xl md:text-3xl font-extrabold text-white mb-3">
+            More trackers dropping <span className="font-serif italic">every week</span>
+          </h2>
           <p className="text-white/90 mb-6 max-w-xl mx-auto">
             New trackers and printables drop regularly. Follow along and be first to grab them the day they go live.
           </p>
           <a href={ETSY_SHOP} target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-white px-6 py-3 rounded-xl font-bold shadow-lg transition-transform hover:scale-105"
-            style={{ color: ETSY_ORANGE }}>
+            className="inline-flex items-center gap-2 bg-white px-6 py-3 rounded-full font-bold transition-all hover:-translate-y-0.5 active:translate-y-0.5"
+            style={{ color: ETSY_ORANGE, boxShadow: '0 4px 0 rgba(0,0,0,0.15), 0 8px 16px rgba(0,0,0,0.2)' }}>
             <Store className="w-5 h-5" /> Follow our Etsy shop
           </a>
         </div>
