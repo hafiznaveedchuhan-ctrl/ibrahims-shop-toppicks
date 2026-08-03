@@ -26,7 +26,7 @@ export default function Footer() {
                 { label:'RD', href:SOCIAL_LINKS.reddit, title:'Reddit' },
                 { label:'PT', href:SOCIAL_LINKS.pinterest, title:'Pinterest' },
                 { label:'YT', href:SOCIAL_LINKS.youtube, title:'YouTube' },
-                { label:'LT', href:"/shop-now", title:'Linktree' },
+                { label:'LT', href:"/shop-now/", title:'Linktree' },
               ].map(s => (
                 <a key={s.label} href={s.href} target="_blank" rel="noopener noreferrer" title={s.title}
                   className="w-9 h-9 rounded-lg glass border border-slate-300 hover:border-emerald-500 hover:text-emerald-700 flex items-center justify-center text-slate-700 text-xs font-bold transition-all hover-scale">
