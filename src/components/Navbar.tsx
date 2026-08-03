@@ -4,22 +4,12 @@ import Link from 'next/link'
 import { ShoppingCart, Menu, X, Package, Tag, Store } from 'lucide-react'
 import { SOCIAL_LINKS } from '@/lib/data'
 
-/* Brand mark — gradient "IS" badge (crisp SVG, also used as favicon/og). Gentle hover lift. */
+/* Brand mark — circular logo photo with a spinning brand-gradient ring, also used as favicon/og. */
 function IbrahimLogo() {
   return (
-    <span className="inline-flex w-10 h-10 shrink-0 transition-transform duration-300 hover:scale-105" aria-hidden="true">
-      <svg width="40" height="40" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" style={{ filter: 'drop-shadow(0 4px 10px rgba(124,58,237,0.40))' }}>
-        <defs>
-          <linearGradient id="ibLogoGrad" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stopColor="#7c3aed" />
-            <stop offset="0.55" stopColor="#f43f5e" />
-            <stop offset="1" stopColor="#f59e0b" />
-          </linearGradient>
-        </defs>
-        <rect x="2" y="2" width="36" height="36" rx="12" fill="url(#ibLogoGrad)" />
-        <rect x="2" y="2" width="36" height="17" rx="12" fill="#ffffff" opacity="0.20" />
-        <text x="20" y="27" fontFamily="Georgia, serif" fontSize="17" fontWeight="700" fill="#ffffff" textAnchor="middle">IS</text>
-      </svg>
+    <span className="ib-logo relative inline-flex w-10 h-10 shrink-0 rounded-full transition-transform duration-300 hover:scale-105" aria-hidden="true">
+      <span className="ib-logo-ring absolute inset-0 rounded-full" style={{ background: 'conic-gradient(from 0deg, #7c3aed, #f43f5e, #f59e0b, #7c3aed)' }} />
+      <img src="/images/brand-logo.png" alt="" className="absolute inset-[3px] w-[calc(100%-6px)] h-[calc(100%-6px)] rounded-full object-cover" />
     </span>
   )
 }

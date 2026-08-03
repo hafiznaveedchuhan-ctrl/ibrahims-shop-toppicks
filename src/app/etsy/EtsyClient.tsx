@@ -336,7 +336,7 @@ export default function EtsyClient() {
             <div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-1">Hafiz Naveed Uddin</h2>
               <p className="font-serif italic text-base sm:text-lg mb-4" style={{ color: ETSY_ORANGE }}>
-                Agentic AI Developer &amp; Architect · Full-Stack Engineer · Cloud &amp; DevOps Architect · Cybersecurity Specialist
+                Agentic AI Developer &amp; Architect · Full-Stack Engineer · Cloud &amp; DevOps Architect · Cybersecurity Specialist · AI Native Cloud Architect · Cloud AI Engineer
               </p>
               <p className="text-slate-600 leading-relaxed mb-4">
                 By trade I build autonomous AI systems, production web apps and cloud infrastructure. Ibrahim&apos;s Shop
@@ -357,10 +357,6 @@ export default function EtsyClient() {
                   </span>
                 ))}
               </div>
-              <a href="https://my-journey-murex.vercel.app" target="_blank" rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm font-bold transition-colors hover:opacity-75" style={{ color: ETSY_ORANGE }}>
-                See my full developer portfolio <ArrowRight className="w-4 h-4" />
-              </a>
             </div>
           </div>
         </div>
