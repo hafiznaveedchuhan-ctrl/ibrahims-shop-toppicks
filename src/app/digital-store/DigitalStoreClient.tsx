@@ -1,17 +1,99 @@
 'use client'
 import { useState } from 'react'
 import Link from 'next/link'
-import { ShoppingCart, Star, Shield, Zap, Download, ArrowRight, Check, Sparkles, Trophy, Users, Clock, Heart, TrendingUp, Lock, Gift } from 'lucide-react'
+import { ShoppingCart, Star, Shield, Zap, Download, ArrowRight, Check, Sparkles, Trophy, Users, Clock, Heart, TrendingUp, Lock, Gift, BookOpen } from 'lucide-react'
 
 type Product = {
   id: number; emoji: string; badge: string; name: string; shortName: string
   tagline: string; hook: string; description: string; price: number; originalPrice: number
   target: string; link: string; image: string; includes: string[]
   accent: string; accentLight: string; gradient: string; glow: string
+  blogSlug: string
   story?: string; rating?: number; reviews?: number; sold?: string; urgency?: string; isNew?: boolean
 }
 
 const products: Product[] = [
+  {
+    id: 6,
+    emoji: '💪',
+    badge: '✨ New Launch',
+    name: 'Fitness Coach Instagram Templates',
+    shortName: 'Fitness Coach Templates',
+    tagline: 'Turn Your Instagram Into a Client Magnet — Without Hiring a Designer',
+    hook: 'A cohesive, premium feed is the fastest way to make strangers trust you enough to book a call.',
+    description: '70 editable Canva templates built specifically for fitness, personal training and wellness coaches — feed posts, carousels, stories and client-getters. Works entirely in free Canva, no paid subscription needed. Change text, photos, colours and fonts in seconds.',
+    price: 13.68, originalPrice: 24,
+    target: 'Fitness coaches, personal trainers, wellness coaches — worldwide',
+    link: 'https://naveedster65.gumroad.com/l/fitness-coach-instagram-templates',
+    image: '/images/etsy/fitness-hero.jpg',
+    blogSlug: 'fitness-coach-instagram-templates',
+    includes: [
+      '70 editable Canva templates — feed posts, carousels & stories',
+      'Works in FREE Canva — no paid subscription needed',
+      'Fully editable text, photos, colours & fonts in seconds',
+      'Client-getter templates designed to book more calls',
+      'Cohesive, premium look that makes your profile stand out',
+      'Designed for the 2026 Instagram aesthetic',
+    ],
+    accent: '#6366F1', accentLight: '#EEF2FF',
+    gradient: 'linear-gradient(135deg, #6366f1, #4f46e5)',
+    glow: 'rgba(99,102,241,0.3)',
+    isNew: true,
+  },
+  {
+    id: 7,
+    emoji: '🥭',
+    badge: '✨ New Launch',
+    name: 'The Ultimate Achar Bible',
+    shortName: 'Achar Bible',
+    tagline: '35 Authentic Pakistani & Indian Achar Recipes in One Digital Cookbook',
+    hook: 'Every family has that one jar passed down without a written recipe — this book writes it down, properly and forever.',
+    description: 'The complete digital cookbook of 35 traditional Pakistani & Indian achar recipes — mango, lemon, mixed, chilli & garlic pickles the traditional way, plus instant 15-minute achar and the real science of pickling. Instant PDF download, print or read on any device.',
+    price: 7.98, originalPrice: 14,
+    target: 'Home cooks who love authentic South Asian recipes — worldwide',
+    link: 'https://naveedster65.gumroad.com/l/achar-bible-guide',
+    image: '/images/etsy/achar-hero.jpg',
+    blogSlug: 'authentic-achar-bible-recipes',
+    includes: [
+      '35 traditional Pakistani & Indian achar recipes',
+      'Mango, lemon, mixed, chilli & garlic pickles',
+      'Instant 15-Minute Achar — no sun, no waiting',
+      'The real science of pickling explained simply',
+      'Regional favourites — Shikarpuri, Pachranga & more',
+      'Instant digital download — print or read anywhere',
+    ],
+    accent: '#B91C1C', accentLight: '#FEE2E2',
+    gradient: 'linear-gradient(135deg, #b91c1c, #991b1b)',
+    glow: 'rgba(185,28,28,0.3)',
+    isNew: true,
+  },
+  {
+    id: 8,
+    emoji: '⚡',
+    badge: "✨ New Launch",
+    name: 'ADHD Command Center',
+    shortName: 'ADHD Command Center',
+    tagline: 'A Printable Life Planner Built for How ADHD Brains Actually Work',
+    hook: 'No shame, no rigid systems — just a Daily Launch Pad, a Dopamine Menu, and a DONE list that finally makes sense.',
+    description: 'A 19-page printable ADHD Focus Planner + Dopamine & Habit Tracker — Daily Launch Pad, Dopamine Menu, DONE list, habit streaks and an Overwhelm Reset. Built for executive-function and neurodivergent productivity, not another planner that gets abandoned by week two.',
+    price: 6.84, originalPrice: 12,
+    target: 'Adults & students with ADHD, neurodivergent planners — worldwide',
+    link: 'https://naveedster65.gumroad.com/l/adhd-command-center',
+    image: '/images/etsy/adhd-hero.jpg',
+    blogSlug: 'adhd-planner-printable',
+    includes: [
+      'Daily Launch Pad — plan your whole day in 60 seconds',
+      'Dopamine Menu — quick wins when motivation is gone',
+      'The DONE List — stop to-do lists, start a done list',
+      'Habit streaks & reward bank tracker',
+      'Overwhelm Reset page for the hard days',
+      '19 pages, instant digital download',
+    ],
+    accent: '#F59E0B', accentLight: '#FEF3C7',
+    gradient: 'linear-gradient(135deg, #f59e0b, #d97706)',
+    glow: 'rgba(245,158,11,0.3)',
+    isNew: true,
+  },
   {
     id: 1,
     emoji: '📌',
@@ -26,6 +108,7 @@ const products: Product[] = [
     target: 'Entrepreneurs, stay-at-home moms, content creators — USA & UK',
     link: 'https://naveedster65.gumroad.com/l/dcmqsv',
     image: '/images/DIGITAL-P2P-COVER.jpg',
+    blogSlug: 'pinterest-to-profit-system',
     includes: [
       'Welcome Guide + Complete 48-hour Quick Start',
       'Niche Research Checklist (find your buyers in 60 min)',
@@ -53,6 +136,7 @@ const products: Product[] = [
     target: 'Freelancers, solopreneurs, content creators — USA, UK & Europe',
     link: 'https://naveedster65.gumroad.com/l/ruzolg',
     image: '/images/DIGITAL-AI-TOOLKIT.jpg',
+    blogSlug: 'ai-solopreneur-toolkit',
     includes: [
       '300+ AI Prompts organized by every business task category',
       'Complete Notion Business Dashboard (replace 5 apps with 1)',
@@ -80,6 +164,7 @@ const products: Product[] = [
     target: 'Small business owners, coaches, consultants — USA, UK & Australia',
     link: 'https://naveedster65.gumroad.com/l/hlzlnf',
     image: '/images/DIGITAL-AI-AUTOMATION.jpg',
+    blogSlug: 'ai-automation-playbook',
     includes: [
       '5 Complete Chapters — email, content, workflow, tools & scale',
       '25 Copy-Paste AI Prompt Templates (professional output, first try)',
@@ -107,6 +192,7 @@ const products: Product[] = [
     target: 'Women aged 25–45, busy moms — USA & UK',
     link: 'https://naveedster65.gumroad.com/l/ufumk',
     image: '/images/DIGITAL-FAT-LOSS.jpg',
+    blogSlug: '30-day-fat-loss-women',
     includes: [
       '30-Day Workout Guide (10-20 min/day, no gym, beginner mods included)',
       '7-Day Meal Plan + Complete Weekly Shopping List',
@@ -133,6 +219,7 @@ const products: Product[] = [
     target: 'Anyone living with migraines or chronic headaches — worldwide',
     link: 'https://naveedster65.gumroad.com/l/gozeg',
     image: '/images/etsy/migraine-hero.jpg',
+    blogSlug: 'migraine-tracker-printable',
     includes: [
       'Daily Migraine Log with visual head diagram & 10 headache types',
       'Trigger Pattern Finder — reveal your Top 3 triggers',
@@ -165,7 +252,7 @@ export default function DigitalStorePage() {
           <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full mb-8 text-sm font-semibold"
             style={{ background: 'rgba(124,58,237,0.2)', border: '1px solid rgba(124,58,237,0.4)', color: '#a78bfa' }}>
             <Sparkles className="w-4 h-4" />
-            5 Instant-Download Digital Products — Worldwide
+            8 Instant-Download Digital Products — Worldwide
             <Sparkles className="w-4 h-4" />
           </div>
 
@@ -364,7 +451,7 @@ function ProductCard({ product: p, reverse }: { product: (typeof products)[numbe
             <span className="text-xl line-through ml-2" style={{ color: '#475569' }}>${p.originalPrice}</span>
           </div>
           <div className="px-3 py-1 rounded-full text-sm font-bold text-white" style={{ background: p.gradient }}>
-            Save ${p.originalPrice - p.price}
+            Save ${(p.originalPrice - p.price).toFixed(2).replace(/\.00$/, '')}
           </div>
         </div>
 
@@ -376,6 +463,14 @@ function ProductCard({ product: p, reverse }: { product: (typeof products)[numbe
           GET INSTANT ACCESS — ${p.price}
           <ArrowRight className="w-5 h-5" />
         </a>
+
+        {/* READ THE BLOG */}
+        <Link href={`/blog/${p.blogSlug}/`}
+          className="w-full flex items-center justify-center gap-2 py-3 rounded-2xl font-bold text-sm mb-3 transition-all hover:-translate-y-0.5"
+          style={{ color: p.accent, border: `2px solid ${p.accent}55`, background: `${p.accent}0d` }}>
+          <BookOpen className="w-4 h-4" />
+          Read the full blog before you buy
+        </Link>
 
         <div className="flex items-center justify-center gap-4 text-xs" style={{ color: '#475569' }}>
           <span className="flex items-center gap-1"><Lock className="w-3 h-3" /> Secure checkout</span>

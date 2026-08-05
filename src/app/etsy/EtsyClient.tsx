@@ -172,7 +172,7 @@ function FeaturedTracker({ t }: { t: Tracker }) {
       <div className="max-w-6xl mx-auto">
         <div className="rounded-3xl overflow-hidden border shadow-lg bg-white" style={{ borderColor: 'rgba(241,100,30,0.18)' }}>
           <div className="grid md:grid-cols-2">
-            <div className="p-4 sm:p-7" style={{ background: '#fff7f2' }}>
+            <div className="p-4 sm:p-7 min-w-0" style={{ background: '#fff7f2' }}>
               <div className="relative w-full rounded-2xl overflow-hidden border bg-white" style={{ borderColor: 'rgba(241,100,30,0.15)', aspectRatio: '1 / 1' }}>
                 {cur.type === 'video' ? (
                   <video key={cur.src} className="absolute inset-0 w-full h-full object-cover" src={cur.src} poster={cur.poster} controls playsInline preload="none" />
@@ -200,7 +200,7 @@ function FeaturedTracker({ t }: { t: Tracker }) {
                 })}
               </div>
             </div>
-            <div className="p-6 sm:p-9 flex flex-col justify-center">
+            <div className="p-6 sm:p-9 flex flex-col justify-center min-w-0">
               <span className="inline-flex items-center gap-2 self-start px-3 py-1 rounded-full text-xs font-bold mb-4 -rotate-2 bg-white"
                 style={{ color: '#059669', border: '2px dashed rgba(16,185,129,0.4)' }}>
                 <span className="w-2 h-2 rounded-full" style={{ background: '#10b981' }} /> LIVE ON ETSY
@@ -256,7 +256,7 @@ export default function EtsyClient() {
     <main className="min-h-screen" style={{ background: 'linear-gradient(180deg,#fff7f2 0%,#ffffff 40%)' }}>
 
       {/* Hero */}
-      <section className="relative overflow-hidden pt-28 pb-14 px-4 sm:px-6">
+      <section className="relative overflow-hidden pt-28 md:pt-44 pb-14 px-4 sm:px-6">
         {/* Background video */}
         <div className="absolute inset-0 -z-10 bg-[#fff7f2]">
           <video className="absolute inset-0 w-full h-full object-cover" autoPlay muted loop playsInline preload="auto">
@@ -358,6 +358,40 @@ export default function EtsyClient() {
                 ))}
               </div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Watch & Get Motivated */}
+      <section className="px-4 sm:px-6 py-14 sm:py-16" style={{ background: '#fff7f2' }}>
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-10">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold -rotate-1 bg-white"
+              style={{ color: ETSY_ORANGE, border: '2px dashed rgba(241,100,30,0.35)' }}>
+              <Play className="w-4 h-4" /> Watch &amp; Get Motivated
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-4 mb-3">
+              Why I Built This — In My Own Words
+            </h2>
+            <p className="text-slate-600 max-w-2xl mx-auto leading-relaxed">
+              Two real videos from my own channel on why I built an affordable digital ecosystem instead of another
+              expensive subscription — watch, get inspired, then go grab the tracker that fits your life.
+            </p>
+          </div>
+          <div className="grid sm:grid-cols-2 gap-6">
+            {[
+              { id: 'RicrjqGO2_0', title: 'Stop Spending $1000s — Complete Digital Wellness Ecosystem' },
+              { id: 'lGELtZuuQbc', title: 'Stop Wasting $1,000 — Transform Your Life With Affordable Digital Trackers' },
+            ].map(v => (
+              <div key={v.id} className="rounded-2xl overflow-hidden bg-white shadow-lg border" style={{ borderColor: 'rgba(241,100,30,0.15)' }}>
+                <div className="relative w-full" style={{ aspectRatio: '16 / 9' }}>
+                  <iframe className="absolute inset-0 w-full h-full" src={`https://www.youtube.com/embed/${v.id}`}
+                    title={v.title} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen loading="lazy" />
+                </div>
+                <p className="p-4 font-semibold text-sm text-slate-800">{v.title}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
