@@ -259,14 +259,50 @@ footer .text-slate-400 { color: #94a3b8 !important; }
   animation: gridPan 14s linear infinite;
 }
 
-@keyframes revealFallback { to { opacity: 1; transform: translate(0,0); } }
-/* JS (scroll/IntersectionObserver) adds .reveal-in to trigger the slide-in on scroll.
-   The revealFallback animation is a safety net only — if JS never runs for any reason,
-   content still becomes visible on its own after 1.6s instead of staying hidden forever. */
+/* ===== About page — premium dark UI ===== */
+@keyframes abGradientShift { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.ab-grad-text {
+  background: linear-gradient(90deg,#60a5fa,#22d3ee,#a78bfa,#60a5fa);
+  background-size: 300% 100%;
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  animation: abGradientShift 6s ease infinite;
+}
+@keyframes abKenBurns { 0% { transform: scale(1.06) translate(0,0);} 50% { transform: scale(1.16) translate(-1.5%,-1%);} 100% { transform: scale(1.06) translate(0,0);} }
+.ab-kenburns { animation: abKenBurns 26s ease-in-out infinite; }
+@keyframes abMarquee { from { transform: translateX(0);} to { transform: translateX(-50%);} }
+.ab-marquee-track { display: flex; width: max-content; animation: abMarquee 32s linear infinite; }
+.ab-marquee:hover .ab-marquee-track { animation-play-state: paused; }
+@keyframes abGlowPulse { 0%,100% { opacity:.4; } 50% { opacity:.8; } }
+.ab-glow-pulse { animation: abGlowPulse 4.5s ease-in-out infinite; }
+@keyframes abBounce { 0%,100% { transform: translateY(0);} 50% { transform: translateY(9px);} }
+.ab-scroll-dot { animation: abBounce 1.8s ease-in-out infinite; }
+@keyframes abSpin { to { transform: rotate(360deg);} }
+/* animated conic gradient frame — outer has padding, ::before spins behind, inner sits on top */
+.ab-ring { position: relative; }
+.ab-ring::before {
+  content:''; position:absolute; inset:0; border-radius:inherit; z-index:0;
+  background: conic-gradient(from 0deg,#3b82f6,#22d3ee,#a78bfa,#f472b6,#3b82f6);
+  animation: abSpin 7s linear infinite;
+}
+/* premium card: shine sweep on hover */
+.ab-card { position: relative; overflow: hidden; }
+.ab-card::after {
+  content:''; position:absolute; top:0; left:-130%; width:65%; height:100%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,0.10), transparent);
+  transform: skewX(-18deg); transition: left .75s ease; pointer-events:none; z-index:2;
+}
+.ab-card:hover::after { left:140%; }
+@media (prefers-reduced-motion: reduce) {
+  .ab-grad-text, .ab-kenburns, .ab-marquee-track, .ab-glow-pulse, .ab-scroll-dot, .ab-ring::before { animation: none !important; }
+  .ab-card::after { display:none; }
+}
+
+/* JS (scroll + IntersectionObserver + a per-element timer fallback in the Reveal
+   component) adds .reveal-in to trigger the slide-in. No CSS-animation fallback here
+   on purpose — an active CSS animation would suppress the .reveal-in !important rule. */
 .reveal, .reveal-left, .reveal-right {
   opacity: 0;
   transition: opacity 0.7s ease, transform 0.7s ease;
-  animation: revealFallback 0.01s linear 1.6s forwards;
 }
 .reveal { transform: translateY(28px); }
 .reveal-left { transform: translateX(-36px); }
