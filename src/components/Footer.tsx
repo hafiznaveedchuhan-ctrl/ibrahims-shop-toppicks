@@ -59,6 +59,19 @@ export default function Footer() {
               <Package className="w-3.5 h-3.5" />
               Digital Store ✨
             </Link>
+            {/* ── NEW: Etsy Digital + Physical shops in footer nav ── */}
+            <a href="https://www.etsy.com/shop/Ibrahimtoppicks" target="_blank" rel="noopener noreferrer"
+              className="flex items-center gap-1.5 font-outfit text-sm font-bold py-2.5 hover:translate-x-1 transform duration-200 transition-all mt-1"
+              style={{ color: '#F1641E' }}>
+              <Store className="w-3.5 h-3.5" />
+              Etsy Digital Shop 🛒
+            </a>
+            <Link href="/etsy-physical/"
+              className="flex items-center gap-1.5 font-outfit text-sm font-bold py-2.5 hover:translate-x-1 transform duration-200 transition-all mt-1"
+              style={{ color: '#c084fc' }}>
+              <Package className="w-3.5 h-3.5" />
+              Etsy Physical Shop 🎨
+            </Link>
             {/* ── NEW: Shopify Studio (own services) in footer nav ── */}
             <Link href="/shopify-studio/"
               className="flex items-center gap-1.5 font-outfit text-sm font-bold py-2.5 hover:translate-x-1 transform duration-200 transition-all mt-1"

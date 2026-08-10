@@ -92,6 +92,7 @@ const SHOP_URL = 'https://www.etsy.com/shop/Ibrahimtoppicks'
 
 export default function EtsyPhysicalClient() {
   const [hoveredCard, setHoveredCard] = useState<number | null>(null)
+  const [lightbox, setLightbox] = useState<{ imgs: string[]; idx: number; name: string } | null>(null)
 
   return (
     <main className="font-outfit bg-white min-h-screen">
@@ -321,6 +322,39 @@ export default function EtsyPhysicalClient() {
                     </div>
                   </div>
                 </div>
+
+                {/* 10-image gallery */}
+                <div className="mt-8">
+                  <p className="text-sm font-semibold text-slate-500 mb-3 flex items-center gap-2">
+                    <span>📸</span> Product Gallery — tap any image to enlarge
+                  </p>
+                  <div className="grid grid-cols-3 sm:grid-cols-5 gap-2 sm:gap-3">
+                    {Array.from({ length: 10 }, (_, i) => `/gallery/${product.anchor}/${String(i + 1).padStart(2, '0')}.jpg`).map((src, i) => (
+                      <button
+                        key={src}
+                        type="button"
+                        onClick={() =>
+                          setLightbox({
+                            imgs: Array.from({ length: 10 }, (_, k) => `/gallery/${product.anchor}/${String(k + 1).padStart(2, '0')}.jpg`),
+                            idx: i,
+                            name: product.name,
+                          })
+                        }
+                        className={`group relative aspect-[4/5] rounded-xl overflow-hidden border-2 ${product.border} shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-0.5`}
+                      >
+                        <img
+                          src={src}
+                          alt={`${product.name} — photo ${i + 1}`}
+                          className="w-full h-full object-cover"
+                          loading="lazy"
+                        />
+                        <span className="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/20 transition-colors duration-300 flex items-center justify-center">
+                          <span className="opacity-0 group-hover:opacity-100 text-white text-lg transition-opacity duration-300">🔍</span>
+                        </span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
               </div>
             ))}
           </div>
@@ -439,6 +473,62 @@ export default function EtsyPhysicalClient() {
           📖 Read the Full Guide
         </Link>
       </section>
+
+      {/* ── LIGHTBOX MODAL ────────────────────────────────────────── */}
+      {lightbox && (
+        <div
+          className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm flex items-center justify-center p-4"
+          onClick={() => setLightbox(null)}
+        >
+          {/* Close */}
+          <button
+            type="button"
+            aria-label="Close"
+            onClick={() => setLightbox(null)}
+            className="absolute top-4 right-4 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-2xl flex items-center justify-center transition-colors"
+          >
+            ×
+          </button>
+
+          {/* Prev */}
+          <button
+            type="button"
+            aria-label="Previous"
+            onClick={(e) => {
+              e.stopPropagation()
+              setLightbox((lb) => (lb ? { ...lb, idx: (lb.idx - 1 + lb.imgs.length) % lb.imgs.length } : lb))
+            }}
+            className="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-2xl flex items-center justify-center transition-colors"
+          >
+            ‹
+          </button>
+
+          {/* Image */}
+          <div className="max-w-3xl max-h-[85vh] flex flex-col items-center" onClick={(e) => e.stopPropagation()}>
+            <img
+              src={lightbox.imgs[lightbox.idx]}
+              alt={`${lightbox.name} — photo ${lightbox.idx + 1}`}
+              className="max-w-full max-h-[78vh] rounded-2xl shadow-2xl object-contain"
+            />
+            <p className="text-white/80 text-sm mt-3">
+              {lightbox.name} — {lightbox.idx + 1} / {lightbox.imgs.length}
+            </p>
+          </div>
+
+          {/* Next */}
+          <button
+            type="button"
+            aria-label="Next"
+            onClick={(e) => {
+              e.stopPropagation()
+              setLightbox((lb) => (lb ? { ...lb, idx: (lb.idx + 1) % lb.imgs.length } : lb))
+            }}
+            className="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white text-2xl flex items-center justify-center transition-colors"
+          >
+            ›
+          </button>
+        </div>
+      )}
 
     </main>
   )
