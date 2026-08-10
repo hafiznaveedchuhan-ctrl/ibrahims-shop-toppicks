@@ -20,6 +20,72 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "pakistani-handmade-artisan-products-guide",
+    t: "Pakistani Handmade Artisan Products: The Complete Guide (Truck Art, Ajrak, Mirror Work & Ralli Quilts)",
+    cat: "Handmade & Artisan",
+    min: "8 min",
+    emoji: "\uD83C\uDDF5\uD83C\uDDF0",
+    tag: "Deep Dive",
+    desc: "Discover the four craft traditions of Pakistan \u2014 truck art, shisha mirror work, Ajrak block printing, and Sindhi Ralli quilting \u2014 handmade in Karachi and shipped worldwide with FREE DHL shipping and duties pre-paid.",
+    author: "IBRAHIM'S SHOP",
+    date: "2026-08-10",
+    faq: [
+      { q: "Are these products really handmade?", a: "Yes. Every product is made entirely by hand by family artisans in Karachi, Pakistan \u2014 no factories or mass production. Each piece is unique." },
+      { q: "Do you ship worldwide?", a: "Yes. We offer FREE DHL Express shipping to the USA, UK, Canada, Australia, and New Zealand, with all duties and taxes pre-paid \u2014 no customs surprises at your door." },
+      { q: "What is Ajrak and why is it special?", a: "Ajrak is a Sindhi block-printed textile recognized by UNESCO as intangible cultural heritage. Each scarf passes through up to 16 stages of hand printing with natural indigo and madder dyes over 7+ days." },
+      { q: "Can I return a product if I change my mind?", a: "Yes. All products come with 30-day hassle-free returns." },
+    ],
+    body: `<p class="text-lg text-slate-800 mb-6"><strong>Pakistani handmade artisan products &mdash; truck art, shisha mirror work, Ajrak block printing, and Sindhi Ralli quilting &mdash; are among the most striking craft traditions in the world.</strong> Each one is made entirely by hand by family artisans in Karachi. This guide explains the four traditions, what makes each piece special, and how you can own one with FREE worldwide shipping.</p>
+
+<p class="mb-6">At <strong>Ibrahimtoppicks</strong> we work directly with artisan families in Karachi, Pakistan, to bring these four traditions to homes in the USA, UK, Canada, Australia and New Zealand &mdash; with duties pre-paid and 30-day returns.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">\uD83C\uDFA8 Pakistani Truck Art: 70 Years of Living Folk Art</h2>
+<p class="mb-4">Pakistani truck art began in the 1920s as decorative painting on buses and transport vehicles. Over seven decades it evolved into one of the world's most recognizable folk art forms. Every element carries meaning &mdash; roses for love, peacocks for beauty, swords for bravery &mdash; painted in bold, deliberate color combinations.</p>
+<p class="mb-6">Our <strong>Truck Art Desk Gift Set</strong> ($170) brings this tradition to your workspace: a hand-painted pen holder, 6 coasters, and a decorative panel, each piece unique and painted entirely by hand.</p>
+
+<div class="my-8 rounded-2xl bg-violet-50 border border-violet-100 p-6">
+  <p class="font-bold text-slate-900 text-lg mb-1">\uD83C\uDFA8 Truck Art Desk Gift Set &mdash; $170</p>
+  <p class="text-slate-600 text-sm mb-4">Pen holder + 6 coasters + panel &middot; Gift-boxed &middot; FREE worldwide shipping</p>
+  <a href="https://www.etsy.com/listing/4552598135" target="_blank" rel="noopener noreferrer" class="btn-primary inline-flex px-5 py-2.5 rounded-xl text-sm font-semibold">Buy on Etsy &rarr;</a>
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">\u2728 Shisha Mirror Work: Where Light Becomes Art</h2>
+<p class="mb-4">Shisha embroidery is one of South Asia's oldest textile traditions. Tiny glass mirrors are individually hand-stitched into fabric using a specialized thread technique that holds each mirror while letting it catch light. In folk tradition, these mirrors reflect away negativity and invite good fortune. A single cushion cover takes our artisans three full days to embroider.</p>
+<p class="mb-6">Our <strong>Mirror Work Cushion Bundle</strong> ($165) includes 5 hand-embroidered cushion covers plus a bonus Ajrak block-print table runner &mdash; a full living-room transformation.</p>
+
+<div class="my-8 rounded-2xl bg-rose-50 border border-rose-100 p-6">
+  <p class="font-bold text-slate-900 text-lg mb-1">\u2728 Mirror Work Cushion Bundle &mdash; $165</p>
+  <p class="text-slate-600 text-sm mb-4">5 covers + Ajrak runner &middot; Gift-boxed &middot; FREE worldwide shipping</p>
+  <a href="https://www.etsy.com/listing/4553019335" target="_blank" rel="noopener noreferrer" class="btn-primary inline-flex px-5 py-2.5 rounded-xl text-sm font-semibold">Buy on Etsy &rarr;</a>
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">\uD83E\uDDE3 Ajrak: The UNESCO-Recognized Textile of Sindh</h2>
+<p class="mb-4">In 2010, UNESCO inscribed Ajrak block-printing on its Representative List of Intangible Cultural Heritage of Humanity. Creating one Ajrak scarf takes 7+ days and passes through up to 16 stages &mdash; washing, mordanting, resist-printing with wooden blocks, dyeing in natural indigo and madder, washing, sun-drying, repeat. The pattern is dyed into the fiber, so it never fades.</p>
+<p class="mb-6">Our <strong>Ajrak Heritage Bundle</strong> ($150) includes 2 scarves in different colorways, a hand-embroidered mirror-work pouch, and a gift box &mdash; wearable as a neck scarf, head wrap, shawl, sarong, or wall art.</p>
+
+<div class="my-8 rounded-2xl bg-amber-50 border border-amber-100 p-6">
+  <p class="font-bold text-slate-900 text-lg mb-1">\uD83E\uDDE3 Ajrak Heritage Scarf Bundle &mdash; $150</p>
+  <p class="text-slate-600 text-sm mb-4">2 scarves + mirror pouch + gift box &middot; FREE worldwide shipping</p>
+  <a href="https://www.etsy.com/listing/4553025701" target="_blank" rel="noopener noreferrer" class="btn-primary inline-flex px-5 py-2.5 rounded-xl text-sm font-semibold">Buy on Etsy &rarr;</a>
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">\uD83D\uDECF\uFE0F Sindhi Ralli: 100+ Hours of Women's Folk Art</h2>
+<p class="mb-4">"Ralli" in Sindhi means to mix or combine. Ralli quilting is the folk art of the women of Sindh &mdash; a community activity where women gather to talk and stitch, often creating quilts as gifts for weddings and births. Each quilt is built from hundreds of hand-cut geometric fabric patches sewn together one by one, taking 100+ hours.</p>
+<p class="mb-6">Our <strong>Sindhi Ralli Quilt</strong> (from $180) comes in Throw, Twin, and Queen sizes. Use it as a bedspread, a sofa throw, or a wall tapestry. It softens with every wash and lasts decades.</p>
+
+<div class="my-8 rounded-2xl bg-emerald-50 border border-emerald-100 p-6">
+  <p class="font-bold text-slate-900 text-lg mb-1">\uD83D\uDECF\uFE0F Sindhi Ralli Patchwork Quilt &mdash; from $180</p>
+  <p class="text-slate-600 text-sm mb-4">Throw / Twin / Queen &middot; 100% cotton &middot; FREE worldwide shipping</p>
+  <a href="https://www.etsy.com/listing/4553039356" target="_blank" rel="noopener noreferrer" class="btn-primary inline-flex px-5 py-2.5 rounded-xl text-sm font-semibold">Buy on Etsy &rarr;</a>
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Ready to Shop All 4 Collections?</h2>
+<p class="mb-6">Every product ships FREE worldwide via DHL with duties pre-paid and 30-day returns. See all four handmade collections on one page.</p>
+<div class="text-center my-8">
+  <a href="/etsy-physical/" class="btn-primary inline-flex px-8 py-4 rounded-2xl font-bold text-lg">View All Handmade Products &rarr;</a>
+</div>`,
+  },
+  {
     slug: "pinterest-affiliate-marketing-ai",
     t: "How to Start Pinterest Affiliate Marketing With AI in 2026 (Beginner's Step-by-Step Guide)",
     cat: "Affiliate Marketing",

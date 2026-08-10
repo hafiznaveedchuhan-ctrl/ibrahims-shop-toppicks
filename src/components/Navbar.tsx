@@ -27,7 +27,8 @@ export default function Navbar() {
   const mainLinks: [string, string][] = [
     ['Home', '/'],
     ['Products', '/products'],
-    ['Etsy Shop', '/etsy'],
+    ['Etsy Digital Shop', '/etsy'],
+    ['Etsy Physical Shop', '/etsy-physical'],
     ['Lookbook', '/lookbook'],
     ['Reviews', '/reviews'],
     ['Blog', '/blog'],
@@ -151,7 +152,17 @@ export default function Navbar() {
               border: '1px solid rgba(241,100,30,0.3)',
             }}>
             <Store className="w-3.5 h-3.5" />
-            Etsy Shop
+            Etsy Digital Shop
+          </Link>
+          <Link href="/etsy-physical/"
+            className="text-sm font-bold flex items-center gap-1.5 px-4 py-1.5 rounded-xl transition-all duration-200 hover:scale-105"
+            style={{
+              background: 'linear-gradient(135deg, rgba(124,58,237,0.12), rgba(244,63,94,0.12))',
+              color: '#7c3aed',
+              border: '1px solid rgba(124,58,237,0.3)',
+            }}>
+            <Package className="w-3.5 h-3.5" />
+            Etsy Physical Shop
           </Link>
         </div>
       </div>
@@ -181,7 +192,13 @@ export default function Navbar() {
             className="text-sm font-bold py-2.5 px-4 rounded-xl flex items-center gap-2"
             style={{ background: 'linear-gradient(135deg, rgba(241,100,30,0.1), rgba(255,138,76,0.1))', color: '#F1641E', border: '1px solid rgba(241,100,30,0.25)' }}>
             <Store className="w-4 h-4" />
-            Etsy Shop
+            Etsy Digital Shop
+          </Link>
+          <Link href="/etsy-physical/" onClick={() => setMobileOpen(false)}
+            className="text-sm font-bold py-2.5 px-4 rounded-xl flex items-center gap-2"
+            style={{ background: 'linear-gradient(135deg, rgba(124,58,237,0.1), rgba(244,63,94,0.1))', color: '#7c3aed', border: '1px solid rgba(124,58,237,0.25)' }}>
+            <Package className="w-4 h-4" />
+            Etsy Physical Shop
           </Link>
           <a href="/shop-now/" className="btn-primary text-sm font-semibold px-5 py-3 rounded-xl text-center flex items-center justify-center gap-2">
             <ShoppingCart className="w-4 h-4" />
