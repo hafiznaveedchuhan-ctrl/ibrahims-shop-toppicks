@@ -25,7 +25,7 @@ export const etsyItems: EtsyItem[] = [
     name: 'Migraine & Headache Tracker',
     tagline: 'Finally see what triggers your migraines',
     description: 'A printable migraine diary to log attacks, triggers, foods, sleep, weather, medication and relief — so you (and your doctor) can spot the pattern and take back control.',
-    price: '$5.69', originalPrice: '$9.99',
+    price: '$9.99',
     link: 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache',
   },
   {
@@ -33,7 +33,7 @@ export const etsyItems: EtsyItem[] = [
     name: 'PCOS Balance & Symptom Tracker',
     tagline: 'Understand your cycle, insulin & symptoms',
     description: 'An 18-page printable to log symptoms, cycle, blood sugar and labs — with an insulin log and pattern finder most trackers skip. Spot your triggers and walk into every appointment prepared.',
-    price: '$5.13', originalPrice: '$9.00',
+    price: '$9.00',
     link: 'https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-insulin-cycle',
   },
   {
@@ -41,7 +41,7 @@ export const etsyItems: EtsyItem[] = [
     name: 'Chronic Illness Symptom & Flare Tracker',
     tagline: 'For the days no one else understands',
     description: 'An 18-page printable for pain, fatigue and flares — with a body map, energy/spoons tracker and doctor summary. Bring real, dated data to every appointment.',
-    price: '$5.13', originalPrice: '$9.00',
+    price: '$9.00',
     link: 'https://www.etsy.com/listing/4538829864/chronic-illness-symptom-tracker-pain',
   },
   {
@@ -49,7 +49,7 @@ export const etsyItems: EtsyItem[] = [
     name: 'ADHD Command Center',
     tagline: 'A planner + tracker built for your brain',
     description: 'A bold 19-page ADHD Focus Planner + Dopamine & Habit Tracker — daily launch pad, dopamine menu, done list, focus log and overwhelm reset. Built for how ADHD brains actually work.',
-    price: '$6.84', originalPrice: '$12.00',
+    price: '$12.00',
     link: 'https://www.etsy.com/listing/4538837295/adhd-planner-printable-dopamine-habit',
   },
   {
@@ -57,7 +57,7 @@ export const etsyItems: EtsyItem[] = [
     name: 'The 30-Day Body Reset',
     tagline: 'Sustainable fat loss for every woman',
     description: 'A kind, no-crash-diet 19-page planner + tracker for women of every age, size and shape. Track the 5 habits that drive fat loss — protein, movement, steps, water and sleep — plus measurements and the wins the scale can’t see. 3 colours × 4 sizes.',
-    price: '$5.13', originalPrice: '$9.00',
+    price: '$9.00',
     link: 'https://www.etsy.com/listing/4539383141/30-day-body-reset-planner-habit-fat-loss',
   },
   {
@@ -65,7 +65,7 @@ export const etsyItems: EtsyItem[] = [
     name: 'The Authentic Achar Bible',
     tagline: 'Real family pickle recipes, finally written down',
     description: 'A 44-page digital cookbook with 35 traditional Pakistani & Indian achar recipes — from Punjabi Aam ka Achar to Sindhi Shikarpuri — plus the science of pickling, a spice glossary and a full troubleshooting guide. Every recipe in grams/ml and US cups.',
-    price: '$7.98', originalPrice: '$14.00',
+    price: '$14.00',
     link: 'https://www.etsy.com/listing/4540552216/authentic-pakistani-indian-achar-recipes',
   },
   {
@@ -140,7 +140,7 @@ export const etsyItems: EtsyItem[] = [
     name: 'Fitness Coach Instagram Templates',
     tagline: 'Post like a pro in minutes, not hours',
     description: '70 editable Canva templates (Sage, Terracotta, Cream) for fitness, personal-training and wellness coaches — feed posts, carousels, stories, client-getters and nutrition content. Works in free Canva, no subscription needed.',
-    price: '$13.68', originalPrice: '$24.00',
+    price: '$24.00',
     link: 'https://www.etsy.com/listing/4546422979/fitness-coach-instagram-templates-canva',
   },
   {

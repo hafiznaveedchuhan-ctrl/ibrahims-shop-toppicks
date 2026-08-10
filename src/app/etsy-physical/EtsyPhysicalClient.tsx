@@ -100,7 +100,7 @@ export default function EtsyPhysicalClient() {
             </span>
           </h1>
 
-          <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto mb-10 leading-relaxed">
+          <p className="text-lg sm:text-xl text-purple-100 max-w-2xl mx-auto mb-10 leading-relaxed">
             Centuries-old craft traditions from Karachi — truck art, mirror work, Ajrak block
             printing, and Ralli quilting — now shipped directly to your door worldwide.
           </p>
@@ -117,7 +117,7 @@ export default function EtsyPhysicalClient() {
 
           <div className="flex flex-wrap justify-center gap-4 mt-10">
             {['FREE DHL Shipping', 'Duties Pre-Paid', '30-Day Returns', 'Handmade in Karachi'].map((t) => (
-              <span key={t} className="flex items-center gap-1.5 text-sm text-slate-300 bg-white/5 border border-white/10 rounded-full px-4 py-1.5">
+              <span key={t} className="flex items-center gap-1.5 text-sm text-purple-100 bg-white/5 border border-white/10 rounded-full px-4 py-1.5">
                 <span className="text-emerald-400">✓</span> {t}
               </span>
             ))}
@@ -345,7 +345,7 @@ export default function EtsyPhysicalClient() {
               <div key={item.title} className="bg-white/5 border border-white/10 rounded-2xl p-6 text-left hover:bg-white/10 transition-all duration-300">
                 <div className="text-3xl mb-3">{item.icon}</div>
                 <h3 className="font-playfair text-lg font-bold text-white mb-2">{item.title}</h3>
-                <p className="text-slate-400 text-sm leading-relaxed">{item.desc}</p>
+                <p className="text-purple-200 text-sm leading-relaxed">{item.desc}</p>
               </div>
             ))}
           </div>
