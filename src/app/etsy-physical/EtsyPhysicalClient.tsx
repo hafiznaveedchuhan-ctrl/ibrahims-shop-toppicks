@@ -8,6 +8,9 @@ const PRODUCTS = [
   {
     id: 1,
     anchor: 'truck-art',
+    video: 'iJoqr8qiyys',
+    pdf: '/presentations/truck-art.pdf',
+    preview: '/presentations/preview-truck-art.png',
     badge: 'Folk Art',
     badgeClass: 'badge-violet',
     emoji: '🎨',
@@ -25,6 +28,9 @@ const PRODUCTS = [
   {
     id: 2,
     anchor: 'mirror-cushion',
+    video: 'Z5llbFeOBVc',
+    pdf: '/presentations/mirror-cushion.pdf',
+    preview: '/presentations/preview-mirror-cushion.png',
     badge: 'Mirror Work',
     badgeClass: 'badge-rose',
     emoji: '✨',
@@ -42,6 +48,9 @@ const PRODUCTS = [
   {
     id: 3,
     anchor: 'ajrak-scarf',
+    video: 'dCN7CQzHs6I',
+    pdf: '/presentations/ajrak-scarf.pdf',
+    preview: '/presentations/preview-ajrak-scarf.png',
     badge: 'UNESCO Heritage',
     badgeClass: 'badge-amber',
     emoji: '🧣',
@@ -59,6 +68,9 @@ const PRODUCTS = [
   {
     id: 4,
     anchor: 'ralli-quilt',
+    video: '1ERYRpNytJ8',
+    pdf: '/presentations/ralli-quilt.pdf',
+    preview: '/presentations/preview-ralli-quilt.png',
     badge: 'Folk Quilting',
     badgeClass: 'badge-emerald',
     emoji: '🛏️',
@@ -75,8 +87,6 @@ const PRODUCTS = [
   },
 ]
 
-// YouTube videos showcasing the artisan products
-const YOUTUBE_VIDEOS = ['JWuVRohjEpA', '6wyge444TGY']
 
 const SHOP_URL = 'https://www.etsy.com/shop/Ibrahimtoppicks'
 
@@ -229,30 +239,88 @@ export default function EtsyPhysicalClient() {
         </div>
       </section>
 
-      {/* ── YOUTUBE VIDEOS ───────────────────────────────────────── */}
+      {/* ── PER-PRODUCT SHOWCASE: VIDEO + PRESENTATION ───────────── */}
       <section className="bg-slate-50 py-16 px-4">
-        <div className="max-w-5xl mx-auto text-center">
-          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold bg-rose-50 text-rose-700 border border-rose-200 mb-4">
-            🎬 Watch the Story
-          </span>
-          <h2 className="font-playfair text-3xl font-bold text-slate-900 mb-3">
-            See Our Artisans &amp; Products in Action
-          </h2>
-          <p className="text-slate-500 text-lg mb-10 max-w-xl mx-auto">
-            Watch how these handmade Pakistani treasures come to life.
-          </p>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {YOUTUBE_VIDEOS.map((videoId) => (
-              <div key={videoId}
-                className="relative w-full rounded-2xl overflow-hidden shadow-2xl hover:shadow-rose-200 transition-shadow duration-300"
-                style={{ paddingBottom: '56.25%' }}>
-                <iframe
-                  className="absolute top-0 left-0 w-full h-full"
-                  src={`https://www.youtube.com/embed/${videoId}`}
-                  title="Ibrahimtoppicks — Pakistani Artisan Handmade Products"
-                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                  allowFullScreen
-                />
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-14">
+            <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-semibold bg-rose-50 text-rose-700 border border-rose-200 mb-4">
+              🎬 Watch &amp; Explore
+            </span>
+            <h2 className="font-playfair text-3xl sm:text-4xl font-bold text-slate-900 mb-3">
+              See Every Masterpiece in Motion
+            </h2>
+            <p className="text-slate-500 text-lg max-w-2xl mx-auto">
+              A short film and a full visual presentation for each handmade collection — watch, explore, then shop.
+            </p>
+          </div>
+
+          <div className="space-y-16">
+            {PRODUCTS.map((product, idx) => (
+              <div key={product.id} className="scroll-mt-32">
+                {/* Header */}
+                <div className="flex items-center gap-3 mb-6">
+                  <span className={`${product.badgeClass} text-xs font-bold px-3 py-1 rounded-full`}>
+                    {product.badge}
+                  </span>
+                  <h3 className="font-playfair text-xl sm:text-2xl font-bold text-slate-900">
+                    <span className="mr-1">{product.emoji}</span> {product.name}
+                  </h3>
+                </div>
+
+                {/* Video + Presentation grid (alternating) */}
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
+                  {/* Video */}
+                  <div className={idx % 2 === 1 ? 'lg:order-2' : 'lg:order-1'}>
+                    <div className="relative w-full rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl transition-shadow duration-300 bg-black" style={{ paddingBottom: '56.25%' }}>
+                      <iframe
+                        className="absolute top-0 left-0 w-full h-full"
+                        src={`https://www.youtube.com/embed/${product.video}`}
+                        title={`${product.name} — video`}
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                      />
+                    </div>
+                    <p className="text-center text-xs text-slate-400 mt-2">▶ Watch the {product.name} film</p>
+                  </div>
+
+                  {/* Presentation */}
+                  <div className={idx % 2 === 1 ? 'lg:order-1' : 'lg:order-2'}>
+                    <a
+                      href={product.pdf}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`group block relative rounded-2xl overflow-hidden border-2 ${product.border} shadow-xl hover:shadow-2xl transition-all duration-300 hover:-translate-y-1`}
+                    >
+                      <img
+                        src={product.preview}
+                        alt={`${product.name} presentation preview`}
+                        className="w-full h-auto"
+                        loading="lazy"
+                      />
+                      {/* Overlay */}
+                      <div className="absolute inset-0 bg-slate-900/0 group-hover:bg-slate-900/30 transition-colors duration-300 flex items-center justify-center">
+                        <span className={`opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all duration-300 btn-primary inline-flex items-center gap-2 px-6 py-3 rounded-xl font-semibold text-sm`}>
+                          📊 View Full Presentation
+                        </span>
+                      </div>
+                      {/* Corner badge */}
+                      <span className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-slate-800 text-xs font-bold px-3 py-1 rounded-full shadow">
+                        📊 Visual Story
+                      </span>
+                    </a>
+                    <div className="flex items-center justify-center gap-4 mt-3">
+                      <a href={product.pdf} target="_blank" rel="noopener noreferrer"
+                        className="text-sm font-semibold text-violet-700 hover:text-violet-900 transition-colors">
+                        📊 Open presentation
+                      </a>
+                      <span className="text-slate-300">|</span>
+                      <a href={product.etsy} target="_blank" rel="noopener noreferrer"
+                        className="text-sm font-semibold text-rose-600 hover:text-rose-800 transition-colors">
+                        🛒 Buy on Etsy →
+                      </a>
+                    </div>
+                  </div>
+                </div>
               </div>
             ))}
           </div>
