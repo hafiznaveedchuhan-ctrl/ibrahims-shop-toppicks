@@ -7,6 +7,7 @@ import Link from 'next/link'
 const PRODUCTS = [
   {
     id: 1,
+    anchor: 'truck-art',
     badge: 'Folk Art',
     badgeClass: 'badge-violet',
     emoji: '🎨',
@@ -23,6 +24,7 @@ const PRODUCTS = [
   },
   {
     id: 2,
+    anchor: 'mirror-cushion',
     badge: 'Mirror Work',
     badgeClass: 'badge-rose',
     emoji: '✨',
@@ -39,6 +41,7 @@ const PRODUCTS = [
   },
   {
     id: 3,
+    anchor: 'ajrak-scarf',
     badge: 'UNESCO Heritage',
     badgeClass: 'badge-amber',
     emoji: '🧣',
@@ -55,6 +58,7 @@ const PRODUCTS = [
   },
   {
     id: 4,
+    anchor: 'ralli-quilt',
     badge: 'Folk Quilting',
     badgeClass: 'badge-emerald',
     emoji: '🛏️',
@@ -273,9 +277,11 @@ export default function EtsyPhysicalClient() {
           {PRODUCTS.map((product) => (
             <a
               key={product.id}
+              id={product.anchor}
               href={product.etsy}
               target="_blank"
               rel="noopener noreferrer"
+              style={{ scrollMarginTop: '130px' }}
               onMouseEnter={() => setHoveredCard(product.id)}
               onMouseLeave={() => setHoveredCard(null)}
               className={`group relative flex flex-col bg-white rounded-2xl border-2 ${product.border} shadow-lg ${product.glow} hover:shadow-2xl transition-all duration-300 overflow-hidden hover:-translate-y-2 cursor-pointer`}
