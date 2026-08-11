@@ -97,13 +97,12 @@ export default function EtsyPhysicalClient() {
   return (
     <main className="font-outfit bg-white min-h-screen">
 
-      {/* ── INTRO BANNER: AUDIO + PRESENTATION ──────────────────── */}
+      {/* ── INTRO: AUDIOS (LEFT) + MIND MAP (RIGHT) ─────────────── */}
       <section className="relative bg-gradient-to-br from-slate-950 via-violet-950 to-slate-900 pt-28 pb-14 px-4 overflow-hidden">
-        {/* Ambient glows */}
         <div className="absolute top-0 left-1/4 w-80 h-80 bg-violet-600/20 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 right-1/4 w-72 h-72 bg-rose-500/15 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="relative max-w-5xl mx-auto">
+        <div className="relative max-w-6xl mx-auto">
 
           {/* Founder tag */}
           <div className="flex justify-center mb-6">
@@ -112,7 +111,7 @@ export default function EtsyPhysicalClient() {
             </span>
           </div>
 
-          {/* Section title */}
+          {/* Title */}
           <div className="text-center mb-10">
             <h2 className="font-playfair text-3xl sm:text-4xl font-bold text-white leading-tight mb-3">
               The Story Behind{' '}
@@ -126,105 +125,115 @@ export default function EtsyPhysicalClient() {
             </p>
           </div>
 
-          {/* Two-column: Audio + Presentation */}
+          {/* ── TWO COLUMNS: audios left | mind map right ── */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
 
-            {/* ── AUDIO PLAYER ── */}
-            <div className="rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm p-6">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-xl bg-violet-500/30 flex items-center justify-center text-xl">
-                  🎙️
+            {/* LEFT: English audio + Urdu audio stacked */}
+            <div className="flex flex-col gap-5">
+
+              {/* ── ENGLISH AUDIO (first / top) ── */}
+              <div className="rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm p-6">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-10 h-10 rounded-xl bg-emerald-500/30 flex items-center justify-center text-xl flex-shrink-0">
+                    🎙️
+                  </div>
+                  <div>
+                    <p className="font-bold text-white text-sm leading-tight">
+                      AI Rescues Endangered Pakistani Folk Arts
+                    </p>
+                    <span className="inline-block mt-1 text-xs font-semibold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 rounded-full px-2 py-0.5">
+                      🇬🇧 English
+                    </span>
+                  </div>
                 </div>
-                <div>
-                  <p className="font-bold text-white text-sm leading-tight">
-                    اے آئی سے پاکستانی دستکاری، عالمی فروخت
-                  </p>
-                  <p className="text-purple-300 text-xs mt-0.5">
-                    AI se Pakistani Dastakari — Aur Aalami Farokht
-                  </p>
-                </div>
+                <p className="text-purple-200 text-sm leading-relaxed mb-4">
+                  How Hafiz Naveed Uddin — AI Cloud Native Architect — built a complete
+                  global artisan business from Karachi using AI workers, rescuing
+                  Pakistan&apos;s endangered folk art traditions for the world.
+                </p>
+                <audio controls className="w-full rounded-xl" style={{ accentColor: '#10b981' }}>
+                  <source src="/audio/craft-story-english.m4a" type="audio/mp4" />
+                  Your browser does not support the audio element.
+                </audio>
               </div>
-              <p className="text-purple-200 text-sm leading-relaxed mb-5">
-                Hafiz Naveed Uddin ki awaaz mein — Pakistani craft ko AI ke zariye duniya tak
-                pohanchane ki kahani. Suniye kaise ek AI architect ne Karachi ke artisans ko
-                global market se joda.
-              </p>
-              {/* HTML5 audio player */}
-              <audio
-                controls
-                className="w-full rounded-xl"
-                style={{ accentColor: '#8b5cf6' }}
-              >
-                <source src="/audio/pakistan-craft-story.m4a" type="audio/mp4" />
-                Your browser does not support the audio element.
-              </audio>
+
+              {/* ── URDU AUDIO (below) ── */}
+              <div className="rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm p-6">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-10 h-10 rounded-xl bg-violet-500/30 flex items-center justify-center text-xl flex-shrink-0">
+                    🎙️
+                  </div>
+                  <div>
+                    <p className="font-bold text-white text-sm leading-tight" dir="rtl">
+                      اے آئی سے پاکستانی دستکاری، عالمی فروخت
+                    </p>
+                    <span className="inline-block mt-1 text-xs font-semibold bg-violet-500/20 text-violet-300 border border-violet-500/30 rounded-full px-2 py-0.5">
+                      🇵🇰 اردو
+                    </span>
+                  </div>
+                </div>
+                <p className="text-purple-200 text-sm leading-relaxed mb-4">
+                  Hafiz Naveed Uddin ki awaaz mein — Pakistani craft ko AI ke zariye
+                  duniya tak pohanchane ki kahani. Karachi ke artisans aur global market
+                  ka seedha connection.
+                </p>
+                <audio controls className="w-full rounded-xl" style={{ accentColor: '#8b5cf6' }}>
+                  <source src="/audio/pakistan-craft-story.m4a" type="audio/mp4" />
+                  Your browser does not support the audio element.
+                </audio>
+              </div>
+
               {/* Stats row */}
-              <div className="grid grid-cols-3 gap-3 mt-5">
+              <div className="grid grid-cols-4 gap-3">
                 {[
                   { label: 'Products', value: '4' },
                   { label: 'AI Workers', value: '24/7' },
                   { label: 'Countries', value: '5+' },
+                  { label: 'Shipping', value: 'FREE' },
                 ].map((s) => (
                   <div key={s.label} className="text-center rounded-xl bg-white/5 py-3 border border-white/10">
-                    <p className="font-bold text-violet-300 text-lg">{s.value}</p>
+                    <p className="font-bold text-violet-300 text-base">{s.value}</p>
                     <p className="text-purple-300 text-xs mt-0.5">{s.label}</p>
                   </div>
                 ))}
               </div>
             </div>
 
-            {/* ── PRESENTATION EMBED ── */}
-            <div className="rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm p-6">
+            {/* RIGHT: NotebookLM Mind Map */}
+            <div className="rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm p-6 h-full">
               <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-xl bg-rose-500/30 flex items-center justify-center text-xl">
-                  📊
+                <div className="w-10 h-10 rounded-xl bg-cyan-500/30 flex items-center justify-center text-xl flex-shrink-0">
+                  🧠
                 </div>
                 <div>
-                  <p className="font-bold text-white text-sm">The Digital Tapestry</p>
-                  <p className="text-purple-300 text-xs mt-0.5">Complete Brand Presentation</p>
+                  <p className="font-bold text-white text-sm">Ibrahimtoppicks — Mind Map</p>
+                  <p className="text-purple-300 text-xs mt-0.5">Generated by NotebookLM AI · Full Brand Architecture</p>
                 </div>
               </div>
               <p className="text-purple-200 text-sm leading-relaxed mb-4">
-                The full story of Ibrahimtoppicks — Pakistani artisan heritage, AI-native
-                business model, product showcase, and global shipping strategy.
-                Built by Hafiz Naveed Uddin.
+                The complete AI-powered architecture of Ibrahimtoppicks — founder model,
+                heritage crafts, core products, AI workforce tasks, and customer experience
+                — mapped and visualised by Google NotebookLM.
               </p>
-              {/* Preview image → PDF link */}
-              <a
-                href="/presentations/digital-tapestry.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="block group relative rounded-xl overflow-hidden border border-white/10 hover:border-violet-400 transition-all duration-300"
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/presentations/preview-digital-tapestry.jpg"
-                  alt="The Digital Tapestry — Ibrahimtoppicks brand presentation"
-                  className="w-full object-cover"
-                  style={{ aspectRatio: '16/9' }}
-                />
-                {/* Overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/80 via-transparent to-transparent flex items-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <span className="text-white font-bold text-sm flex items-center gap-2">
-                    📥 Open Full Presentation →
+              {/* Mind map image */}
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/notebooklm-mindmap.jpg"
+                alt="Ibrahimtoppicks NotebookLM Mind Map — Full brand architecture by Hafiz Naveed Uddin"
+                className="w-full rounded-xl border border-white/10 object-contain bg-slate-900"
+                style={{ minHeight: '280px' }}
+              />
+              <div className="mt-4 flex flex-wrap gap-2">
+                {['Founder & Business Model', 'Heritage Crafts', 'Core Products', 'AI Workforce Tasks', 'Customer Experience'].map((tag) => (
+                  <span key={tag} className="text-xs text-cyan-300 bg-cyan-500/10 border border-cyan-500/20 rounded-full px-3 py-1">
+                    {tag}
                   </span>
-                </div>
-                <div className="absolute top-3 right-3 bg-rose-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">
-                  PDF
-                </div>
-              </a>
-              <a
-                href="/presentations/digital-tapestry.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-3 flex items-center justify-center gap-2 w-full py-3 rounded-xl border border-white/20 text-white text-sm font-semibold hover:bg-white/10 transition-all duration-300"
-              >
-                📥 Download Full Presentation
-              </a>
+                ))}
+              </div>
             </div>
           </div>
 
-          {/* AI-native badge row */}
+          {/* Badge row */}
           <div className="flex flex-wrap justify-center gap-3 mt-10">
             {[
               '🤖 AI-Native Business',
