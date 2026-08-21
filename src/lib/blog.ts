@@ -785,6 +785,128 @@ export const blogPosts: BlogPost[] = [
 
 <p class="mb-6">Explore more at <a href="/etsy/" class="font-semibold text-violet-600 underline">our Etsy digital shop</a>.</p>`
   },
+
+  // ===== Spider Cot — Physical Product Blog (2026-08-21) =====
+  {
+    slug: 'spider-web-crochet-top-3-piece-bundle',
+    t: 'Spider Web Crochet Top 3-Piece Bundle — Why $150 Beats Every $120 Top on Etsy',
+    cat: 'Handmade Fashion',
+    min: '7 min',
+    emoji: '🕷️',
+    tag: 'New',
+    desc: 'Competitors sell one handmade spider web crochet top for $80–$120. Ibrahim\'s Shop ships the COMPLETE outfit — crochet top + jeans + leather belt — for $150. Handmade in Pakistan, ships worldwide.',
+    author: "IBRAHIM'S SHOP",
+    date: '2026-08-21',
+    faq: [
+      { q: 'What is included in the Spider Web Crochet Bundle?', a: 'You receive all 3 pieces: a handmade spider web crochet top (your choice of 14+ colors), high-waist dark denim jeans, and a PU leather belt with silver or gold buckle — styled and boxed together. Nothing extra to buy.' },
+      { q: 'Why is $150 a fair price for this bundle?', a: 'Other Etsy sellers charge $80–$120 for a single handmade crochet top. Each top takes 8–12 hours of skilled handwork. You are getting the top plus premium stretch denim jeans and a genuine PU leather belt for just $30 more — that is extraordinary value.' },
+      { q: 'How long does shipping take from Pakistan?', a: 'Production takes 5–7 business days (made to order). Standard international shipping is 7–14 business days. Express shipping is available at checkout.' },
+      { q: 'Can I choose my color and size?', a: 'Yes. Select from 14+ colors including Burgundy, Black, White, Red, Purple, Navy, Forest Green, Cream, Mustard, Rust, Teal, Dusty Rose, Plum, and Dark Grey. Sizes XS to XXL available. Custom sizing is also welcome — message before ordering.' },
+      { q: 'Is this good for Halloween?', a: 'Perfect. The spider web pattern, dark color options (Black, Burgundy, Purple), and dramatic bell sleeves make this the standout Halloween gothic outfit. Order by early September to receive it in time.' },
+    ],
+    body: `<p class="text-lg text-slate-800 mb-6"><strong>Every other Etsy seller charges you $80–$120 for ONE handmade spider web crochet top and leaves you to figure out the rest. We ship you the complete outfit — top, jeans, and belt — for $150.</strong> That is the entire deal in one sentence.</p>
+
+<p class="mb-6">This is not a cheap mass-produced top. Each spider web crochet top takes <strong>8–12 hours of skilled handwork</strong> to create — every stitch, every spiral, every bell-sleeve edge crocheted by hand in Karachi, Pakistan. You are getting $120+ worth of craftsmanship PLUS premium denim jeans PLUS a leather belt, styled and boxed, for just $30 more than the top alone costs elsewhere.</p>
+
+<div class="my-8 rounded-2xl bg-red-50 border border-red-100 p-6">
+  <p class="font-bold text-slate-900 text-lg mb-1">🕷️ Spider Web Crochet 3-Piece Bundle — $150</p>
+  <p class="text-slate-600 text-sm mb-4">Top + Jeans + Belt &middot; 14+ colors &middot; Gift-boxed &middot; Ships worldwide from Pakistan</p>
+  <a href="https://www.etsy.com/listing/4559515884/handmade-crochet-spider-web-top-bundle" target="_blank" rel="noopener noreferrer" class="btn-primary inline-flex px-5 py-2.5 rounded-xl text-sm font-semibold">Buy on Etsy &rarr;</a>
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">What Makes This Bundle Worth $150</h2>
+
+<p class="mb-4">Let's do the math competitors don't want you to see:</p>
+
+<div class="overflow-x-auto mb-8">
+  <table class="w-full text-sm border-collapse rounded-xl overflow-hidden">
+    <thead>
+      <tr class="bg-slate-900 text-white">
+        <th class="px-4 py-3 text-left">What You Get</th>
+        <th class="px-4 py-3 text-center">Competitors</th>
+        <th class="px-4 py-3 text-center font-bold text-red-300">Ibrahim's Bundle</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="bg-white border-b border-slate-100">
+        <td class="px-4 py-3 font-semibold">Handmade Crochet Top</td>
+        <td class="px-4 py-3 text-center text-slate-600">$80–$120 ✅</td>
+        <td class="px-4 py-3 text-center font-bold text-green-600">✅ Included</td>
+      </tr>
+      <tr class="bg-slate-50 border-b border-slate-100">
+        <td class="px-4 py-3 font-semibold">High-Waist Denim Jeans</td>
+        <td class="px-4 py-3 text-center text-slate-400">❌ Not included</td>
+        <td class="px-4 py-3 text-center font-bold text-green-600">✅ Included</td>
+      </tr>
+      <tr class="bg-white border-b border-slate-100">
+        <td class="px-4 py-3 font-semibold">Leather Belt</td>
+        <td class="px-4 py-3 text-center text-slate-400">❌ Not included</td>
+        <td class="px-4 py-3 text-center font-bold text-green-600">✅ Included</td>
+      </tr>
+      <tr class="bg-slate-50 border-b border-slate-100">
+        <td class="px-4 py-3 font-semibold">Branded Gift Box</td>
+        <td class="px-4 py-3 text-center text-slate-400">❌ Usually bare</td>
+        <td class="px-4 py-3 text-center font-bold text-green-600">✅ Included</td>
+      </tr>
+      <tr class="bg-white">
+        <td class="px-4 py-3 font-bold text-slate-900">Total Cost</td>
+        <td class="px-4 py-3 text-center font-bold text-red-600">$80–$120+ (top only)</td>
+        <td class="px-4 py-3 text-center font-bold text-green-600">$150 complete</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">🕷️ The Crochet Top — 8–12 Hours Per Piece</h2>
+
+<p class="mb-4">The star of the bundle. Every top is crocheted entirely by hand:</p>
+<ul class="space-y-2 mb-6 list-disc pl-5">
+  <li>Iconic spider web pattern radiating from the chest — front AND back</li>
+  <li>Dramatic long bell sleeves with scalloped crochet edge</li>
+  <li>Open mesh design — wear over your favourite bodysuit or tank</li>
+  <li>Lightweight, breathable, soft against skin</li>
+  <li>14+ colors: Burgundy, Black, White, Red, Purple, Navy, Forest Green, Cream, Mustard, Rust, Teal, Dusty Rose, Plum, Dark Grey</li>
+</ul>
+
+<p class="mb-6 text-sm text-slate-500 italic">Measurements (laid flat): Neck 9.5&quot; &middot; Bust 17.7&quot; &middot; Length 18.5&quot; &middot; Sleeve 22.4&quot; &middot; Allow 0.5&quot; variation — handmade.</p>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">Perfect For: Gothic, Boho, Halloween, Dark Academia</h2>
+
+<p class="mb-6">The spider web motif is the defining symbol of gothic and witchcore fashion. But this piece crosses into boho and dark academia too — the bell sleeves and open mesh give it a romantic, ethereal quality that photographs beautifully. Perfect for:</p>
+<ul class="space-y-1 mb-6 list-disc pl-5">
+  <li>Halloween parties and festivals — arrive in the complete look</li>
+  <li>Gothic and witchcore wardrobes</li>
+  <li>Boho music festivals and outdoor events</li>
+  <li>Content creation and photoshoots</li>
+  <li>Dark academia aesthetic outfits</li>
+  <li>Gift for her — arrives in a branded Ibrahim gift box</li>
+</ul>
+
+<div class="glass rounded-2xl p-5 border border-red-500/20 mb-8">
+  <p class="font-semibold text-slate-900 mb-1">🎃 Halloween Timing Tip</p>
+  <p class="text-sm text-slate-600">Made-to-order production takes 5–7 days. Order by <strong>late September</strong> to receive your bundle before Halloween. Don't leave it to the last week — we're handmaking yours from scratch.</p>
+</div>
+
+<h2 class="font-playfair text-2xl font-bold text-slate-900 mt-10 mb-3">How to Order</h2>
+<ol class="space-y-2 mb-6 list-decimal pl-5">
+  <li>Click the Etsy listing link below</li>
+  <li>Select your <strong>size</strong> (XS / S / M / L / XL / XXL) from the dropdown</li>
+  <li>Select your <strong>top color</strong> from the dropdown (or note it at checkout)</li>
+  <li>Specify <strong>silver or gold buckle</strong> for the belt in order notes</li>
+  <li>We make your set by hand and ship it in a branded gift box</li>
+</ol>
+
+<div class="text-center my-10">
+  <a href="https://www.etsy.com/listing/4559515884/handmade-crochet-spider-web-top-bundle" target="_blank" rel="noopener noreferrer"
+    class="inline-flex items-center justify-center gap-2 py-4 px-8 rounded-2xl text-white font-bold text-base"
+    style="background:linear-gradient(135deg,#dc2626,#be123c)">
+    🕷️ Get the Complete Bundle on Etsy — $150
+  </a>
+  <p class="text-xs text-slate-500 mt-3">Handmade in Pakistan &middot; Ships worldwide &middot; 30-day returns</p>
+</div>
+
+<p class="mb-6">See all 5 handmade products including this Spider Cot bundle on our <a href="/etsy-physical/" class="font-semibold text-red-600 underline">Etsy Physical Shop page</a>.</p>`,
+  },
 ]
 
 export const getPost = (slug: string) => blogPosts.find(p => p.slug === slug)

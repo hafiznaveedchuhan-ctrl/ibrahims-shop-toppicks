@@ -1,9 +1,9 @@
 import EtsyPhysicalClient from './EtsyPhysicalClient'
 
 export const metadata = {
-  title: 'Etsy Physical Shop — Handmade Pakistani Artisan Products | IBRAHIM’S SHOP',
+  title: ‘Etsy Physical Shop — Handmade Pakistani Artisan & Crochet Sets | IBRAHIM’S SHOP’,
   description:
-    'Shop handmade Pakistani artisan products from Karachi: truck art desk sets, shisha mirror-work cushions, UNESCO Ajrak scarves, and Sindhi Ralli patchwork quilts. FREE worldwide DHL shipping, duties pre-paid, 30-day returns.',
+    ‘Shop handmade Pakistani artisan products from Karachi: truck art desk sets, shisha mirror-work cushions, UNESCO Ajrak scarves, Sindhi Ralli quilts, and spider web crochet 3-piece bundles. FREE worldwide shipping, 30-day returns.’,
   keywords: [
     'Pakistani handmade products',
     'Ajrak scarf bundle',
@@ -12,6 +12,11 @@ export const metadata = {
     'Pakistani truck art',
     'handmade gifts Pakistan',
     'Etsy Pakistan artisan shop',
+    'spider web crochet top',
+    'handmade crochet set',
+    'gothic crochet outfit',
+    'halloween crochet top',
+    'crochet 3 piece bundle',
   ],
   alternates: { canonical: '/etsy-physical' },
   openGraph: {

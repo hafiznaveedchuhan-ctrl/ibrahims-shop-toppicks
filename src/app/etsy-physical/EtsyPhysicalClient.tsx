@@ -85,6 +85,26 @@ const PRODUCTS = [
     border: 'border-emerald-200 hover:border-emerald-400',
     glow: 'hover:shadow-emerald-200',
   },
+  {
+    id: 5,
+    anchor: 'spider-cot',
+    video: '',
+    pdf: '',
+    preview: '',
+    badge: 'Handmade Bundle',
+    badgeClass: 'badge-rose',
+    emoji: '🕷️',
+    name: 'Spider Web Crochet 3-Piece Bundle',
+    tagline: 'Top + Jeans + Belt — complete outfit for $150',
+    price: '$150',
+    description:
+      'Handmade spider web crochet top with dramatic bell sleeves + high-waist denim jeans + leather belt. Every top crocheted by hand in 8–12 hours. 14+ colors. Ships from Pakistan in a branded gift box.',
+    highlights: ['3 pieces in one box', 'Top + Jeans + Belt', 'Handmade crochet', '14+ colors available'],
+    etsy: 'https://www.etsy.com/listing/4559515884/handmade-crochet-spider-web-top-bundle',
+    gradient: 'from-red-500 to-rose-700',
+    border: 'border-red-200 hover:border-red-400',
+    glow: 'hover:shadow-red-200',
+  },
 ]
 
 

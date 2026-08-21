@@ -72,6 +72,12 @@ export default function Footer() {
               <Package className="w-3.5 h-3.5" />
               Etsy Physical Shop 🎨
             </Link>
+            <Link href="/etsy-physical/#spider-cot"
+              className="flex items-center gap-1.5 font-outfit text-sm font-bold py-2.5 hover:translate-x-1 transform duration-200 transition-all"
+              style={{ color: '#fb7185' }}>
+              <Package className="w-3.5 h-3.5" />
+              🕷️ Spider Web Crochet Set
+            </Link>
             {/* ── NEW: Shopify Studio (own services) in footer nav ── */}
             <Link href="/shopify-studio/"
               className="flex items-center gap-1.5 font-outfit text-sm font-bold py-2.5 hover:translate-x-1 transform duration-200 transition-all mt-1"
