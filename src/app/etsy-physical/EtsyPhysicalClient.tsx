@@ -88,9 +88,9 @@ const PRODUCTS = [
   {
     id: 5,
     anchor: 'spider-cot',
-    video: '',
-    pdf: '',
-    preview: '',
+    video: 'D7kcQ0pIa_w',
+    pdf: '/presentations/spider-web-crochet.pdf',
+    preview: '/presentations/preview-spider-cot.png',
     badge: 'Handmade Bundle',
     badgeClass: 'badge-rose',
     emoji: '🕷️',
@@ -206,7 +206,7 @@ export default function EtsyPhysicalClient() {
               {/* Stats row */}
               <div className="grid grid-cols-4 gap-3">
                 {[
-                  { label: 'Products', value: '4' },
+                  { label: 'Products', value: '5' },
                   { label: 'AI Workers', value: '24/7' },
                   { label: 'Countries', value: '5+' },
                   { label: 'Shipping', value: 'FREE' },
@@ -541,7 +541,7 @@ export default function EtsyPhysicalClient() {
             🛒 Shop on Etsy
           </span>
           <h2 className="font-playfair text-3xl sm:text-4xl font-bold text-slate-900 mb-4">
-            4 Handmade Collections
+            5 Handmade Collections
           </h2>
           <p className="text-slate-500 text-lg max-w-xl mx-auto">
             Each piece made by family artisans in Karachi. Click any product to buy on Etsy.
