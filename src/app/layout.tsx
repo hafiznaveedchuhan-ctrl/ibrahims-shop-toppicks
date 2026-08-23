@@ -65,10 +65,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-DL1K0613EJ" strategy="afterInteractive" />
         <Script id="ga4-init" strategy="afterInteractive">{`
           window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
+          function gtag(){dataLayer.push(arguments);}  
           gtag('js', new Date());
           gtag('config', 'G-DL1K0613EJ');
-        `}</Script>
+        `}  </Script>      {/* MailerLite Universal — Email Signup Popup (account: 2592072) */}
+        <Script id="mailerlite-universal" strategy="afterInteractive">{`
+          (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
+          .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
+          n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
+          (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
+          ml('account', '2592072');
+        `}</Script>  
         <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
