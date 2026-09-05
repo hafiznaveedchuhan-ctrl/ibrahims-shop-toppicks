@@ -1,11 +1,20 @@
 'use client'
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import Link from 'next/link'
 import * as Lucide from 'lucide-react'
 import { ArrowRight, Download, Star, Check, Clock, Store, Play } from 'lucide-react'
 import { etsyItems, ETSY_CATEGORIES, ETSY_SHOP } from '@/lib/etsy-data'
+import { track } from '@/lib/analytics'
 
 const ETSY_ORANGE = '#F1641E'
+
+// Live 35%-off sale (mirrors the Etsy shop; ends Sep 27). Toggle active:false to end.
+const PROMO = { active: true, percent: 35, ends: 'September 27' }
+
+// Own Etsy shop (not affiliate) — nofollow keeps link equity in-site.
+const ETSY_REL = 'noopener noreferrer nofollow'
+
+type Faq = { q: string; a: string }
 
 function Icon({ name, color, className }: { name: string; color: string; className?: string }) {
   const Cmp = (Lucide as Record<string, any>)[name] ?? Lucide.Sparkles
@@ -30,7 +39,8 @@ const TRACKERS: Tracker[] = [
     key: 'migraine',
     name: 'Migraine & Headache Tracker',
     blurb: 'A complete printable diary to log every attack, uncover your triggers, and walk into your next doctor visit fully prepared.',
-    price: '$9.99',
+    price: '$6.49',
+    originalPrice: '$9.99',
     link: 'https://www.etsy.com/listing/4536555828/migraine-tracker-printable-headache',
     blogSlug: 'migraine-tracker-printable',
     badges: [{ icon: 'FileText', label: '14 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
@@ -48,7 +58,8 @@ const TRACKERS: Tracker[] = [
     key: 'pcos',
     name: 'PCOS Balance & Symptom Tracker',
     blurb: 'An 18-page printable to log symptoms, cycle, blood sugar and labs — with an insulin log and pattern finder most trackers skip. Spot your triggers and walk in prepared.',
-    price: '$9.00',
+    price: '$5.85',
+    originalPrice: '$9.00',
     link: 'https://www.etsy.com/listing/4538484692/pcos-symptom-tracker-insulin-cycle',
     blogSlug: 'pcos-tracker-printable',
     badges: [{ icon: 'FileText', label: '18 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
@@ -67,7 +78,8 @@ const TRACKERS: Tracker[] = [
     key: 'chronic',
     name: 'Chronic Illness Symptom & Flare Tracker',
     blurb: 'An 18-page printable for pain, fatigue and flares — with a body map, energy/spoons tracker and doctor summary. For the days no one else understands.',
-    price: '$9.00',
+    price: '$5.85',
+    originalPrice: '$9.00',
     link: 'https://www.etsy.com/listing/4538829864/chronic-illness-symptom-tracker-pain',
     blogSlug: 'chronic-illness-tracker-printable',
     badges: [{ icon: 'FileText', label: '18 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
@@ -85,7 +97,8 @@ const TRACKERS: Tracker[] = [
     key: 'adhd',
     name: 'ADHD Command Center',
     blurb: 'A bold planner + tracker built for how ADHD brains actually work — daily launch pad, dopamine menu, done list, habit streaks and an overwhelm reset.',
-    price: '$12.00',
+    price: '$7.80',
+    originalPrice: '$12.00',
     link: 'https://www.etsy.com/listing/4538837295/adhd-planner-printable-dopamine-habit',
     blogSlug: 'adhd-planner-printable',
     badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
@@ -105,7 +118,8 @@ const TRACKERS: Tracker[] = [
     key: 'reset',
     name: 'The 30-Day Body Reset',
     blurb: 'A kind, sustainable fat-loss + healthy-habit planner and tracker for women of every age, size and shape — no crash diets. Track the 5 habits that actually work, plus the wins the scale can’t see.',
-    price: '$9.00',
+    price: '$5.85',
+    originalPrice: '$9.00',
     link: 'https://www.etsy.com/listing/4539383141/30-day-body-reset-planner-habit-fat-loss',
     blogSlug: '30-day-body-reset-printable',
     badges: [{ icon: 'FileText', label: '19 Pages' }, { icon: 'Layers', label: '4 Sizes' }, { icon: 'Palette', label: '3 Colours' }, { icon: 'Download', label: 'Instant Download' }],
@@ -123,30 +137,11 @@ const TRACKERS: Tracker[] = [
     ],
   },
   {
-    key: 'achar',
-    name: 'The Authentic Achar Bible',
-    blurb: 'The recipe your mother or grandmother never wrote down — now it is. 35 traditional Pakistani & Indian achar recipes explained simply enough for a first-timer, with the real science behind why pickles actually last.',
-    price: '$14.00',
-    link: 'https://www.etsy.com/listing/4540552216/authentic-pakistani-indian-achar-recipes',
-    blogSlug: 'authentic-achar-bible-recipes',
-    badges: [{ icon: 'BookOpen', label: '44 Pages' }, { icon: 'ChefHat', label: '35 Recipes' }, { icon: 'FileText', label: '3 PDF Files' }, { icon: 'Download', label: 'Instant Download' }],
-    features: ['Punjabi Aam ka Achar & Sindhi Shikarpuri', 'The 4 Pillars of Achar — salt, oil, acid, spice', 'Full troubleshooting guide (mould, bitterness, soft pickles)', 'Every recipe in grams/ml + US cups/oz', 'Clickable table of contents', 'Spice glossary + jar sterilisation guide'],
-    media: [
-      { type: 'video', src: '/media/achar-preview.mp4', poster: '/images/etsy/achar-preview-poster.jpg', label: 'Video' },
-      { type: 'image', src: '/images/etsy/achar-hero.jpg', label: 'Cover' },
-      { type: 'image', src: '/images/etsy/achar-inside.jpg', label: "What's inside" },
-      { type: 'image', src: '/images/etsy/achar-families.jpg', label: 'Family recipes' },
-      { type: 'image', src: '/images/etsy/achar-recipe.jpg', label: 'Recipe page' },
-      { type: 'image', src: '/images/etsy/achar-spice.jpg', label: 'Spice science' },
-      { type: 'image', src: '/images/etsy/achar-lifestyle.jpg', label: 'In the kitchen' },
-      { type: 'image', src: '/images/etsy/achar-how.jpg', label: 'How it works' },
-    ],
-  },
-  {
     key: 'fitness',
     name: 'Fitness Coach Instagram Templates',
     blurb: '70 editable Canva templates built for fitness, personal training and wellness coaches who want a premium, consistent feed that actually attracts clients — swap the text and photos, then post.',
-    price: '$24.00',
+    price: '$15.60',
+    originalPrice: '$24.00',
     link: 'https://www.etsy.com/listing/4546422979/fitness-coach-instagram-templates-canva',
     blogSlug: 'fitness-coach-instagram-templates',
     badges: [{ icon: 'LayoutTemplate', label: '70 Templates' }, { icon: 'Palette', label: '3 Colourways' }, { icon: 'Instagram', label: 'Feed + Stories + Carousels' }, { icon: 'Download', label: 'Instant Download' }],
@@ -226,9 +221,10 @@ function FeaturedTracker({ t }: { t: Tracker }) {
                 <span className="flex items-baseline gap-2">
                   <span className="text-3xl font-extrabold text-slate-900">{t.price}</span>
                   {t.originalPrice && <span className="text-base font-medium text-slate-400 line-through">{t.originalPrice}</span>}
-                  {t.originalPrice && <span className="text-xs font-bold" style={{ color: '#059669' }}>43% off</span>}
+                  {t.originalPrice && PROMO.active && <span className="text-xs font-bold" style={{ color: '#059669' }}>{PROMO.percent}% off</span>}
                 </span>
-                <a href={t.link} target="_blank" rel="noopener noreferrer"
+                <a href={t.link} target="_blank" rel={ETSY_REL}
+                  onClick={() => track('etsy_buy_click', { product: t.name, listing: t.link, price: t.price, source: 'featured' })}
                   className="inline-flex items-center gap-2 px-6 py-3 rounded-full font-bold text-white transition-all hover:-translate-y-0.5 active:translate-y-0.5"
                   style={{ background: ETSY_ORANGE, boxShadow: '0 4px 0 #b8461a, 0 8px 16px rgba(241,100,30,0.22)' }}>
                   <Store className="w-5 h-5" /> Buy on Etsy <ArrowRight className="w-4 h-4" />
@@ -247,10 +243,18 @@ function FeaturedTracker({ t }: { t: Tracker }) {
   )
 }
 
-export default function EtsyClient() {
+export default function EtsyClient({ faqs = [] }: { faqs?: Faq[] }) {
   const [active, setActive] = useState<string>('All')
+  const [showStickyBar, setShowStickyBar] = useState(false)
   const cats = ['All', ...ETSY_CATEGORIES]
   const shown = active === 'All' ? etsyItems : etsyItems.filter(i => i.category === active)
+
+  useEffect(() => {
+    const onScroll = () => setShowStickyBar(window.scrollY > 620)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   return (
     <main className="min-h-screen" style={{ background: 'linear-gradient(180deg,#fff7f2 0%,#ffffff 40%)' }}>
@@ -274,6 +278,14 @@ export default function EtsyClient() {
         <Sparkle className="hidden md:block absolute bottom-10 left-[18%] w-5 h-5 opacity-50" color="#10b981" />
 
         <div className="relative max-w-5xl mx-auto text-center">
+          {PROMO.active && (
+            <div className="mb-4">
+              <span className="inline-flex items-center gap-2 px-5 py-2 rounded-full text-sm font-extrabold text-white shadow-lg"
+                style={{ background: `linear-gradient(90deg, ${ETSY_ORANGE}, #f59e0b)` }}>
+                🔥 {PROMO.percent}% OFF EVERYTHING · Sale ends {PROMO.ends}
+              </span>
+            </div>
+          )}
           <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-5 -rotate-2 bg-white"
             style={{ color: '#059669', border: '2px dashed rgba(16,185,129,0.45)' }}>
             <Store className="w-4 h-4" /> Now live on Etsy
@@ -286,11 +298,28 @@ export default function EtsyClient() {
             planners, printables and templates. Made once, yours forever, ready to print in minutes.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
-            <a href={ETSY_SHOP} target="_blank" rel="noopener noreferrer"
+            <a href="#shop"
               className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-bold text-white transition-all hover:-translate-y-0.5 active:translate-y-0.5"
               style={{ background: ETSY_ORANGE, boxShadow: '0 5px 0 #b8461a, 0 10px 20px rgba(241,100,30,0.25)' }}>
-              <Store className="w-5 h-5" /> Visit our Etsy shop <ArrowRight className="w-4 h-4" />
+              <Store className="w-5 h-5" /> Shop 35% Off ↓
             </a>
+            <a href={ETSY_SHOP} target="_blank" rel={ETSY_REL}
+              onClick={() => track('etsy_shop_click', { source: 'hero' })}
+              className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-bold transition-all hover:-translate-y-0.5 active:translate-y-0.5 bg-white"
+              style={{ color: ETSY_ORANGE, border: `2px solid ${ETSY_ORANGE}` }}>
+              ★ See our Etsy reviews
+            </a>
+          </div>
+
+          {/* Quick-shop chips → jump straight to each live product */}
+          <div className="flex flex-wrap items-center justify-center gap-2 mt-5">
+            {TRACKERS.map(t => (
+              <a key={t.key} href={`#${t.key}`}
+                className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold px-3.5 py-1.5 rounded-full transition-all hover:-translate-y-0.5 bg-white"
+                style={{ color: '#b8461a', border: `1px solid ${ETSY_ORANGE}44` }}>
+                {t.name.replace(' Tracker', '').replace(' & Symptom', '').replace('The ', '')}
+              </a>
+            ))}
           </div>
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 mt-6 text-sm text-slate-500">
             <span className="inline-flex items-center gap-1.5"><Download className="w-4 h-4" style={{ color: ETSY_ORANGE }} /> Instant download</span>
@@ -312,6 +341,102 @@ export default function EtsyClient() {
               <span className="text-xs sm:text-sm text-slate-500">— Hafiz, founder of Ibrahim&apos;s Shop</span>
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* GUARANTEE BAND */}
+      <section className="bg-white border-y border-slate-100">
+        <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-px bg-slate-100">
+          {[
+            { icon: '⚡', title: 'Instant Download', sub: 'Files ready the moment you buy' },
+            { icon: '🖨️', title: 'Print Unlimited', sub: 'Yours forever — print any time' },
+            { icon: '🔒', title: 'Secure Etsy Checkout', sub: 'Etsy Purchase Protection' },
+            { icon: '📱', title: 'Any Device', sub: 'Phone, tablet, laptop or print' },
+          ].map((f) => (
+            <div key={f.title} className="bg-white px-4 py-5 text-center">
+              <div className="text-2xl mb-1">{f.icon}</div>
+              <p className="font-bold text-slate-900 text-sm leading-tight">{f.title}</p>
+              <p className="text-slate-500 text-xs mt-0.5">{f.sub}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Shop heading + reassurance */}
+      <section id="shop" className="px-4 sm:px-6 pt-14 pb-2 text-center" style={{ scrollMarginTop: '80px' }}>
+        <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold mb-4 bg-white"
+          style={{ color: ETSY_ORANGE, border: '2px dashed rgba(241,100,30,0.35)' }}>
+          <Store className="w-4 h-4" /> Shop the Live Trackers
+        </span>
+        <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-2">Instant-Download Trackers — Now 35% Off</h2>
+        <p className="text-slate-500 max-w-xl mx-auto">
+          Tap any &ldquo;Buy on Etsy&rdquo; and you go{' '}
+          <strong className="text-slate-700">straight to that exact listing</strong> — secure Etsy checkout, instant download.
+        </p>
+      </section>
+
+      {/* Featured live products */}
+      {TRACKERS.map(t => <FeaturedTracker key={t.key} t={t} />)}
+
+      {/* Category filter */}
+      <section className="px-4 sm:px-6">
+        <div className="max-w-6xl mx-auto flex flex-wrap justify-center gap-2.5 mb-10">
+          {cats.map(c => (
+            <button key={c} onClick={() => setActive(c)}
+              className="px-4 py-2 rounded-full text-sm font-semibold transition-all"
+              style={active === c
+                ? { background: ETSY_ORANGE, color: '#fff' }
+                : { background: '#fff', color: '#555', border: '1px solid #eee' }}>
+              {c}
+            </button>
+          ))}
+        </div>
+      </section>
+
+      {/* Grid */}
+      <section className="px-4 sm:px-6 pb-20">
+        <div className="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+          {shown.map(item => (
+            <div key={item.id}
+              className="group bg-white rounded-2xl p-6 flex flex-col border border-slate-100 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
+              <div className="flex items-start justify-between mb-4">
+                <span className="inline-flex w-12 h-12 rounded-xl items-center justify-center"
+                  style={{ background: `${item.accent}14` }}>
+                  <Icon name={item.icon} color={item.accent} />
+                </span>
+                {item.badge && (
+                  <span className="text-xs font-bold px-2.5 py-1 rounded-full rotate-2"
+                    style={{ background: `${item.accent}14`, color: item.accent, border: `1.5px dashed ${item.accent}55` }}>{item.badge}</span>
+                )}
+              </div>
+              <span className="text-xs font-semibold uppercase tracking-wide mb-1" style={{ color: item.accent }}>
+                {item.category}
+              </span>
+              <h3 className="text-lg font-bold text-slate-900 leading-snug mb-1">{item.name}</h3>
+              <p className="text-sm font-medium text-slate-500 mb-3">{item.tagline}</p>
+              <p className="text-sm text-slate-600 leading-relaxed mb-5 flex-1">{item.description}</p>
+              <div className="flex items-center justify-between pt-4 border-t border-slate-100">
+                <span className="flex items-baseline gap-1.5">
+                  <span className="text-base font-extrabold" style={{ color: '#1f1f1f' }}>{item.price}</span>
+                  {item.originalPrice && <span className="text-xs font-medium text-slate-400 line-through">{item.originalPrice}</span>}
+                  {item.originalPrice && PROMO.active && <span className="text-xs font-bold" style={{ color: '#059669' }}>{PROMO.percent}% off</span>}
+                </span>
+                {item.link ? (
+                  <a href={item.link} target="_blank" rel={ETSY_REL}
+                    onClick={() => track('etsy_buy_click', { product: item.name, listing: item.link, price: item.price, source: 'grid' })}
+                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-white px-4 py-2 rounded-full transition-all hover:-translate-y-0.5 active:translate-y-0.5"
+                    style={{ background: item.accent, boxShadow: `0 3px 0 ${item.accent}99` }}>
+                    Get it <ArrowRight className="w-4 h-4" />
+                  </a>
+                ) : (
+                  <span className="inline-flex items-center gap-1.5 text-sm font-semibold px-4 py-2 rounded-lg"
+                    style={{ background: '#f6f6f6', color: '#999' }}>
+                    <Clock className="w-4 h-4" /> Coming soon
+                  </span>
+                )}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -385,7 +510,7 @@ export default function EtsyClient() {
             ].map(v => (
               <div key={v.id} className="rounded-2xl overflow-hidden bg-white shadow-lg border" style={{ borderColor: 'rgba(241,100,30,0.15)' }}>
                 <div className="relative w-full" style={{ aspectRatio: '16 / 9' }}>
-                  <iframe className="absolute inset-0 w-full h-full" src={`https://www.youtube.com/embed/${v.id}`}
+                  <iframe className="absolute inset-0 w-full h-full" src={`https://www.youtube-nocookie.com/embed/${v.id}`}
                     title={v.title} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                     allowFullScreen loading="lazy" />
                 </div>
@@ -396,68 +521,33 @@ export default function EtsyClient() {
         </div>
       </section>
 
-      {/* Featured live products */}
-      {TRACKERS.map(t => <FeaturedTracker key={t.key} t={t} />)}
-
-      {/* Category filter */}
-      <section className="px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto flex flex-wrap justify-center gap-2.5 mb-10">
-          {cats.map(c => (
-            <button key={c} onClick={() => setActive(c)}
-              className="px-4 py-2 rounded-full text-sm font-semibold transition-all"
-              style={active === c
-                ? { background: ETSY_ORANGE, color: '#fff' }
-                : { background: '#fff', color: '#555', border: '1px solid #eee' }}>
-              {c}
-            </button>
-          ))}
-        </div>
-      </section>
-
-      {/* Grid */}
-      <section className="px-4 sm:px-6 pb-20">
-        <div className="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
-          {shown.map(item => (
-            <div key={item.id}
-              className="group bg-white rounded-2xl p-6 flex flex-col border border-slate-100 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
-              <div className="flex items-start justify-between mb-4">
-                <span className="inline-flex w-12 h-12 rounded-xl items-center justify-center"
-                  style={{ background: `${item.accent}14` }}>
-                  <Icon name={item.icon} color={item.accent} />
-                </span>
-                {item.badge && (
-                  <span className="text-xs font-bold px-2.5 py-1 rounded-full rotate-2"
-                    style={{ background: `${item.accent}14`, color: item.accent, border: `1.5px dashed ${item.accent}55` }}>{item.badge}</span>
-                )}
-              </div>
-              <span className="text-xs font-semibold uppercase tracking-wide mb-1" style={{ color: item.accent }}>
-                {item.category}
-              </span>
-              <h3 className="text-lg font-bold text-slate-900 leading-snug mb-1">{item.name}</h3>
-              <p className="text-sm font-medium text-slate-500 mb-3">{item.tagline}</p>
-              <p className="text-sm text-slate-600 leading-relaxed mb-5 flex-1">{item.description}</p>
-              <div className="flex items-center justify-between pt-4 border-t border-slate-100">
-                <span className="flex items-baseline gap-1.5">
-                  <span className="text-base font-extrabold" style={{ color: '#1f1f1f' }}>{item.price}</span>
-                  {item.originalPrice && <span className="text-xs font-medium text-slate-400 line-through">{item.originalPrice}</span>}
-                </span>
-                {item.link ? (
-                  <a href={item.link} target="_blank" rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 text-sm font-semibold text-white px-4 py-2 rounded-full transition-all hover:-translate-y-0.5 active:translate-y-0.5"
-                    style={{ background: item.accent, boxShadow: `0 3px 0 ${item.accent}99` }}>
-                    Get it <ArrowRight className="w-4 h-4" />
-                  </a>
-                ) : (
-                  <span className="inline-flex items-center gap-1.5 text-sm font-semibold px-4 py-2 rounded-lg"
-                    style={{ background: '#f6f6f6', color: '#999' }}>
-                    <Clock className="w-4 h-4" /> Coming soon
-                  </span>
-                )}
-              </div>
+      {/* FAQ */}
+      {faqs.length > 0 && (
+        <section className="px-4 sm:px-6 py-14">
+          <div className="max-w-3xl mx-auto">
+            <div className="text-center mb-8">
+              <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-bold bg-white"
+                style={{ color: ETSY_ORANGE, border: '2px dashed rgba(241,100,30,0.35)' }}>❓ Before You Buy</span>
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-4">Downloads, Printing &amp; Refunds — Answered</h2>
             </div>
-          ))}
-        </div>
-      </section>
+            <div className="space-y-3">
+              {faqs.map((f) => (
+                <details key={f.q} className="group rounded-2xl border border-slate-200 bg-white p-5 open:shadow-md transition-shadow">
+                  <summary className="flex items-center justify-between cursor-pointer list-none font-semibold text-slate-900">
+                    <span>{f.q}</span>
+                    <span className="ml-4 transition-transform duration-300 group-open:rotate-45" style={{ color: ETSY_ORANGE }}>＋</span>
+                  </summary>
+                  <p className="mt-3 text-slate-600 leading-relaxed text-sm sm:text-base">{f.a}</p>
+                </details>
+              ))}
+            </div>
+            <div className="text-center mt-8">
+              <a href="#shop" className="inline-flex items-center gap-2 px-7 py-3.5 rounded-full font-bold text-white transition-all hover:-translate-y-0.5"
+                style={{ background: ETSY_ORANGE, boxShadow: '0 4px 0 #b8461a' }}>🛒 Back to the Trackers ↑</a>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Bottom CTA */}
       <section className="relative px-4 sm:px-6 pb-24">
@@ -471,13 +561,30 @@ export default function EtsyClient() {
           <p className="text-white/90 mb-6 max-w-xl mx-auto">
             New trackers and printables drop regularly. Follow along and be first to grab them the day they go live.
           </p>
-          <a href={ETSY_SHOP} target="_blank" rel="noopener noreferrer"
+          <a href={ETSY_SHOP} target="_blank" rel={ETSY_REL}
+            onClick={() => track('etsy_shop_click', { source: 'bottom' })}
             className="inline-flex items-center gap-2 bg-white px-6 py-3 rounded-full font-bold transition-all hover:-translate-y-0.5 active:translate-y-0.5"
             style={{ color: ETSY_ORANGE, boxShadow: '0 4px 0 rgba(0,0,0,0.15), 0 8px 16px rgba(0,0,0,0.2)' }}>
             <Store className="w-5 h-5" /> Follow our Etsy shop
           </a>
         </div>
       </section>
+      {/* STICKY MOBILE BUY BAR */}
+      <div className={`sm:hidden fixed inset-x-0 bottom-0 z-40 transition-transform duration-300 ${showStickyBar ? 'translate-y-0' : 'translate-y-full'}`}>
+        <div className="mx-3 mb-3 rounded-2xl bg-white shadow-2xl border border-slate-200 flex items-center gap-3 p-2.5 pr-20">
+          <div className="flex-1 pl-2 leading-tight">
+            <p className="text-[13px] font-bold text-slate-900">
+              {PROMO.active ? `🔥 ${PROMO.percent}% OFF · ends ${PROMO.ends}` : 'Instant-download trackers'}
+            </p>
+            <p className="text-[11px] font-semibold" style={{ color: '#059669' }}>Instant download · print unlimited</p>
+          </div>
+          <a href="#shop" onClick={() => track('etsy_sticky_click', { source: 'mobile_bar' })}
+            className="inline-flex items-center gap-1.5 text-sm font-bold px-5 py-3 rounded-xl whitespace-nowrap text-white"
+            style={{ background: ETSY_ORANGE }}>
+            Shop Now ↑
+          </a>
+        </div>
+      </div>
     </main>
   )
 }
