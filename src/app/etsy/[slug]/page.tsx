@@ -35,6 +35,13 @@ export default function Page({ params }: { params: { slug: string } }) {
     {
       '@context': 'https://schema.org', '@type': 'Product', name: p.name, description: p.summary,
       image: p.images.map((i) => i.src), sku: String(p.id), brand: { '@type': 'Brand', name: 'Ibrahim’s Top Picks' },
+      audience: { '@type': 'Audience', audienceType: p.bestFor },
+      additionalProperty: [
+        { '@type': 'PropertyValue', name: 'Format', value: p.format },
+        { '@type': 'PropertyValue', name: 'Works with', value: p.worksWith },
+        { '@type': 'PropertyValue', name: 'Inside', value: p.count },
+        { '@type': 'PropertyValue', name: 'Delivery', value: 'Instant digital download from Etsy' },
+      ],
       offers: { '@type': 'Offer', url: p.url, price: price.toFixed(2), priceCurrency: 'USD', availability: 'https://schema.org/InStock',
         seller: { '@type': 'Organization', name: 'Ibrahimtoppicks on Etsy' } },
     },
@@ -85,6 +92,18 @@ export default function Page({ params }: { params: { slug: string } }) {
             Buy on Etsy
           </a>
           <p className="mt-2 text-xs text-gray-500">Secure checkout on Etsy. Files are ready at once under Purchases.</p>
+
+          <section className="mt-8">
+            <h2 className="mb-2 text-xl font-semibold text-gray-900">Quick facts</h2>
+            <table className="w-full text-left text-sm text-gray-700">
+              <tbody className="divide-y divide-gray-200">
+                {[['What it is', p.name], ['Best for', p.bestFor], ['Works with', p.worksWith], ['Format', p.format],
+                  ['Inside', p.count], ['Price', `${money(price)} on Etsy`], ['Delivery', 'Instant download, nothing is shipped']].map(([k, v]) => (
+                  <tr key={k}><th className="w-32 py-2 pr-3 align-top font-semibold text-gray-900">{k}</th><td className="py-2">{v}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </section>
 
           {p.inside.length ? (
             <section className="mt-8">

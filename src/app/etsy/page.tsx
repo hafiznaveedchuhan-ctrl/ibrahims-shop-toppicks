@@ -54,6 +54,13 @@ function Card({ p }: { p: P }) {
 }
 
 export default function Page() {
+  const org = {
+    '@context': 'https://schema.org', '@type': 'Organization', name: 'Ibrahim’s Top Picks',
+    alternateName: ['Ibrahimtoppicks', 'IBRAHIM’S SHOP'], url: 'https://ibrahimtoppicks.com/etsy/',
+    description: 'Small family shop from Karachi selling Google Sheets templates and printable trackers on Etsy.',
+    sameAs: ['https://www.etsy.com/shop/Ibrahimtoppicks', 'https://www.pinterest.com/hafiznaveedc/',
+      'https://www.youtube.com/channel/UCc6_jZ9XNgOqTsuc5suuQLw'],
+  }
   const itemList = {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
@@ -65,6 +72,7 @@ export default function Page() {
   return (
     <main className="mx-auto max-w-6xl px-4 pt-40 pb-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(itemList) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(org) }} />
       <header className="mb-10 text-center">
         <h1 className="text-3xl font-bold text-gray-900 sm:text-4xl">Google Sheets Templates &amp; Printable Trackers</h1>
         <p className="mx-auto mt-3 max-w-2xl text-gray-600">
