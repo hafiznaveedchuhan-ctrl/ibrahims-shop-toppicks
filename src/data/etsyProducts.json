@@ -1,0 +1,1994 @@
+{
+ "groups": [
+  {
+   "id": "christmas",
+   "name": "Christmas"
+  },
+  {
+   "id": "money",
+   "name": "Money & budgeting"
+  },
+  {
+   "id": "business",
+   "name": "Small business"
+  },
+  {
+   "id": "students",
+   "name": "Students & job search"
+  },
+  {
+   "id": "life",
+   "name": "Home & life"
+  },
+  {
+   "id": "health",
+   "name": "Health trackers"
+  },
+  {
+   "id": "planners",
+   "name": "Planners & pet records"
+  }
+ ],
+ "sale": 0.4,
+ "products": [
+  {
+   "slug": "christmas-gift-tracker-spreadsheet",
+   "id": 4616436876,
+   "name": "Christmas Gift Tracker & Budget Planner",
+   "title": "Christmas Gift Tracker Spreadsheet, Christmas Budget Planner, Google Sheets & Excel Holiday Planner, Gift List, Printable",
+   "group": "christmas",
+   "kind": "sheet",
+   "count": "8 tabs + 10 printable pages",
+   "price": 3.99,
+   "salePrice": 2.39,
+   "url": "https://www.etsy.com/listing/4616436876?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=christmas-gift-tracker-spreadsheet",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/4d1b08/8915032071/il_570xN.8915032071_psfg.jpg",
+     "alt": "Christmas gift tracker and budget planner spreadsheet: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f8e7d1/8899011967/il_570xN.8899011967_chuz.jpg",
+     "alt": "Everything included: dashboard, gift list, people and budgets, holiday budget, card list, countdown to-do, 2 themes and 10 printables."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/01653d/8899012187/il_570xN.8899012187_2s12.jpg",
+     "alt": "Dashboard with example data: days to Christmas, total budget, spent, budget left, gifts bought, wrapped, given and still to buy."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/72f4e3/8899012459/il_570xN.8899012459_3w26.jpg",
+     "alt": "Gift List tab: person, gift idea, store, budget, actual price and status from Idea to Given, with example gifts."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/083e12/8899012689/il_570xN.8899012689_9jwo.jpg",
+     "alt": "People and Budgets tab: budget per person, spent, gifts, given and what is left, red when over budget."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/7df6a4/8899012965/il_570xN.8899012965_3ft2.jpg",
+     "alt": "Progress rings for gifts bought, wrapped and given."
+    }
+   ],
+   "summary": "Plan Christmas without overspending or forgetting anyone. One spreadsheet tracks every gift, every person's budget, your whole holiday budget, your card list and a countdown to-do list dated back from Christmas Day. Use it in free Google Sheets or Excel, in two themes, and print the matching pages.",
+   "inside": [
+    "Christmas planner spreadsheet (.xlsx) for Google Sheets and Excel, in 2 themes (Classic and Cosy Dark):",
+    "Dashboard: days to Christmas, total budget, spent so far, budget left, budget used, people over budget, gifts on the list, bought, wrapped, given and still to buy, cards sent, to-dos done, progress rings and a budget vs spent chart per person",
+    "Gift List: 300 gifts with person, gift idea, store or link, budget, actual price, status (Idea, Ordered, Bought, Wrapped, Given), ordered and arrival dates and notes; the price turns red when it is over budget",
+    "People & Budgets: budget per person, spent, gifts, given and what is left (red when you go over)",
+    "Holiday Budget: gifts, food and drinks, decorations, cards and postage, wrapping, travel, party and more, planned vs actual",
+    "Christmas Cards: name, address, country, sent and received",
+    "Countdown To-Do: 30 tasks with dates worked out back from 25 December; done tasks turn grey, overdue tasks turn red",
+    "Settings: year, currency symbol, total budget and groups"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed. The dashboard numbers were checked against a separate calculation.",
+   "health": false,
+   "related": [
+    "budget-planner-2027",
+    "debt-payoff-tracker",
+    "wedding-planner-spreadsheet"
+   ],
+   "tags": [
+    "christmas gift list",
+    "gift tracker",
+    "christmas budget",
+    "christmas planner",
+    "holiday planner",
+    "holiday budget",
+    "gift tracker sheet",
+    "christmas sheet",
+    "secret santa",
+    "christmas organizer",
+    "gift planner",
+    "budget tracker",
+    "christmas printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "budget-planner-2027",
+   "id": 4606157701,
+   "name": "2027 Budget Planner Spreadsheet",
+   "title": "2027 Budget Planner Spreadsheet, Google Sheets and Excel Budget Template, Monthly Budget Tracker, UK Tax Year & Australian FY Editions",
+   "group": "money",
+   "kind": "sheet",
+   "count": "9 tabs, US/UK/AU versions",
+   "price": 14.99,
+   "salePrice": 8.99,
+   "url": "https://www.etsy.com/listing/4606157701?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=budget-planner-2027",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/9e3c10/8915031713/il_570xN.8915031713_a6t5.jpg",
+     "alt": "2027 budget planner spreadsheet: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/a60f51/8815135801/il_570xN.8815135801_9n8v.jpg",
+     "alt": "Budget planner dashboard charts shown with a full year of example data: income vs spending by month and the top 8 spending categories."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f7318a/8767317330/il_570xN.8767317330_64ic.jpg",
+     "alt": "The 9 tabs inside the budget spreadsheet: Dashboard, Transactions, Budget, Monthly Summary, Savings Goals, Debt Tracker, Bills and Subscriptions, Settings and Start Here."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/0b532c/8767317866/il_570xN.8767317866_ntb7.jpg",
+     "alt": "How the budget planner works: set your start balance, plan each category and log what you spend. Monthly Summary plan vs actual and the Transactions log shown with example entries."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/a52fb6/8815136555/il_570xN.8815136555_qm9f.jpg",
+     "alt": "Savings Goals with progress bars and per month to reach each goal, next to the Debt Tracker with balances, rates and amount paid off, shown with example entries."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/a5f778/8815136713/il_570xN.8815136713_luui.jpg",
+     "alt": "Three editions in one download: US calendar year January to December 2027, UK tax year April 2027 to March 2028, and Australian financial year July 2026 to June 2027."
+    }
+   ],
+   "summary": "See where your money goes in 2027, in one calm spreadsheet. Type in what comes in and what goes out, and the planner does the maths: monthly totals, plan vs actual, savings progress and a dashboard with charts. No app, no monthly fee, no bank login.",
+   "inside": [
+    "3 editions in one download:",
+    "US: January to December 2027, in US dollars",
+    "UK: tax year, April 2027 to March 2028, in pounds",
+    "Australia: financial year, July 2026 to June 2027, in Australian dollars",
+    "9 tabs in every edition: Start Here, Dashboard, Settings, Transactions, Budget, Monthly Summary, Savings Goals, Debt Tracker, Bills and Subscriptions",
+    "Dashboard with 4 headline numbers (income, spent, left over, % kept) and 2 charts (income vs spending by month, top 8 spending categories)",
+    "Transactions log with 1,000 rows and category dropdowns",
+    "26 ready-made categories you can rename; new names flow through every tab"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for building the formulas and wording. Every tab is reviewed and tested by us in Excel and Google Sheets with a full year of example data before it is listed.",
+   "health": false,
+   "related": [
+    "debt-payoff-tracker",
+    "christmas-gift-tracker-spreadsheet",
+    "rental-property-spreadsheet"
+   ],
+   "tags": [
+    "budget planner",
+    "budget spreadsheet",
+    "google sheets budget",
+    "spreadsheet",
+    "2027 budget planner",
+    "monthly budget",
+    "budget template",
+    "expense tracker",
+    "savings tracker",
+    "2027 planner",
+    "bill tracker",
+    "budget",
+    "digital download"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "debt-payoff-tracker",
+   "id": 4608600713,
+   "name": "Debt Payoff Tracker (Snowball & Avalanche)",
+   "title": "Debt Payoff Tracker Spreadsheet, Debt Snowball and Avalanche Planner for Google Sheets & Excel, Printable Debt Tracker",
+   "group": "money",
+   "kind": "sheet",
+   "count": "10 tabs + printables",
+   "price": 7.99,
+   "salePrice": 4.79,
+   "url": "https://www.etsy.com/listing/4608600713?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=debt-payoff-tracker",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/bfdb23/8867264146/il_570xN.8867264146_cgml.jpg",
+     "alt": "Debt payoff tracker: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/dc1c04/8787425412/il_570xN.8787425412_n8yk.jpg",
+     "alt": "Dashboard with example data: plan tiles, a table comparing minimums only, snowball, avalanche and custom, and a total balance chart."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f777b1/8835254537/il_570xN.8835254537_799e.jpg",
+     "alt": "Compare table: months, estimated interest and interest saved for minimums only, snowball, avalanche and custom order."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/0fa84f/8787441378/il_570xN.8787441378_qfd7.jpg",
+     "alt": "Debts tab: balance, APR, minimum, due day, payoff order, paid-off month, paid so far, balance now and percent paid off."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/223867/8835270415/il_570xN.8835270415_i4dz.jpg",
+     "alt": "Plan tab: month by month balance on every debt, total left and amount paid each month."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/3268f1/8787441822/il_570xN.8787441822_jt4n.jpg",
+     "alt": "Balance left year by year with your plan and with minimum payments only."
+    }
+   ],
+   "summary": "See every debt in one place, choose how you want to pay them down, and get a month-by-month plan with an estimated debt-free date. Compare snowball, avalanche and your own order side by side, log what you really pay, and colour in the printable trackers as the balances fall. Use it in Google Sheets or Excel.",
+   "inside": [
+    "Debt payoff spreadsheet (.xlsx) for Google Sheets and Excel:",
+    "Start Here: set-up and how the estimates work, in plain words",
+    "Dashboard: your plan, estimated debt-free month, estimated interest, interest saved vs minimums only, next debt to target, total owed, balance now, paid so far, % paid off, a year-by-year table and a chart",
+    "Compare table (on the Dashboard): minimums only vs snowball vs avalanche vs your own order: months, estimated interest and what each saves",
+    "Debts: up to 15 debts with balance, APR, minimum payment and due day; payoff order, the month each debt is paid off in your plan, paid so far, balance now and % paid off fill in",
+    "Plan: month by month, the balance on every debt for up to 30 years; paid-off payments roll on to the next debt; add a one-off extra payment (a bonus or tax refund)",
+    "Payment Log: 600 rows for what you really paid, with the balance from your statement if you have it",
+    "Settings: currency symbol, start month, the total you can put toward debt each month, and your plan"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed. The payoff maths was checked against a separate calculation of the same rules.",
+   "health": false,
+   "related": [
+    "budget-planner-2027",
+    "christmas-gift-tracker-spreadsheet",
+    "rental-property-spreadsheet"
+   ],
+   "tags": [
+    "debt payoff tracker",
+    "debt tracker",
+    "debt snowball",
+    "debt payoff",
+    "financial planner",
+    "debt snowball excel",
+    "financial tracker",
+    "google sheets",
+    "spreadsheet",
+    "excel spreadsheet",
+    "spreadsheet template",
+    "digital download",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "rental-property-spreadsheet",
+   "id": 4609231900,
+   "name": "Rental Property Spreadsheet for Landlords",
+   "title": "Rental Property Spreadsheet for Google Sheets & Excel, Landlord Rent Tracker, Income Expense Cash Flow, Lease Alerts, Printable",
+   "group": "money",
+   "kind": "sheet",
+   "count": "9 tabs + printables",
+   "price": 9.99,
+   "salePrice": 5.99,
+   "url": "https://www.etsy.com/listing/4609231900?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=rental-property-spreadsheet",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/1e1b0d/8915041783/il_570xN.8915041783_lbrr.jpg",
+     "alt": "Rental property spreadsheet: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/60e00a/8792348868/il_570xN.8792348868_n9tg.jpg",
+     "alt": "Dashboard with example data: year totals, this month&#39;s rent due, collected and unpaid, leases ending soon and a monthly chart."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/11d3b1/8792349216/il_570xN.8792349216_ashw.jpg",
+     "alt": "By Property tab: income, expenses, mileage, net cash flow, occupied units and occupancy for each property."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/5dc2f1/8792349520/il_570xN.8792349520_qle9.jpg",
+     "alt": "Rent Roll tab: units, tenants, lease dates, rent, deposit, status, paid this month and unpaid this month."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/03ab82/8792349828/il_570xN.8792349828_kk6o.jpg",
+     "alt": "Month by month table of income, expenses and net for the year."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f0898a/8792350068/il_570xN.8792350068_da4q.jpg",
+     "alt": "List of leases ending soon with property, unit, tenant and lease end date."
+    }
+   ],
+   "summary": "See the profit on every rental, never miss rent or a lease end, and have your income and expenses sorted for tax time. For small landlords with 1 to 20 properties, in the US, Canada, the UK, Europe or anywhere: any currency, miles or km, Letter or A4. Use it in Google Sheets or Excel, and print the matching landlord pages.",
+   "inside": [
+    "Rental property spreadsheet (.xlsx) for Google Sheets and Excel, 9 tabs:",
+    "Start Here: set-up in plain words",
+    "Dashboard: for the year you pick: income, expenses, mileage, net cash flow, units and occupancy; this month: rent due, rent collected, unpaid, leases ending soon and open maintenance; the leases ending soon (nearest first); income, expenses and net month by month, with a chart",
+    "By Property: income, expenses, mileage, net cash flow, occupied units and occupancy for up to 20 properties, plus expenses by category for all properties or the one you choose",
+    "Rent Roll: 60 units with tenant, contact, lease start and end, monthly rent, deposit and due day; status (Active, Ends soon, Lease ended, Vacant), paid this month and unpaid this month fill in",
+    "Income: 2,000 rows (rent, late fees, deposits kept, other income), with the month the rent is for",
+    "Expenses: 2,000 rows by property and category, with vendor and receipt link",
+    "Mileage: 500 trips; distance x your rate (miles or km)"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed. The dashboard totals were checked against a separate calculation.",
+   "health": false,
+   "related": [
+    "budget-planner-2027",
+    "inventory-spreadsheet",
+    "client-tracker-crm-spreadsheet"
+   ],
+   "tags": [
+    "landlord spreadsheet",
+    "rental property",
+    "landlord",
+    "rent tracker",
+    "landlord binder",
+    "small business",
+    "business spreadsheet",
+    "google sheets",
+    "spreadsheet",
+    "excel spreadsheet",
+    "spreadsheet template",
+    "digital download",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "client-tracker-crm-spreadsheet",
+   "id": 4609545166,
+   "name": "Client Tracker & CRM Spreadsheet",
+   "title": "Client Tracker & CRM Spreadsheet for Google Sheets and Excel, Small Business CRM Template, Lead Tracker, Follow-ups, Payments",
+   "group": "business",
+   "kind": "sheet",
+   "count": "5 tabs + printables",
+   "price": 9.99,
+   "salePrice": 5.99,
+   "url": "https://www.etsy.com/listing/4609545166?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=client-tracker-crm-spreadsheet",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/7e9d43/8867263884/il_570xN.8867263884_d8co.jpg",
+     "alt": "Client tracker and CRM spreadsheet: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/19f181/8794779100/il_570xN.8794779100_gubw.jpg",
+     "alt": "Dashboard with example data: clients won, open leads, pipeline, win rate, follow-ups due, revenue and unpaid balance."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/c137d7/8794779290/il_570xN.8794779290_f7av.jpg",
+     "alt": "Clients and Leads tab: name, company, email, phone, location, source, stage and service."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/293ccd/8794779466/il_570xN.8794779466_o6au.jpg",
+     "alt": "Follow-ups and money: deal value, contact dates, next follow-up, days to follow-up, jobs, billed, paid and balance."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/cbd847/8842598741/il_570xN.8842598741_a5yc.jpg",
+     "alt": "Next 7 follow-ups with dates and days, overdue first."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/fe0976/8842598931/il_570xN.8842598931_hefs.jpg",
+     "alt": "Jobs and Payments tab: date, client, service, amount, status, paid amount, payment date, invoice number and balance."
+    }
+   ],
+   "summary": "A simple CRM you own, with no monthly subscription. Keep every lead and client in one place, see who to follow up with today, log every job and payment, and know exactly who still owes you. The Dashboard shows your pipeline, follow-ups due, unpaid balance and revenue by month. Use it in Google Sheets or Excel, and print the matching pages.",
+   "inside": [
+    "Client tracker / CRM spreadsheet (.xlsx) for Google Sheets and Excel:",
+    "Start Here: set-up in plain words",
+    "Dashboard: clients won, open leads, pipeline value, win rate, follow-ups due, revenue this month, revenue for the year, unpaid balance, top client, your next 7 follow-ups (overdue first), pipeline by stage (count and value), a revenue-by-month table and chart",
+    "Clients & Leads: 300 rows with name, company, email, phone, location, lead source, stage (new lead, contacted, proposal sent, won, lost), service, deal value, first and last contact, next follow-up, days to follow-up (red when due, amber within 3 days), jobs, billed, paid and balance",
+    "Jobs & Payments: 500 rows with date, client, service, description, amount, status (booked, done, cancelled), paid amount, payment date, invoice number and balance (amber while money is owed)",
+    "Settings: business name, currency, the year for the charts, lead sources, stages and your services",
+    "Printable pages, 7 pages, in 4 PDFs (US Letter and A4, each in colour and ink-saver black and white):"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed. The dashboard numbers were checked against a separate calculation.",
+   "health": false,
+   "related": [
+    "inventory-spreadsheet",
+    "job-application-tracker",
+    "budget-planner-2027"
+   ],
+   "tags": [
+    "client tracker",
+    "crm",
+    "crm template",
+    "personal crm",
+    "lead tracker",
+    "client tracker excel",
+    "sales crm",
+    "small business crm",
+    "client lead tracker",
+    "google sheets",
+    "spreadsheet",
+    "digital download",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "fitness-coach-instagram-templates",
+   "id": 4546422979,
+   "name": "Fitness Coach Instagram Templates (Canva)",
+   "title": "Fitness Coach Instagram Templates, 60+ Editable Canva Posts, Carousels & Stories for Personal Trainers, Wellness Coach Social Kit",
+   "group": "business",
+   "kind": "canva",
+   "count": "60+ editable Canva designs",
+   "price": 24.0,
+   "salePrice": 14.4,
+   "url": "https://www.etsy.com/listing/4546422979?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=fitness-coach-instagram-templates",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/43d2db/8769279184/il_570xN.8769279184_gwm4.jpg",
+     "alt": "60 Instagram templates for fitness and wellness coaches, editable in free Canva: posts, stories and carousels shown on two phones."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/031190/8362504273/il_570xN.8362504273_jl1w.jpg",
+     "alt": "Instagram profile grid made with the fitness coach templates: turn your Instagram into a brand."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/9745a4/8362504047/il_570xN.8362504047_mz6z.jpg",
+     "alt": "What&#39;s inside: 30 Instagram post templates, 20 story templates, 10 carousel templates, 20 bonus story highlight covers and a quick-start Canva guide."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/92f432/8362504151/il_570xN.8362504151_ch0x.jpg",
+     "alt": "Sample fitness coach post templates: quotes, tip of the day, habits, myth vs fact and meet your coach."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/fcd7f8/8314615548/il_570xN.8314615548_fc8w.jpg",
+     "alt": "Works in free Canva: change text, photos and colours, no paid subscription needed."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/d1ce34/8314615474/il_570xN.8314615474_abzh.jpg",
+     "alt": "How it works in 3 steps: buy and download, open in Canva, edit and post."
+    }
+   ],
+   "summary": "60+ editable Instagram templates for fitness coaches and personal trainers: posts, carousels and stories you edit in free Canva in minutes.",
+   "inside": [
+    "Feed posts: quotes, tips, myth vs fact, before and after, testimonials, meet your coach, offers",
+    "Nutrition: what I eat in a day, high-protein snacks, protein guide",
+    "Workouts: beginner gym, 15-min HIIT, workout of the day",
+    "Client posts: book a free call, free guide / lead magnet, challenge promo, 5 signs you need a coach",
+    "Carousels: cover, content and call-to-action slides",
+    "Stories: polls, Q&A, tip of the day, link in bio",
+    "A blank on-brand base to create your own"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts and wording. Every page is reviewed, edited and arranged by us before it is listed.",
+   "health": false,
+   "related": [
+    "client-tracker-crm-spreadsheet",
+    "inventory-spreadsheet",
+    "healthy-habits-planner"
+   ],
+   "tags": [
+    "fitness coach canva",
+    "personal trainer kit",
+    "instagram templates",
+    "wellness coach post",
+    "fitness carousel",
+    "health coach canva",
+    "gym social media",
+    "coach marketing kit",
+    "fitness ig template",
+    "nutrition coach post",
+    "digital download",
+    "canva story template",
+    "canva template"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need Canva Pro?",
+     "a": "No. The templates open in a free Canva account."
+    },
+    {
+     "q": "Can I change colours and text?",
+     "a": "Yes. Every design is fully editable in Canva."
+    },
+    {
+     "q": "Is anything shipped?",
+     "a": "No. It is an instant digital download from Etsy."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "inventory-spreadsheet",
+   "id": 4608579315,
+   "name": "Inventory Spreadsheet for Small Business",
+   "title": "Inventory Tracker Spreadsheet, Inventory Spreadsheet for Google Sheets & Excel, Small Business Sales Tracker, Etsy Seller, Reseller",
+   "group": "business",
+   "kind": "sheet",
+   "count": "10 tabs + printables",
+   "price": 9.99,
+   "salePrice": 5.99,
+   "url": "https://www.etsy.com/listing/4608579315?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=inventory-spreadsheet",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/492c61/8915031623/il_570xN.8915031623_ojdc.jpg",
+     "alt": "Inventory spreadsheet: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/390f04/8787265868/il_570xN.8787265868_bbih.jpg",
+     "alt": "Dashboard with example data: stock and this-month tiles above a 12-month revenue and profit column chart."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/63d34f/8787266082/il_570xN.8787266082_lfhe.jpg",
+     "alt": "Last 12 months table with revenue, profit and units sold for each month."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/4fbe5c/8787266304/il_570xN.8787266304_amuq.jpg",
+     "alt": "Products tab: SKU, product, category, cost, price, opening stock, reorder level, stock in, sold, on hand, stock value and status."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/2f2004/8787266620/il_570xN.8787266620_rdx4.jpg",
+     "alt": "Sales tab: date, SKU, quantity, price, channel, shipping, revenue, fees, cost of goods and profit for each sale."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/003e93/8787266820/il_570xN.8787266820_eozf.jpg",
+     "alt": "Settings: sales channels with the fee percent and fixed fee per order that the seller types in."
+    }
+   ],
+   "summary": "Know what you have, what sold and what you made on it. This inventory tracker counts your stock, works out the profit on every sale after your own fees, and tells you what to reorder. For makers, online sellers and resellers. Use it in Google Sheets or Excel, and print the matching pages for stock takes and market days.",
+   "inside": [
+    "Inventory spreadsheet (.xlsx) for Google Sheets and Excel, 10 tabs:",
+    "Start Here: set-up in plain words",
+    "Dashboard: products, units on hand, stock value at cost and at sale price, products to reorder or out of stock, materials to reorder, this month's units, revenue, fees and profit, a 12-month table and chart, revenue and profit by channel, and your top 5 sellers",
+    "Products: 200 rows with SKU, product, category, variant, supplier, cost per unit, sale price, opening stock, reorder level and location; stock in, sold and on hand count themselves; Reorder turns amber and Out of stock turns red",
+    "Stock In: 500 rows for deliveries and batches you make",
+    "Sales: 1,000 rows; revenue, fees, cost of goods and profit fill in for every sale",
+    "Reseller Log: 300 one-off items (thrifted, vintage, resale) with cost, sold price, fees, profit and days to sell",
+    "Materials: 100 supplies with cost per unit, stock and reorder level"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed.",
+   "health": false,
+   "related": [
+    "client-tracker-crm-spreadsheet",
+    "rental-property-spreadsheet",
+    "budget-planner-2027"
+   ],
+   "tags": [
+    "inventory tracker",
+    "inventory management",
+    "sales tracker",
+    "reseller spreadsheet",
+    "business spreadsheet",
+    "small business",
+    "etsy seller",
+    "google sheets",
+    "spreadsheet",
+    "excel spreadsheet",
+    "spreadsheet template",
+    "digital download",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "assignment-tracker-spreadsheet",
+   "id": 4609297312,
+   "name": "Assignment Tracker for Students",
+   "title": "Assignment Tracker Spreadsheet for Google Sheets & Excel, Student Study Planner, Grade Tracker, Homework, Exams, Weekly Printable",
+   "group": "students",
+   "kind": "sheet",
+   "count": "7 tabs + printables",
+   "price": 7.99,
+   "salePrice": 4.79,
+   "url": "https://www.etsy.com/listing/4609297312?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=assignment-tracker-spreadsheet",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/c8cda9/8915042009/il_570xN.8915042009_rjc7.jpg",
+     "alt": "Assignment tracker spreadsheet: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/095d11/8840673419/il_570xN.8840673419_lciq.jpg",
+     "alt": "Dashboard with example data: due in 7 days, overdue, tasks done, average grade, next exam and grade per course."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/dd6f75/8840673671/il_570xN.8840673671_mwah.jpg",
+     "alt": "Assignments tab: course, task, type, due date, days left, priority and status."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/28588d/8840673851/il_570xN.8840673851_9vi0.jpg",
+     "alt": "Assignments with scores: score, out of, percent and weight for every graded task."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/25e6aa/8840674083/il_570xN.8840674083_79lp.jpg",
+     "alt": "Next 7 tasks list with due dates and days left, overdue first."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/aa86ff/8792855562/il_570xN.8792855562_mp36.jpg",
+     "alt": "Grades tab: tasks, done, overdue, due in 7 days, weighted grade and letter grade per course."
+    }
+   ],
+   "summary": "Every assignment, due date, exam and grade in one calm place. The Dashboard shows what is due in the next 7 days, what is overdue, your next seven tasks and your grade in every course. Type a score and the weighted grade updates by itself. For high school and college students. Use it in Google Sheets or Excel, and print the matching pages.",
+   "inside": [
+    "Assignment tracker spreadsheet (.xlsx) for Google Sheets and Excel:",
+    "Start Here: set-up in plain words",
+    "Dashboard: due in the next 7 days, overdue, tasks done %, average grade, next exam and days left, study hours done and planned, your next 7 tasks (overdue first) and a grade per course with a chart",
+    "Assignments: 200 rows with course, task, type, due date, days left (red when overdue, amber at 2 days), priority, status, score, out of, % and weight",
+    "Week: pick a Monday and see everything due that week, day by day (up to 6 tasks a day)",
+    "Exams: 40 rows with date, days left, topics, study hours planned and done, Ready % and score",
+    "Grades: per course: tasks, done, overdue, due in 7 days, weighted grade % and letter grade",
+    "Settings: name, term, up to 8 courses, task types and an editable grade scale (A+ to F)"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed. The dashboard numbers were checked against a separate calculation.",
+   "health": false,
+   "related": [
+    "college-application-tracker",
+    "scholarship-tracker-spreadsheet",
+    "adhd-planner-printable"
+   ],
+   "tags": [
+    "assignment tracker",
+    "study planner",
+    "academic planner",
+    "homework tracker",
+    "grade tracker",
+    "weekly study planner",
+    "excel grade tracker",
+    "class grade tracker",
+    "google sheets",
+    "spreadsheet",
+    "spreadsheet template",
+    "digital download",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "college-application-tracker",
+   "id": 4609228297,
+   "name": "College Application Tracker",
+   "title": "College Application Tracker Spreadsheet for Google Sheets & Excel, Deadlines, Essays, Scholarships, Cost Comparison, Printable",
+   "group": "students",
+   "kind": "sheet",
+   "count": "9 tabs + printables",
+   "price": 6.99,
+   "salePrice": 4.19,
+   "url": "https://www.etsy.com/listing/4609228297?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=college-application-tracker",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/05bc94/8915042209/il_570xN.8915042209_tv21.jpg",
+     "alt": "College application tracker: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/7d97a4/8840313337/il_570xN.8840313337_soob.jpg",
+     "alt": "Dashboard with example data: progress, next five deadlines and applications by status."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/969c8a/8840313543/il_570xN.8840313543_4a04.jpg",
+     "alt": "Colleges tab: system, plan, deadline, days left, fee, essays, letters, test policy, status and decision."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/2e68bd/8792494122/il_570xN.8792494122_mu6h.jpg",
+     "alt": "Next deadlines list across applications, financial aid, scholarships and essays."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/047120/8840314041/il_570xN.8840314041_5edb.jpg",
+     "alt": "Essays tab: prompts, word limit, words written, stage and due date."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/ba62aa/8792494530/il_570xN.8792494530_6io5.jpg",
+     "alt": "Money tab: cost of attendance, net price estimate, aid offered, scholarships and yearly cost per college."
+    }
+   ],
+   "summary": "Every college, deadline, essay, letter, scholarship and dollar in one calm place. The Dashboard shows your next five deadlines of every kind, and the Money tab works out what each college would really cost per year. For students and parents. Use it in Google Sheets or Excel, and print the matching pages.",
+   "inside": [
+    "College application tracker spreadsheet (.xlsx) for Google Sheets and Excel:",
+    "Start Here: set-up and plan types in plain words",
+    "Dashboard: colleges on your list, applications submitted, essays final, application fees, accepted, waitlisted or deferred, lowest yearly cost among the colleges that accepted you, scholarships won, your next 5 deadlines (applications, financial aid, scholarships and essays) with days left, and applications by status with a chart",
+    "Colleges: 40 rows with location, system (Common App, Coalition, UCAS or the college's own), plan (Early Decision, Early Action, Regular Decision, Rolling and more), deadline, days left (red at 7 days until submitted), fee, fee waiver, essays, letters, test policy, status and decision",
+    "Essays: 100 prompts with word limit, words written (red when over), stage and the due date taken from the college",
+    "Recommendations: who is writing, when you asked, materials sent, colleges, submitted and thank-you sent",
+    "Money: cost of attendance, net price estimate, aid offered and scholarships give your yearly cost; aid deadlines and forms",
+    "Scholarships: 60 rows with amount, deadline, requirements and status"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed. The dashboard numbers were checked against a separate calculation.",
+   "health": false,
+   "related": [
+    "scholarship-tracker-spreadsheet",
+    "assignment-tracker-spreadsheet",
+    "job-application-tracker"
+   ],
+   "tags": [
+    "college planner",
+    "student planner",
+    "senior year",
+    "high school senior",
+    "college application",
+    "application tracker",
+    "college essay",
+    "google sheets",
+    "spreadsheet",
+    "excel spreadsheet",
+    "spreadsheet template",
+    "digital download",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "job-application-tracker",
+   "id": 4609062531,
+   "name": "Job Application Tracker",
+   "title": "Job Application Tracker Spreadsheet for Google Sheets & Excel, Job Search Tracker, Interview Log, Follow-Up Dates, Printable",
+   "group": "students",
+   "kind": "sheet",
+   "count": "7 tabs + printables",
+   "price": 6.99,
+   "salePrice": 4.19,
+   "url": "https://www.etsy.com/listing/4609062531?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=job-application-tracker",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/cbd8d5/8867254002/il_570xN.8867254002_eo25.jpg",
+     "alt": "Job application tracker: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/719582/8838986777/il_570xN.8838986777_b1qs.jpg",
+     "alt": "Dashboard with example data: this week vs goal, follow-ups due, interview rate, pipeline by status and a 12-week chart."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/21f015/8838987489/il_570xN.8838987489_bq2l.jpg",
+     "alt": "Applications tab: company, job title, location, work type, salary range, source, date applied, resume version and status."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/84f281/8838988129/il_570xN.8838988129_dkjm.jpg",
+     "alt": "Follow-up columns: last follow-up, next follow-up date, Overdue, Due today and Soon flags, and days since applied."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/e8c9b6/8839011635/il_570xN.8839011635_atth.jpg",
+     "alt": "Next follow-ups list on the dashboard with company, job title and date."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/a2ab0a/8838989215/il_570xN.8838989215_nl14.jpg",
+     "alt": "Pipeline by status: saved, applied, follow-up sent, interview, offer, rejected, withdrawn and no reply."
+    }
+   ],
+   "summary": "Keep your whole job search in one place: every application, when to follow up, every interview, every contact and every offer. The follow-up dates work themselves out, and the Dashboard shows this week against your goal. Use it in Google Sheets or Excel, and print the matching pages if you like paper.",
+   "inside": [
+    "Job application tracker spreadsheet (.xlsx) for Google Sheets and Excel, 7 tabs:",
+    "Start Here: set-up in plain words",
+    "Dashboard: applications this week vs your weekly goal, interviews this week, follow-ups due, applications sent, saved, reached interview or offer, interview rate, interviews logged, offers, pipeline by status, your next 5 follow-ups, and a 12-week chart",
+    "Applications: 300 rows with company, job title, location, work type, salary range, source, link, date applied, resume version, status, contact, last follow-up and notes; next follow-up date, flag (Overdue, Due today, Soon) and days since applied fill in",
+    "Interview Log: 150 rows with date, company, job title, round, type, who you met, the questions they asked, how it went, thank-you sent and next step",
+    "Contacts: 150 recruiters, referrals and people you meet, with last contact and next step (the date turns red when it passes)",
+    "Offers: compare up to 4 offers side by side: base salary, bonus, total yearly pay (adds itself up), benefits, time off, work type, commute, start date and answer-by date (turns amber 3 days before)",
+    "Settings: weekly goal, follow-up days, and your own statuses, sources and resume versions"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed.",
+   "health": false,
+   "related": [
+    "college-application-tracker",
+    "client-tracker-crm-spreadsheet",
+    "budget-planner-2027"
+   ],
+   "tags": [
+    "job application",
+    "job tracker excel",
+    "job tracker",
+    "job search tracker",
+    "interview prep",
+    "career planner",
+    "job hunt",
+    "google sheets",
+    "spreadsheet",
+    "excel spreadsheet",
+    "spreadsheet template",
+    "digital download",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "scholarship-tracker-spreadsheet",
+   "id": 4609254941,
+   "name": "Scholarship Tracker Spreadsheet",
+   "title": "Scholarship Tracker Spreadsheet for Google Sheets & Excel, College Scholarship Planner, Essay Bank, Deadlines, Renewals, Printable",
+   "group": "students",
+   "kind": "sheet",
+   "count": "7 tabs + printables",
+   "price": 6.99,
+   "salePrice": 4.19,
+   "url": "https://www.etsy.com/listing/4609254941?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=scholarship-tracker-spreadsheet",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/c177f6/8867264610/il_570xN.8867264610_8l75.jpg",
+     "alt": "Scholarship tracker spreadsheet: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/8b4b8d/8792696950/il_570xN.8792696950_qerp.jpg",
+     "alt": "Dashboard with example data: progress tiles, next five deadlines and money by status."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/8d4047/8792697336/il_570xN.8792697336_lvho.jpg",
+     "alt": "Scholarships tab: provider, type, amount, renewable, total value, deadline and days left."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/8f6243/8840516569/il_570xN.8840516569_jvnw.jpg",
+     "alt": "Requirements columns: transcript, letter, essay and aid form marked Need or Done, with Ready % and value per hour."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/24e33b/8840516773/il_570xN.8840516773_9vyy.jpg",
+     "alt": "Next deadlines list with dates and days left, nearest first."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/4bece4/8792698238/il_570xN.8792698238_6aof.jpg",
+     "alt": "Essay Bank tab: essays with theme, word count, stage and how many scholarships use each one."
+    }
+   ],
+   "summary": "Every scholarship, deadline, requirement, essay and dollar in one calm place. The Dashboard shows your money goal against what you have won, what is still waiting for a result, and your next five deadlines. A value-per-hour score shows which applications to do first, and the Essay Bank lets you write an essay once and reuse it. For students and parents. Use it in Google Sheets or Excel, and print the matching pages.",
+   "inside": [
+    "Scholarship tracker spreadsheet (.xlsx) for Google Sheets and Excel:",
+    "Start Here: set-up in plain words",
+    "Dashboard: money goal, won so far, goal reached %, money waiting for results, applications sent, win rate, still to apply, payments received, the best open scholarship by value per hour, your next 5 deadlines (applications and renewals) with days left, and money by status with a chart",
+    "Scholarships: 80 rows with provider, type (local, national, college, community, employer, bursary or grant), amount, renewable and years, total value, deadline, days left (red at 7 days until you apply), essay used, transcript / letter / essay / aid form (Need, Done or n.a.), Ready %, hours, value per hour, status and result date",
+    "Essay Bank: 40 essays with theme, word count, stage, and how many scholarships use each one",
+    "Won & Renewals: amount per year, paid to school or student, payment date, received, renewal rule (for example a GPA), renewal deadline and thank-you sent",
+    "Settings: student name, currency, money goal, types and statuses",
+    "Printable pages, 7 pages, in 4 PDFs (US Letter and A4, each in colour and ink-saver black and white):"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed. The dashboard numbers were checked against a separate calculation.",
+   "health": false,
+   "related": [
+    "college-application-tracker",
+    "assignment-tracker-spreadsheet",
+    "budget-planner-2027"
+   ],
+   "tags": [
+    "scholarship tracker",
+    "scholarship",
+    "college scholarship",
+    "scholarship sheet",
+    "scholarship tracking",
+    "scholarship list",
+    "scholarship template",
+    "financial aid",
+    "college prep",
+    "college prep planner",
+    "google sheets",
+    "excel spreadsheet",
+    "digital download"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "recipe-spreadsheet-meal-planner",
+   "id": 4609286809,
+   "name": "Recipe Spreadsheet & Meal Planner",
+   "title": "Recipe Spreadsheet for Google Sheets & Excel, Meal Planner with Auto Grocery List, Cost per Serving, Recipe Organizer, Printable",
+   "group": "life",
+   "kind": "sheet",
+   "count": "9 tabs + printables",
+   "price": 7.99,
+   "salePrice": 4.79,
+   "url": "https://www.etsy.com/listing/4609286809?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=recipe-spreadsheet-meal-planner",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/148d63/8915042627/il_570xN.8915042627_7tgb.jpg",
+     "alt": "Recipe spreadsheet and meal planner: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f0f5c0/8840759065/il_570xN.8840759065_k28l.jpg",
+     "alt": "Dashboard with example data: meals planned, today&#39;s dinner, grocery estimate, cost per serving and shopping list."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/acdca4/8840759313/il_570xN.8840759313_g7mm.jpg",
+     "alt": "Meal Plan tab: breakfast, lunch, dinner and snack for 7 days with day cost and week cost."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/23212e/8840759487/il_570xN.8840759487_51dg.jpg",
+     "alt": "Grocery List tab: items to buy by aisle with packs, estimated cost and estimated total."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/e940cd/8840759721/il_570xN.8840759721_rs79.jpg",
+     "alt": "Recipes tab: category, cuisine, servings, times, rating, favourite, recipe cost and cost per serving."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f32bce/8792941258/il_570xN.8792941258_6bo2.jpg",
+     "alt": "Recipe Ingredients tab: one line per ingredient with unit and line cost."
+    }
+   ],
+   "summary": "Plan the week, and the grocery list writes itself. Pick recipes in the Meal Plan and every ingredient you need is added up, minus what is already in your pantry, sorted by aisle and counted in whole packs. Every recipe shows its cost and cost per serving, and the Scaler resizes any recipe. Use it in Google Sheets or Excel, and print the matching pages.",
+   "inside": [
+    "Recipe spreadsheet (.xlsx) for Google Sheets and Excel:",
+    "Start Here: set-up in plain words",
+    "Dashboard: recipes, favourites, meals planned this week, today's dinner, items to buy, grocery estimate, meal plan cost, average cost per serving, cheapest recipe per serving, quickest favourite, your shopping list and recipes by category with a chart",
+    "Meal Plan: 7 days x breakfast, lunch, dinner and snack, with day cost and week cost",
+    "Grocery List: everything to buy for the week, by aisle, with packs, estimated cost and a Got it column",
+    "Recipes: 150 rows with category, cuisine, servings, prep and cook time, rating, favourite, source, notes, recipe cost, cost per serving and times planned",
+    "Recipe Ingredients: 600 lines; pick the recipe and ingredient, the unit and line cost fill themselves in",
+    "Ingredients: 150 rows with unit, pack size, pack price, price per unit, aisle and what you have in the pantry"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed. The grocery list and cost numbers were checked against a separate calculation.",
+   "health": false,
+   "related": [
+    "healthy-habits-planner",
+    "budget-planner-2027",
+    "wedding-planner-spreadsheet"
+   ],
+   "tags": [
+    "recipe spreadsheet",
+    "meal planner",
+    "weekly meal planner",
+    "meal prep planner",
+    "grocery list",
+    "recipe organizer",
+    "recipe card",
+    "pantry inventory",
+    "google sheets",
+    "excel spreadsheet",
+    "spreadsheet template",
+    "digital download",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "wedding-planner-spreadsheet",
+   "id": 4608576456,
+   "name": "Wedding Planner Spreadsheet",
+   "title": "Wedding Planner Spreadsheet, Google Sheets & Excel Wedding Budget, Guest List Tracker, Checklist, Seating Chart, Printable Binder",
+   "group": "life",
+   "kind": "sheet",
+   "count": "9 tabs + printable binder",
+   "price": 9.99,
+   "salePrice": 5.99,
+   "url": "https://www.etsy.com/listing/4608576456?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=wedding-planner-spreadsheet",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/c3730b/8915042505/il_570xN.8915042505_34vg.jpg",
+     "alt": "Wedding planner spreadsheet: the real dashboard for Google Sheets and Excel, shown with example data, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/4042c7/8787077706/il_570xN.8787077706_hkxi.jpg",
+     "alt": "Dashboard tab with example data: days to go, budget used, payments due in the next 30 days, who pays split, guests attending, meals by type, tasks done and a planned vs actual chart."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/fa82c2/8787077986/il_570xN.8787077986_btqu.jpg",
+     "alt": "Budget tab: 20 wedding categories with planned, actual, paid so far, balance, who pays and next due date."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/9cca31/8834904653/il_570xN.8834904653_eobn.jpg",
+     "alt": "Who pays section of the dashboard: amounts for the couple, family 1 and family 2, with paid so far and still to pay."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/496832/8787078426/il_570xN.8787078426_x9nz.jpg",
+     "alt": "Guest List tab: one row per invitation with side, group, RSVP, plus-one, meal choice and table number."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/1e714d/8834905113/il_570xN.8834905113_of2k.jpg",
+     "alt": "Live guest counts: invitations, guests attending with plus-ones, waiting, declined, thank-you notes sent and meals by type."
+    }
+   ],
+   "summary": "Plan the whole wedding in one file: the budget and who pays, every guest and RSVP, the seating, a dated checklist, your vendors and the day itself. The Dashboard adds it all up for you. Use it in Google Sheets or Excel, and print the matching binder pages if you like paper.",
+   "inside": [
+    "Wedding planner spreadsheet (.xlsx) for Google Sheets and Excel, 9 tabs:",
+    "Start Here: set-up in plain words",
+    "Dashboard: days to go, total budget, planned, actual, paid so far, still to pay, budget used, payments due in the next 30 days, who pays split, guests attending (with plus-ones), waiting and declined, meals by type, thank-you notes sent, tasks done, and a planned vs actual chart",
+    "Budget: 20 categories you can rename (40 rows), planned vs actual, paid so far, balance, who pays and next due date",
+    "Guest List: 300 rows with side, group, RSVP, plus-one, meal choices, table number, gift and thank-you sent",
+    "Seating: up to 30 tables; guests placed are counted from the Guest List and seats left turn red when a table is over",
+    "Checklist: 33 tasks from 12+ months to the last week, with due dates worked out from your wedding date; ticked tasks turn grey, overdue tasks turn red",
+    "Vendors: 60 rows for contact, quote, booked, deposit paid, balance due and due date"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed.",
+   "health": false,
+   "related": [
+    "budget-planner-2027",
+    "christmas-gift-tracker-spreadsheet",
+    "recipe-spreadsheet-meal-planner"
+   ],
+   "tags": [
+    "wedding planner",
+    "wedding spreadsheet",
+    "wedding checklist",
+    "wedding binder",
+    "wedding planning",
+    "wedding timeline",
+    "wedding budget",
+    "google sheets",
+    "wedding budget excel",
+    "seating chart",
+    "engagement gift",
+    "digital download",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "blood-pressure-log",
+   "id": 4606362096,
+   "name": "Blood Pressure Log & Tracker",
+   "title": "Blood Pressure Log Printable & Google Sheets Tracker, 7-Day Home BP Diary, Doctor Visit Summary, Auto Averages and Chart",
+   "group": "health",
+   "kind": "sheet",
+   "count": "7 tabs + printable log",
+   "price": 5.99,
+   "salePrice": 3.59,
+   "url": "https://www.etsy.com/listing/4606362096?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=blood-pressure-log",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/bc3404/8915031377/il_570xN.8915031377_j4g6.jpg",
+     "alt": "Blood pressure log and tracker: the real dashboard for Google Sheets and Excel, shown with example data, instant download. Organising tool, not medical advice."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/5d4ace/8816730121/il_570xN.8816730121_2xuc.jpg",
+     "alt": "Dashboard tab with example readings: last 7 days and last 30 days averages for top, bottom and pulse, highest and lowest, 12 weekly averages and a weekly trend chart."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/d88a65/8816731097/il_570xN.8816731097_jvp3.jpg",
+     "alt": "7-Day Check tab: choose the first day and the morning and evening averages per day and the 7-day average fill in automatically. Example readings shown."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/3cb0c0/8768914840/il_570xN.8768914840_10bp.jpg",
+     "alt": "Readings tab: one row per sitting with date, morning or evening, up to 3 readings, pulse, arm and notes; the average of each sitting fills itself in."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/76eed4/8816733525/il_570xN.8816733525_opz6.jpg",
+     "alt": "Doctor Summary tab: name, date range, averages for all readings, morning and evening, highest sitting and medicine changes, with space for questions."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/c185ec/8768917198/il_570xN.8768917198_e8n4.jpg",
+     "alt": "Printable 7-Day Home Check and Daily Log pages for writing readings by hand."
+    }
+   ],
+   "summary": "Keep every home blood pressure reading in one place, and walk into your appointment with the averages already worked out. Use the printable pages, the Google Sheets / Excel tracker, or both.",
+   "inside": [
+    "Spreadsheet tracker (.xlsx) for Google Sheets and Excel, 7 tabs:",
+    "Readings: one row per sitting, up to 3 readings, pulse, arm and notes, 1,000 rows",
+    "Dashboard: last 7 days, last 30 days, highest and lowest, 12 weekly averages and a trend chart",
+    "7-Day Check: pick the first day and the morning, evening and 7-day averages fill in",
+    "Doctor Summary: choose the dates, then print it or save it as PDF",
+    "Medications: every medicine and every change, with dates",
+    "Settings: the person's name and a home-monitoring routine for the US, UK, Canada or Australia",
+    "Start Here: set-up in plain words"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed.",
+   "health": true,
+   "related": [
+    "symptom-medication-tracker",
+    "migraine-tracker-printable",
+    "chronic-illness-tracker"
+   ],
+   "tags": [
+    "blood pressure log",
+    "bp tracker",
+    "blood pressure chart",
+    "hypertension log",
+    "bp log printable",
+    "blood pressure diary",
+    "health tracker",
+    "medical binder",
+    "medical journal",
+    "google sheets",
+    "spreadsheet",
+    "printable",
+    "medication log"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "chronic-illness-tracker",
+   "id": 4538829864,
+   "name": "Chronic Illness & Pain Tracker",
+   "title": "Chronic Illness Tracker Printable, Pain & Flare Journal, Spoon Theory Energy Log, Fibromyalgia Symptom Tracker, Pain Body Map PDF",
+   "group": "health",
+   "kind": "print",
+   "count": "18 pages, 3 colour themes",
+   "price": 9.0,
+   "salePrice": 5.4,
+   "url": "https://www.etsy.com/listing/4538829864?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=chronic-illness-tracker",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/8216eb/8867265180/il_570xN.8867265180_hdqy.jpg",
+     "alt": "Chronic illness tracker printable: real printable pages shown with example entries, A4 and US Letter PDF, instant download. Organising tool, not medical advice."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/cb498b/8752097942/il_570xN.8752097942_2wdx.jpg",
+     "alt": "Everything inside the printable chronic illness tracker: all 18 pages with names, from the Health Snapshot and Daily Pain Log to the Spoons Tracker and Doctor Summary."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/d30d19/8800218057/il_570xN.8800218057_o8xr.jpg",
+     "alt": "Daily Symptom and Pain Log shown with example entries: pain, fatigue, brain fog, stiffness, mood and sleep each circled on a 1 to 10 scale."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/147719/8752399786/il_570xN.8752399786_fdf6.jpg",
+     "alt": "Energy and Spoons Tracker shown with example entries: planned activities with a spoon cost, done or not, how I felt after and a pacing win."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/436222/8800220515/il_570xN.8800220515_gc7v.jpg",
+     "alt": "Flare Tracker shown with example entries: date, duration, severity, main symptoms, suspected trigger and what helped."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/b72f2d/8752402270/il_570xN.8752402270_6c30.jpg",
+     "alt": "Pain Body Map shown with example entries: front and back body outlines with the painful areas shaded, a pain key and notes on what eases it."
+    }
+   ],
+   "summary": "Printable chronic illness tracker with a pain body map, flare log and spoon energy tracker, so you can keep dated notes for every appointment.",
+   "inside": [
+    "Cover",
+    "How to Use",
+    "My Health Snapshot (conditions and symptoms overview)",
+    "Daily Symptom and Pain Log (1-10 scales)",
+    "Energy / Spoons Tracker for pacing",
+    "Flare Tracker",
+    "Pain Body Map (front and back)",
+    "Trigger Pattern Finder",
+    "Medication and Treatment Log (record what you took and how you felt)",
+    "Sleep and Rest Log"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts and wording. Every page is reviewed, edited and arranged by us before it is listed.",
+   "health": true,
+   "related": [
+    "symptom-medication-tracker",
+    "migraine-tracker-printable",
+    "blood-pressure-log"
+   ],
+   "tags": [
+    "flare tracker",
+    "flare up journal",
+    "spoonie planner",
+    "spoon theory tracker",
+    "pain body map",
+    "fibromyalgia tracker",
+    "chronic pain journal",
+    "fatigue tracker",
+    "pacing planner",
+    "invisible illness",
+    "chronic pain",
+    "chronic illness",
+    "symptom tracker"
+   ],
+   "faqs": [
+    {
+     "q": "What paper size is it?",
+     "a": "Both A4 (UK and Europe) and US Letter are included. Print at home or at a print shop as often as you like."
+    },
+    {
+     "q": "Can I use it on a tablet?",
+     "a": "Yes. Open the PDF in a note-taking app such as GoodNotes or Notability, or simply print it."
+    },
+    {
+     "q": "Is anything shipped?",
+     "a": "No. It is an instant digital download from Etsy; nothing is posted to you."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "migraine-tracker-printable",
+   "id": 4536555828,
+   "name": "Migraine Tracker & Headache Diary",
+   "title": "Migraine Tracker Printable, Headache Diary & Trigger Log, Migraine Journal PDF, Doctor Visit Summary, Chronic Pain Log, 14 Pages",
+   "group": "health",
+   "kind": "print",
+   "count": "14 pages, 3 colour themes",
+   "price": 9.99,
+   "salePrice": 5.99,
+   "url": "https://www.etsy.com/listing/4536555828?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=migraine-tracker-printable",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f2afb9/8867253538/il_570xN.8867253538_7kp1.jpg",
+     "alt": "Migraine tracker printable: real printable pages shown with example entries, A4 and US Letter PDF, instant download. Organising tool, not medical advice."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/702376/8751823444/il_570xN.8751823444_99ol.jpg",
+     "alt": "Everything inside the printable migraine tracker: all 14 pages with names, from the Daily Migraine Log and Quick Log to the Trigger Pattern Finder and Doctor Visit Summary."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/b307d9/8752390926/il_570xN.8752390926_992i.jpg",
+     "alt": "Daily Migraine Log shown with example entries: date and timing, pain intensity circled, pain type, aura, symptoms and possible triggers ticked, sleep, water and notes."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/79b121/8752392198/il_570xN.8752392198_nich.jpg",
+     "alt": "Close-up of the Daily Migraine Log head diagrams with the painful area shaded, plus pain type, aura and symptom tick boxes, shown with example entries."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/90e492/8752393324/il_570xN.8752393324_fdjz.jpg",
+     "alt": "Simple Quick Log for low-energy days shown with example entries: one line per attack with date, time, pain 1 to 10, main trigger, what you took and whether it helped."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/ed8f7a/8752394112/il_570xN.8752394112_4wft.jpg",
+     "alt": "Weekly Log shown with example entries: migraine yes or no circled for each day, pain, sleep hours, water and main trigger, plus a weekly reflection."
+    }
+   ],
+   "summary": "Stop guessing what sets off your migraines. This printable migraine tracker and headache diary helps you log each attack and spot your own patterns.",
+   "inside": [
+    "Cover",
+    "How to Use (6 simple steps)",
+    "Daily Migraine Log: intensity scale, head diagram, 10 headache types and 18 common triggers",
+    "Simple Quick Log for low-energy days",
+    "Weekly Log",
+    "Monthly Overview (colour-code your migraine days)",
+    "Yearly Overview grid",
+    "Trigger Pattern Finder (narrow down your top 3 triggers)",
+    "Food and Sleep Tracker",
+    "Medication and Treatment Log (record what you took and how you felt)"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts and wording. Every page is reviewed, edited and arranged by us before it is listed.",
+   "health": true,
+   "related": [
+    "chronic-illness-tracker",
+    "symptom-medication-tracker",
+    "blood-pressure-log"
+   ],
+   "tags": [
+    "migraine tracker",
+    "migraine journal",
+    "headache tracker",
+    "headache diary",
+    "migraine diary",
+    "migraine trigger log",
+    "chronic pain",
+    "medication log",
+    "printable",
+    "headache journal",
+    "migraine printable",
+    "health tracker",
+    "symptom tracker"
+   ],
+   "faqs": [
+    {
+     "q": "What paper size is it?",
+     "a": "Both A4 (UK and Europe) and US Letter are included. Print at home or at a print shop as often as you like."
+    },
+    {
+     "q": "Can I use it on a tablet?",
+     "a": "Yes. Open the PDF in a note-taking app such as GoodNotes or Notability, or simply print it."
+    },
+    {
+     "q": "Is anything shipped?",
+     "a": "No. It is an instant digital download from Etsy; nothing is posted to you."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "pcos-tracker-printable",
+   "id": 4538484692,
+   "name": "PCOS Tracker Printable",
+   "title": "PCOS Tracker Printable, PCOS Symptom, Cycle & Blood Sugar Log, Period Tracker, Labs Tracker, Doctor Visit Summary, 18-Page PDF",
+   "group": "health",
+   "kind": "print",
+   "count": "18 pages, 3 colour themes",
+   "price": 3.99,
+   "salePrice": 2.39,
+   "url": "https://www.etsy.com/listing/4538484692?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=pcos-tracker-printable",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/ee541f/8867265016/il_570xN.8867265016_5mut.jpg",
+     "alt": "PCOS tracker printable: real printable pages shown with example entries, A4 and US Letter PDF, instant download. Organising tool, not medical advice."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/5caa9f/8799464535/il_570xN.8799464535_d5nm.jpg",
+     "alt": "Everything inside the printable PCOS tracker: all 18 pages shown with names, from the PCOS Snapshot and Daily Symptom Log to the Labs Tracker and Doctor Visit Summary."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/ba0745/8800221767/il_570xN.8800221767_q7tk.jpg",
+     "alt": "Daily Symptom Log shown with example entries: ratings circled for energy, mood, bloating, pain, sleep and stress, cravings and brain fog ticked, water circles filled and a note on what helped."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/e55b1d/8752403278/il_570xN.8752403278_amkz.jpg",
+     "alt": "7-Day Quick Log for low-energy days shown with example entries: one row a day for date, cycle day, energy, mood, top symptom and a short note, plus a weekly check-in."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/06d77e/8752404436/il_570xN.8752404436_12tq.jpg",
+     "alt": "Blood-Sugar and Energy Log shown with example entries: meals and times, food and drink, and how you felt afterwards, with an optional glucose column and a notes box."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/541d37/8800224631/il_570xN.8800224631_s0g1.jpg",
+     "alt": "Meal and Low-GI Log with boxes for breakfast, lunch, dinner and snacks, protein and fibre tick boxes beside each meal, and water circles."
+    }
+   ],
+   "summary": "See how food, sleep and stress line up with your PCOS symptoms. Printable PCOS tracker with cycle, blood sugar, meal and lab logs in one calm place.",
+   "inside": [
+    "Cover",
+    "How to Use guide",
+    "My PCOS Snapshot (symptoms and diagnosis overview)",
+    "Daily Symptom Log: energy, mood, bloating, pain, sleep, stress",
+    "7-Day Quick Log for low-energy days",
+    "Blood-Sugar and Energy Log: food, cravings and glucose readings",
+    "Meal and Low-GI Log: protein pairing and water",
+    "Cycle and Period Tracker: flow and ovulation signs (BBT, CM, LH)",
+    "Monthly Overview",
+    "Symptom Pattern Finder"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts and wording. Every page is reviewed, edited and arranged by us before it is listed.",
+   "health": true,
+   "related": [
+    "healthy-habits-planner",
+    "symptom-medication-tracker",
+    "migraine-tracker-printable"
+   ],
+   "tags": [
+    "pcos tracker",
+    "pcos journal",
+    "pcos planner",
+    "pcos printable",
+    "insulin resistance",
+    "blood sugar log",
+    "cycle tracker",
+    "ovulation tracker",
+    "symptom tracker",
+    "period tracker pcos",
+    "pcos",
+    "printable",
+    "pcos symptom log"
+   ],
+   "faqs": [
+    {
+     "q": "What paper size is it?",
+     "a": "Both A4 (UK and Europe) and US Letter are included. Print at home or at a print shop as often as you like."
+    },
+    {
+     "q": "Can I use it on a tablet?",
+     "a": "Yes. Open the PDF in a note-taking app such as GoodNotes or Notability, or simply print it."
+    },
+    {
+     "q": "Is anything shipped?",
+     "a": "No. It is an instant digital download from Etsy; nothing is posted to you."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "symptom-medication-tracker",
+   "id": 4608201083,
+   "name": "Symptom & Medication Tracker",
+   "title": "Symptom Tracker & Medication Log, Printable and Google Sheets Health Journal, Medication List, Symptom Diary, Doctor Visit Summary",
+   "group": "health",
+   "kind": "sheet",
+   "count": "6 tabs + printables",
+   "price": 7.99,
+   "salePrice": 4.79,
+   "url": "https://www.etsy.com/listing/4608201083?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=symptom-medication-tracker",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f42fe9/8915041437/il_570xN.8915041437_hzbd.jpg",
+     "alt": "Symptom and medication tracker: the real dashboard for Google Sheets and Excel, shown with example data, instant download. Organising tool, not medical advice."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/c4fae1/8784239954/il_570xN.8784239954_wlc9.jpg",
+     "alt": "Dashboard tab with example entries: each symptom&#39;s average for the last 7 and 30 days, worst score, days present, sleep, stress, medicine days and weekly averages."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/8f0483/8832067543/il_570xN.8832067543_7195.jpg",
+     "alt": "12-week chart of the top three symptoms&#39; weekly average scores from 0 to 10, drawn from the daily log."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/c9b608/8832067689/il_570xN.8832067689_opdi.jpg",
+     "alt": "Daily Log tab: one row per day with scores 0 to 10 for each named symptom, coloured by level, plus sleep, stress, medicines and notes."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/d6ae4a/8832067779/il_570xN.8832067779_8xgu.jpg",
+     "alt": "Doctor Summary tab: name, date range, average, worst score and days present for each symptom, sleep, stress, medicine days and questions."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/318726/8832067943/il_570xN.8832067943_d1en.jpg",
+     "alt": "Medications tab: medicine, dose, when taken, next refill date with days left highlighted, and dose changes."
+    }
+   ],
+   "summary": "Follow the symptoms you choose, keep every medicine and refill date in one place, and walk into your appointment with the averages already worked out. Use the Google Sheets / Excel tracker, the printable pages, or both.",
+   "inside": [
+    "Spreadsheet tracker (.xlsx) for Google Sheets and Excel, 6 tabs:",
+    "Settings: the person's name and up to 8 symptoms you name yourself (any condition); every tab uses your names",
+    "Daily Log: one row per day, 1,000 days; score each symptom 0 to 10, plus sleep, stress, medicines and notes",
+    "Dashboard: each symptom's average for the last 7 and 30 days, its worst score, the days you had it, and a 12-week chart of your top 3 symptoms",
+    "Medications: dose, next refill date with days left (turns orange 7 days before), and every dose change",
+    "Doctor Summary: choose the dates, then print it or save it as PDF",
+    "Start Here: set-up in plain words",
+    "Printable pages, 11 pages, in 4 PDFs (US Letter and A4, each in colour and ink-saver black and white):"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts, formulas and wording. Every page and tab is reviewed, edited and tested by us in Excel and Google Sheets before it is listed.",
+   "health": true,
+   "related": [
+    "blood-pressure-log",
+    "chronic-illness-tracker",
+    "migraine-tracker-printable"
+   ],
+   "tags": [
+    "symptom tracker",
+    "medication tracker",
+    "chronic illness",
+    "medication log",
+    "health tracker",
+    "medical journal",
+    "medication list",
+    "medical binder",
+    "digital download",
+    "printable",
+    "spreadsheet",
+    "google sheets",
+    "chronic pain"
+   ],
+   "faqs": [
+    {
+     "q": "Do I need to pay for Google Sheets or Excel?",
+     "a": "No. Google Sheets is free with a Google account. The file also opens in Microsoft Excel."
+    },
+    {
+     "q": "How do I open it in Google Sheets?",
+     "a": "Download the .xlsx from Etsy, upload it to Google Drive and open it with Google Sheets. It takes about 2 minutes."
+    },
+    {
+     "q": "Does it work in my currency?",
+     "a": "Yes. Type your own currency symbol; it works for US dollars, pounds, euros and any other currency."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "healthy-habits-planner",
+   "id": 4539383141,
+   "name": "30-Day Healthy Habits Planner",
+   "title": "30-Day Healthy Habits Planner Printable, Daily Wellness Tracker, Meal and Water Log, Measurements & Non-Scale Wins, 19-Page PDF",
+   "group": "planners",
+   "kind": "print",
+   "count": "19 pages, 3 colour themes",
+   "price": 9.0,
+   "salePrice": 5.4,
+   "url": "https://www.etsy.com/listing/4539383141?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=healthy-habits-planner",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/5c2390/8915043287/il_570xN.8915043287_dynd.jpg",
+     "alt": "30-day healthy habits planner printable: real printable pages shown with example entries, A4 and US Letter PDF, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/36eef0/8769437236/il_570xN.8769437236_qasb.jpg",
+     "alt": "Everything inside the printable 30-day habit planner: all 19 pages with names, from My 30-Day Vision and the Daily Planner to the Habit Grid and Day 30 Reflection."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/e774c3/8752410310/il_570xN.8752410310_l7xn.jpg",
+     "alt": "My 30-Day Vision page shown with example entries: starting point, why this matters and goals ticked such as more energy, better sleep and steady habits."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/c2fafa/8752410744/il_570xN.8752410744_q4et.jpg",
+     "alt": "My Non-Negotiables page with the 5 daily habits to set your own targets for: protein, movement and strength, steps, water and sleep."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/9db150/8752411302/il_570xN.8752411302_jmzj.jpg",
+     "alt": "Daily Planner and Tracker shown with example entries: meals and water, the 5 daily habits ticked, energy, mood and hunger circled, one win and tomorrow&#39;s focus."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/04e082/8752412022/il_570xN.8752412022_3q5k.jpg",
+     "alt": "Weekly Meal Plan shown with example entries for breakfast, lunch, dinner and snacks, with a focus habit and a prep and groceries line."
+    }
+   ],
+   "summary": "30-day printable planner for building steady daily habits: track meals, protein, water, steps, sleep, measurements and non-scale wins in about 2 minutes a day.",
+   "inside": [
+    "Welcome and How to Use",
+    "30-Day Vision and Your \"Why\"",
+    "The 5 Daily Habits (protein, movement, steps, water, sleep)",
+    "Daily Planner and Tracker (meals, water, 5 habits, energy, mood, hunger)",
+    "Weekly Meal-Idea Planner",
+    "Movement and Strength Log",
+    "30-Day Habit Grid (8 habits)",
+    "Body Measurements Tracker (inches)"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts and wording. Every page is reviewed, edited and arranged by us before it is listed.",
+   "health": false,
+   "related": [
+    "adhd-planner-printable",
+    "recipe-spreadsheet-meal-planner",
+    "pcos-tracker-printable"
+   ],
+   "tags": [
+    "habit tracker",
+    "30 day challenge",
+    "healthy habits",
+    "wellness journal",
+    "measurement tracker",
+    "non scale victory",
+    "meal planner pdf",
+    "protein tracker",
+    "water intake log",
+    "printable",
+    "digital download",
+    "fitness journal pdf",
+    "habit tracker pdf"
+   ],
+   "faqs": [
+    {
+     "q": "What paper size is it?",
+     "a": "Both A4 (UK and Europe) and US Letter are included. Print at home or at a print shop as often as you like."
+    },
+    {
+     "q": "Can I use it on a tablet?",
+     "a": "Yes. Open the PDF in a note-taking app such as GoodNotes or Notability, or simply print it."
+    },
+    {
+     "q": "Is anything shipped?",
+     "a": "No. It is an instant digital download from Etsy; nothing is posted to you."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "adhd-planner-printable",
+   "id": 4538837295,
+   "name": "ADHD Planner for Adults",
+   "title": "ADHD Planner Printable for Adults, ADHD Daily Planner PDF, Dopamine Menu, Habit Tracker, Brain Dump, Undated Weekly Planner, 19 Pages",
+   "group": "planners",
+   "kind": "print",
+   "count": "19 pages, 3 colour themes",
+   "price": 12.0,
+   "salePrice": 7.2,
+   "url": "https://www.etsy.com/listing/4538837295?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=adhd-planner-printable",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f0e173/8915043099/il_570xN.8915043099_kew0.jpg",
+     "alt": "ADHD planner printable for adults: real printable pages shown with example entries, A4 and US Letter PDF, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/2600e1/8752145304/il_570xN.8752145304_dcwe.jpg",
+     "alt": "Everything inside the printable ADHD planner: all 19 pages with names, from the Daily Launch Pad and Dopamine Menu to the Overwhelm Reset and Reward Bank."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/6e05a0/8752407150/il_570xN.8752407150_4s4b.jpg",
+     "alt": "Daily Launch Pad shown with example entries: top 3 priorities, a brain dump, morning to evening time blocks and one win today."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/9f0582/8800227325/il_570xN.8800227325_fb74.jpg",
+     "alt": "Dopamine Menu shown with example entries: appetizers, entrées, sides and desserts listing healthy pick-me-ups for low-energy moments."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/4d298e/8752408368/il_570xN.8752408368_iwzz.jpg",
+     "alt": "The Done List shown with example entries: things done today, felt good boxes and the proudest win of the day."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/9a51c5/8752409044/il_570xN.8752409044_mj2q.jpg",
+     "alt": "Focus and Body-Doubling Log shown with example entries: task, method such as timer or music, minutes, focus 1 to 5 and win or learn."
+    }
+   ],
+   "summary": "Printable ADHD planner for adults: a 60-second Daily Launch Pad, Dopamine Menu, DONE List and habit streaks in bold, low-clutter pages.",
+   "inside": [
+    "Cover",
+    "How to Use",
+    "My Brain Profile",
+    "Daily Launch Pad (Top 3",
+    "brain dump",
+    "time blocks)",
+    "Dopamine Menu",
+    "The DONE List",
+    "Focus and Body-Doubling Log",
+    "Habit Streaks"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts and wording. Every page is reviewed, edited and arranged by us before it is listed.",
+   "health": false,
+   "related": [
+    "healthy-habits-planner",
+    "assignment-tracker-spreadsheet",
+    "job-application-tracker"
+   ],
+   "tags": [
+    "adhd daily planner",
+    "adhd adult planner",
+    "dopamine menu",
+    "adhd habit tracker",
+    "adhd printable",
+    "adhd planner pdf",
+    "printable",
+    "adhd planner 2027",
+    "executive function",
+    "adhd planner adult",
+    "adhd weekly planner",
+    "digital download",
+    "adhd planner"
+   ],
+   "faqs": [
+    {
+     "q": "What paper size is it?",
+     "a": "Both A4 (UK and Europe) and US Letter are included. Print at home or at a print shop as often as you like."
+    },
+    {
+     "q": "Can I use it on a tablet?",
+     "a": "Yes. Open the PDF in a note-taking app such as GoodNotes or Notability, or simply print it."
+    },
+    {
+     "q": "Is anything shipped?",
+     "a": "No. It is an instant digital download from Etsy; nothing is posted to you."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  },
+  {
+   "slug": "pet-health-record",
+   "id": 4557449419,
+   "name": "Pet Health Record (Dog & Cat)",
+   "title": "Pet Health Record Printable, Dog & Cat Vaccine Record, Vet Visit Log, Pet Medical Binder, Puppy Health Record, Pet Sitter Sheet PDF",
+   "group": "planners",
+   "kind": "print",
+   "count": "22 pages, 3 colour themes",
+   "price": 3.99,
+   "salePrice": 2.39,
+   "url": "https://www.etsy.com/listing/4557449419?utm_source=ibrahimtoppicks&utm_medium=website&utm_campaign=pet-health-record",
+   "images": [
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/76230a/8867253842/il_570xN.8867253842_e3zu.jpg",
+     "alt": "Pet health record printable: real printable pages shown with example entries, A4 and US Letter PDF, instant download."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/b36ff4/8799700799/il_570xN.8799700799_mxfb.jpg",
+     "alt": "Everything inside the printable pet health tracker: all 22 pages with names, from the Pet Profile and vaccine records to the vet visit log, sitter handover and memories."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/f00faa/8442064377/il_570xN.8442064377_6s2d.jpg",
+     "alt": "Golden retriever puppy next to the pet health tracker pages: vaccines, vet records, weight and routine."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/fe2565/8752418624/il_570xN.8752418624_m012.jpg",
+     "alt": "Pet Profile page shown with example entries for a golden retriever puppy: name, breed, birthday, adoption day, microchip number, allergies and distinguishing features."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/89e42a/8752420082/il_570xN.8752420082_612f.jpg",
+     "alt": "Dog Vaccination Record shown with example entries for core and non-core vaccines, with date, next due, vet clinic and lot number columns."
+    },
+    {
+     "src": "https://i.etsystatic.com/66051150/r/il/08ce5f/8749828022/il_570xN.8749828022_g220.jpg",
+     "alt": "Pet Health Tracker cover on a bed next to a sleeping cat: print at home or use any PDF app."
+    }
+   ],
+   "summary": "Every vaccine date, vet visit and medication for your dog or cat in one printable binder, plus a one-page handover sheet for your pet sitter.",
+   "inside": [
+    "Cover and How to Use guide (6 steps)",
+    "Pet Profile: name, breed, microchip, Gotcha Day, insurance and emergency contacts",
+    "Emergency and Vet Contacts sheet",
+    "Vaccination Record for Dogs (core and non-core, due dates, lot numbers)",
+    "Vaccination Record for Cats",
+    "Parasite Prevention Log: flea, tick, heartworm and worming",
+    "Medication and Supplement Log",
+    "Vet Visit Log (3 visits per page): reason, notes, cost and follow-up"
+   ],
+   "howMade": "Designed by our shop with the help of AI tools for drafting layouts and wording. Every page is reviewed, edited and arranged by us before it is listed.",
+   "health": false,
+   "related": [
+    "budget-planner-2027",
+    "healthy-habits-planner",
+    "recipe-spreadsheet-meal-planner"
+   ],
+   "tags": [
+    "pet health tracker",
+    "dog vaccine record",
+    "cat vaccine record",
+    "vet visit log",
+    "pet medical record",
+    "puppy health record",
+    "pet vaccine record",
+    "pet sitter checklist",
+    "dog health journal",
+    "digital download",
+    "pet planner",
+    "dog shot record",
+    "printable"
+   ],
+   "faqs": [
+    {
+     "q": "What paper size is it?",
+     "a": "Both A4 (UK and Europe) and US Letter are included. Print at home or at a print shop as often as you like."
+    },
+    {
+     "q": "Can I use it on a tablet?",
+     "a": "Yes. Open the PDF in a note-taking app such as GoodNotes or Notability, or simply print it."
+    },
+    {
+     "q": "Is anything shipped?",
+     "a": "No. It is an instant digital download from Etsy; nothing is posted to you."
+    },
+    {
+     "q": "How do I get the files?",
+     "a": "Buy on Etsy and the files are ready at once under Purchases in your Etsy account, plus a link by email."
+    },
+    {
+     "q": "What if a file does not open?",
+     "a": "Message the shop on Etsy. We reply within 24 hours and fix it."
+    }
+   ]
+  }
+ ]
+}

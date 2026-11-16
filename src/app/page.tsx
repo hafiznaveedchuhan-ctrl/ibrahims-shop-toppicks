@@ -31,26 +31,6 @@ type Channel = {
 
 const CHANNELS: Channel[] = [
   {
-    key: 'etsy-physical',
-    tag: 'Etsy · Handmade',
-    title: 'Handmade Pakistani Heritage Crafts',
-    intro:
-      'Hand-painted Truck Art desk sets, mirror-work cushion covers, Sindhi Ajrak scarves and hand-stitched Ralli quilts — each piece made by our own family artisans in Karachi using craft traditions passed down for generations. These are not factory products. They are living folk art you can use every day.',
-    bullets: [
-      'Hand-painted Truck Art desk sets',
-      'Shisha mirror-work & Ajrak block-print',
-      'Sindhi Ralli patchwork quilts',
-      'FREE worldwide DHL shipping · duties pre-paid · 30-day returns',
-    ],
-    href: '/etsy-physical/',
-    cta: 'Explore the Physical Shop',
-    accent: '#d97706',
-    accentSoft: 'rgba(217,119,6,0.10)',
-    icon: <Palette className="w-6 h-6" />,
-    image: '/presentations/preview-truck-art.png',
-    imageAlt: 'Hand-painted Pakistani Truck Art desk gift set',
-  },
-  {
     key: 'etsy-digital',
     tag: 'Etsy · Instant Download',
     title: 'Instant-Download Printables & Trackers',

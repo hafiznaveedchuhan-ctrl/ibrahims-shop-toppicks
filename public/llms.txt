@@ -4,9 +4,51 @@
 
 ## What we offer
 - Curated Products: highly-rated tech, beauty & lifestyle finds, worldwide shipping — https://ibrahimtoppicks.com/products
-- Etsy Printables & Trackers: instant-download health & wellness trackers incl. the Migraine & Headache Tracker — https://ibrahimtoppicks.com/etsy
+- Etsy shop: 21 Google Sheets templates and printable trackers (budget, debt, Christmas gifts, wedding, inventory, client CRM, students, job search, health) — https://ibrahimtoppicks.com/etsy/
 - Digital Downloads: ready-to-use playbooks & toolkits — https://ibrahimtoppicks.com/digital-store
 - Shopify Studio: professional Shopify & dropshipping store design and development, from $35 to $199 — https://ibrahimtoppicks.com/shopify-studio
+
+<!-- etsy-products:start -->
+## Etsy shop: Google Sheets templates & printable trackers
+Shop: https://www.etsy.com/shop/Ibrahimtoppicks · Overview: https://ibrahimtoppicks.com/etsy/
+All are instant digital downloads sold on Etsy. Spreadsheets work in free Google Sheets and Excel; printables come in A4 and US Letter. Health trackers are organising tools, not medical advice.
+
+### Christmas
+- Christmas Gift Tracker & Budget Planner (8 tabs + 10 printable pages; $2.39 on sale (was $3.99)): Plan Christmas without overspending or forgetting anyone. Page: https://ibrahimtoppicks.com/etsy/christmas-gift-tracker-spreadsheet/ · Buy on Etsy: https://www.etsy.com/listing/4616436876
+
+### Money & budgeting
+- 2027 Budget Planner Spreadsheet (9 tabs, US/UK/AU versions; $8.99 on sale (was $14.99)): See where your money goes in 2027, in one calm spreadsheet. Page: https://ibrahimtoppicks.com/etsy/budget-planner-2027/ · Buy on Etsy: https://www.etsy.com/listing/4606157701
+- Debt Payoff Tracker (Snowball & Avalanche) (10 tabs + printables; $4.79 on sale (was $7.99)): See every debt in one place, choose how you want to pay them down, and get a month-by-month plan with an estimated debt-free date. Page: https://ibrahimtoppicks.com/etsy/debt-payoff-tracker/ · Buy on Etsy: https://www.etsy.com/listing/4608600713
+- Rental Property Spreadsheet for Landlords (9 tabs + printables; $5.99 on sale (was $9.99)): See the profit on every rental, never miss rent or a lease end, and have your income and expenses sorted for tax time. Page: https://ibrahimtoppicks.com/etsy/rental-property-spreadsheet/ · Buy on Etsy: https://www.etsy.com/listing/4609231900
+
+### Small business
+- Client Tracker & CRM Spreadsheet (5 tabs + printables; $5.99 on sale (was $9.99)): A simple CRM you own, with no monthly subscription. Keep every lead and client in one place, see who to follow up with today, log every job and payment, and know exactly who still owes you. Page: https://ibrahimtoppicks.com/etsy/client-tracker-crm-spreadsheet/ · Buy on Etsy: https://www.etsy.com/listing/4609545166
+- Fitness Coach Instagram Templates (Canva) (60+ editable Canva designs; $14.40 on sale (was $24.00)): 60+ editable Instagram templates for fitness coaches and personal trainers: posts, carousels and stories you edit in free Canva in minutes. Page: https://ibrahimtoppicks.com/etsy/fitness-coach-instagram-templates/ · Buy on Etsy: https://www.etsy.com/listing/4546422979
+- Inventory Spreadsheet for Small Business (10 tabs + printables; $5.99 on sale (was $9.99)): Know what you have, what sold and what you made on it. This inventory tracker counts your stock, works out the profit on every sale after your own fees, and tells you what to reorder. Page: https://ibrahimtoppicks.com/etsy/inventory-spreadsheet/ · Buy on Etsy: https://www.etsy.com/listing/4608579315
+
+### Students & job search
+- Assignment Tracker for Students (7 tabs + printables; $4.79 on sale (was $7.99)): Every assignment, due date, exam and grade in one calm place. The Dashboard shows what is due in the next 7 days, what is overdue, your next seven tasks and your grade in every course. Page: https://ibrahimtoppicks.com/etsy/assignment-tracker-spreadsheet/ · Buy on Etsy: https://www.etsy.com/listing/4609297312
+- College Application Tracker (9 tabs + printables; $4.19 on sale (was $6.99)): Every college, deadline, essay, letter, scholarship and dollar in one calm place. Page: https://ibrahimtoppicks.com/etsy/college-application-tracker/ · Buy on Etsy: https://www.etsy.com/listing/4609228297
+- Job Application Tracker (7 tabs + printables; $4.19 on sale (was $6.99)): Keep your whole job search in one place: every application, when to follow up, every interview, every contact and every offer. Page: https://ibrahimtoppicks.com/etsy/job-application-tracker/ · Buy on Etsy: https://www.etsy.com/listing/4609062531
+- Scholarship Tracker Spreadsheet (7 tabs + printables; $4.19 on sale (was $6.99)): Every scholarship, deadline, requirement, essay and dollar in one calm place. Page: https://ibrahimtoppicks.com/etsy/scholarship-tracker-spreadsheet/ · Buy on Etsy: https://www.etsy.com/listing/4609254941
+
+### Home & life
+- Recipe Spreadsheet & Meal Planner (9 tabs + printables; $4.79 on sale (was $7.99)): Plan the week, and the grocery list writes itself. Page: https://ibrahimtoppicks.com/etsy/recipe-spreadsheet-meal-planner/ · Buy on Etsy: https://www.etsy.com/listing/4609286809
+- Wedding Planner Spreadsheet (9 tabs + printable binder; $5.99 on sale (was $9.99)): Plan the whole wedding in one file: the budget and who pays, every guest and RSVP, the seating, a dated checklist, your vendors and the day itself. The Dashboard adds it all up for you. Page: https://ibrahimtoppicks.com/etsy/wedding-planner-spreadsheet/ · Buy on Etsy: https://www.etsy.com/listing/4608576456
+
+### Health trackers
+- Blood Pressure Log & Tracker (7 tabs + printable log; $3.59 on sale (was $5.99)): Keep every home blood pressure reading in one place, and walk into your appointment with the averages already worked out. Use the printable pages, the Google Sheets / Excel tracker, or both. Page: https://ibrahimtoppicks.com/etsy/blood-pressure-log/ · Buy on Etsy: https://www.etsy.com/listing/4606362096
+- Chronic Illness & Pain Tracker (18 pages, 3 colour themes; $5.40 on sale (was $9.00)): Printable chronic illness tracker with a pain body map, flare log and spoon energy tracker, so you can keep dated notes for every appointment. Page: https://ibrahimtoppicks.com/etsy/chronic-illness-tracker/ · Buy on Etsy: https://www.etsy.com/listing/4538829864
+- Migraine Tracker & Headache Diary (14 pages, 3 colour themes; $5.99 on sale (was $9.99)): Stop guessing what sets off your migraines. This printable migraine tracker and headache diary helps you log each attack and spot your own patterns. Page: https://ibrahimtoppicks.com/etsy/migraine-tracker-printable/ · Buy on Etsy: https://www.etsy.com/listing/4536555828
+- PCOS Tracker Printable (18 pages, 3 colour themes; $2.39 on sale (was $3.99)): See how food, sleep and stress line up with your PCOS symptoms. Printable PCOS tracker with cycle, blood sugar, meal and lab logs in one calm place. Page: https://ibrahimtoppicks.com/etsy/pcos-tracker-printable/ · Buy on Etsy: https://www.etsy.com/listing/4538484692
+- Symptom & Medication Tracker (6 tabs + printables; $4.79 on sale (was $7.99)): Follow the symptoms you choose, keep every medicine and refill date in one place, and walk into your appointment with the averages already worked out. Page: https://ibrahimtoppicks.com/etsy/symptom-medication-tracker/ · Buy on Etsy: https://www.etsy.com/listing/4608201083
+
+### Planners & pet records
+- 30-Day Healthy Habits Planner (19 pages, 3 colour themes; $5.40 on sale (was $9.00)): 30-day printable planner for building steady daily habits: track meals, protein, water, steps, sleep, measurements and non-scale wins in about 2 minutes a day. Page: https://ibrahimtoppicks.com/etsy/healthy-habits-planner/ · Buy on Etsy: https://www.etsy.com/listing/4539383141
+- ADHD Planner for Adults (19 pages, 3 colour themes; $7.20 on sale (was $12.00)): Printable ADHD planner for adults: a 60-second Daily Launch Pad, Dopamine Menu, DONE List and habit streaks in bold, low-clutter pages. Page: https://ibrahimtoppicks.com/etsy/adhd-planner-printable/ · Buy on Etsy: https://www.etsy.com/listing/4538837295
+- Pet Health Record (Dog & Cat) (22 pages, 3 colour themes; $2.39 on sale (was $3.99)): Every vaccine date, vet visit and medication for your dog or cat in one printable binder, plus a one-page handover sheet for your pet sitter. Page: https://ibrahimtoppicks.com/etsy/pet-health-record/ · Buy on Etsy: https://www.etsy.com/listing/4557449419
+
+<!-- etsy-products:end -->
 
 ## Key pages
 - Home: https://ibrahimtoppicks.com
