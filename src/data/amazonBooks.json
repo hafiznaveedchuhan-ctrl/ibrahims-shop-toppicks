@@ -1,0 +1,130 @@
+{
+ "author": {
+  "name": "Ibrahim's Top Picks",
+  "amazon": "https://www.amazon.com/author/ibrahimtoppicks",
+  "bio": "Ibrahim's Top Picks is a small family publisher in Karachi, Pakistan. We make clear, easy-to-use paper log books and planners: large print health trackers for seniors and caregivers, and dated planners for anyone who likes to plan on paper."
+ },
+ "books": [
+  {
+   "slug": "medication-log-book",
+   "asin": "B0HSPGF9R6",
+   "url": "https://www.amazon.com/dp/B0HSPGF9R6",
+   "title": "Medication Log Book",
+   "subtitle": "Large Print Weekly Medicine Tracker for 2 Years (104 Weeks), Daily Pill Checklist, Refill Tracker and Side Effects Log",
+   "price": 7.99,
+   "pages": 146,
+   "size": "8.5 x 11 in",
+   "print": "Large print (16 pt), black and white, matte paperback",
+   "covers": "2 years (104 weeks), undated",
+   "kind": "health",
+   "summary": "Keep every medicine, every dose and every day in one easy place for two full years. Large print, big boxes and a simple layout, with Morning, Midday, Evening and Bedtime sections on every weekly page.",
+   "bestFor": "Seniors, caregivers and anyone who takes several medicines, vitamins or supplements",
+   "inside": [
+    "104 weekly pages (2 years) with Morning, Midday, Evening and Bedtime sections: up to 16 doses a day, Monday to Sunday",
+    "Big boxes to tick, or to write initials when family members or carers share the job",
+    "Notes and missed doses lines on every weekly page",
+    "Daily schedule at a glance, with a \"with food?\" column",
+    "My medicines list (dose, timing, what it is for, prescriber, start and stop dates), allergies and emergency contacts",
+    "Every quarter: refill tracker, as-needed (PRN) dose log and side effects pages",
+    "Tests and check-ups log, doctor and pharmacy visit notes"
+   ],
+   "note": "This log book is an organising tool, not medical advice. Always follow your doctor and pharmacist.",
+   "faqs": [
+    {"q": "How long does the Medication Log Book last?", "a": "It has 104 undated weekly pages, so it covers two full years. You can start in any week."},
+    {"q": "Can more than one person use it to give medicines?", "a": "Yes. Each dose has a big box you can tick or write initials in, so family members or carers can see who gave each dose."},
+    {"q": "Is the print large?", "a": "Yes. Text is 16 pt (large print) on 8.5 x 11 inch pages, with big boxes that are easy to read and write in."},
+    {"q": "Does it give medical advice?", "a": "No. It is an organising tool for writing down what you take. Always follow your doctor and pharmacist."}
+   ],
+   "images": [
+    {"src": "/books/medication-log-book/cover.webp", "alt": "Medication Log Book cover: large print weekly medicine tracker for 2 years"},
+    {"src": "/books/medication-log-book/m1.webp", "alt": "Medication Log Book pages showing the weekly tracker with morning, midday, evening and bedtime sections and the daily schedule page"},
+    {"src": "/books/medication-log-book/m2_1.webp", "alt": "Weekly medication tracker page with time of day sections and Monday to Sunday boxes"},
+    {"src": "/books/medication-log-book/m2_2.webp", "alt": "As-needed dose log page with date, time, medicine, reason, helped and initials columns"},
+    {"src": "/books/medication-log-book/m2_3.webp", "alt": "Refill tracker page with medicine, date filled, quantity, next refill due and pharmacy columns"},
+    {"src": "/books/medication-log-book/m4_1.webp", "alt": "Daily schedule page with morning, midday, evening, bedtime and with food columns"},
+    {"src": "/books/medication-log-book/m4_2.webp", "alt": "Allergies and reactions table with emergency contacts below"}
+   ],
+   "related": ["blood-pressure-log-book", "budget-planner-2027-book"]
+  },
+  {
+   "slug": "blood-pressure-log-book",
+   "asin": "B0HSSRM1PB",
+   "url": "https://www.amazon.com/dp/B0HSSRM1PB",
+   "title": "Blood Pressure Log Book",
+   "subtitle": "Large Print Daily Tracker for 2 Years, Record Morning and Evening Readings, Pulse, Monthly Summaries and Doctor Visit Notes",
+   "price": 7.49,
+   "pages": 144,
+   "size": "8.5 x 11 in",
+   "print": "Large print (16 pt), black and white, matte paperback",
+   "covers": "2 years (104 weeks), undated",
+   "kind": "health",
+   "summary": "A simple, large print log book for two full years of home blood pressure readings, with room for two readings every morning and evening, a weekly average and monthly summaries ready to take to every appointment.",
+   "bestFor": "Anyone checking blood pressure at home, seniors and caregivers who want readings ready for appointments",
+   "inside": [
+    "104 weekly pages (2 years): morning and evening, with room for two readings each time (SYS, DIA and pulse), a notes column and a weekly average",
+    "Reference page with blood pressure categories (American Heart Association)",
+    "24 monthly summary pages with space for questions for your next appointment",
+    "My details, medicine list, emergency contacts, medical history and tests log",
+    "Doctor visit notes pages"
+   ],
+   "note": "This log book is an organising tool, not medical advice. Ask your doctor what readings are right for you.",
+   "faqs": [
+    {"q": "How many readings can I write each day?", "a": "Two readings each morning and two each evening: top number (SYS), bottom number (DIA) and pulse, plus a notes column."},
+    {"q": "How long does it last?", "a": "104 undated weekly pages cover two full years, and there are 24 monthly summary pages."},
+    {"q": "Is there a reference for blood pressure numbers?", "a": "Yes, one page shows the blood pressure categories published by the American Heart Association. Your doctor's target for you comes first."},
+    {"q": "Is it medical advice?", "a": "No. It is an organising tool for recording readings to share with your doctor."}
+   ],
+   "images": [
+    {"src": "/books/blood-pressure-log-book/cover.webp", "alt": "Blood Pressure Log Book cover: large print daily tracker for 2 years"},
+    {"src": "/books/blood-pressure-log-book/m1.webp", "alt": "Blood Pressure Log Book weekly page with two readings each morning and evening and the blood pressure categories reference page"},
+    {"src": "/books/blood-pressure-log-book/m2_1.webp", "alt": "Weekly blood pressure log with reading one and reading two columns for systolic, diastolic and pulse"},
+    {"src": "/books/blood-pressure-log-book/m2_2.webp", "alt": "Monthly summary page with average, highest and lowest reading rows and lines for questions"},
+    {"src": "/books/blood-pressure-log-book/m2_3.webp", "alt": "Medical history page with rows for conditions, operations, allergies, family history and vaccinations"},
+    {"src": "/books/blood-pressure-log-book/m4_1.webp", "alt": "My medicines page with medicine, dose, when, started and notes columns"},
+    {"src": "/books/blood-pressure-log-book/m4_2.webp", "alt": "Emergency contacts page with name, relationship, phone and notes columns"}
+   ],
+   "related": ["medication-log-book", "budget-planner-2027-book"]
+  },
+  {
+   "slug": "budget-planner-2027-book",
+   "asin": "B0HSV5383L",
+   "url": "https://www.amazon.com/dp/B0HSV5383L",
+   "title": "2027 Budget Planner",
+   "subtitle": "Monthly Paycheck, Bill and Expense Tracker with Sinking Funds, Savings and Debt Payoff Pages, Dated January to December",
+   "price": 6.99,
+   "pages": 120,
+   "size": "8.5 x 11 in",
+   "print": "Black and white, matte paperback",
+   "covers": "Dated January to December 2027, plus January to March 2028",
+   "kind": "money",
+   "summary": "Plan every month of 2027 on paper: what comes in, which paycheck pays which bill, what you spend and what you save. Eight pages for every month, and it works in any currency.",
+   "bestFor": "Anyone who likes to budget on paper, paycheck to paycheck, in any currency",
+   "inside": [
+    "Every month (8 pages): dated calendar, budget plan vs actual with a \"left to plan\" line, paycheck planner for up to 4 paychecks, bill tracker, 2 expense log pages, no-spend days with a savings and debt check-in, and a month review",
+    "Setup pages: money snapshot, 2027 goals, income and paydays, bills and subscriptions list",
+    "Sinking funds plan for irregular costs plus 8 colour-in fund trackers",
+    "8 savings goal trackers and an emergency fund tracker",
+    "Debt list with snowball and avalanche explained, and debt payoff trackers with payment, new charges, interest and balance",
+    "Dated 52-week savings challenge and a quarterly net worth tracker",
+    "2027 year review, 2028 goals, simple budgeting habits and notes pages"
+   ],
+   "note": "This planner is an organising tool, not financial advice.",
+   "faqs": [
+    {"q": "Is the 2027 Budget Planner dated?", "a": "Yes. It is dated January to December 2027, plus January to March 2028."},
+    {"q": "What is the paycheck planner?", "a": "A page every month where you share your bills between up to four paychecks, so you can see which paycheck pays which bill."},
+    {"q": "Does it work outside the US?", "a": "Yes. There are no currency signs, so it works in dollars, pounds, euros or any currency."},
+    {"q": "I am starting late. Can I still use it?", "a": "Yes. The setup pages work from any month, so you can begin with the current month."}
+   ],
+   "images": [
+    {"src": "/books/budget-planner-2027-book/cover.webp", "alt": "2027 Budget Planner cover: dated monthly budget book and paycheck planner"},
+    {"src": "/books/budget-planner-2027-book/m1.webp", "alt": "2027 Budget Planner paycheck planner page and monthly budget page with planned and actual columns"},
+    {"src": "/books/budget-planner-2027-book/m2_1.webp", "alt": "January 2027 calendar page with large date boxes"},
+    {"src": "/books/budget-planner-2027-book/m2_2.webp", "alt": "Sinking fund trackers page with eight funds and colour-in progress bars"},
+    {"src": "/books/budget-planner-2027-book/m2_3.webp", "alt": "52-week savings challenge page with week numbers and 2027 start dates"},
+    {"src": "/books/budget-planner-2027-book/m4_1.webp", "alt": "Bills and subscriptions list with amount, due day, auto-pay and still need it columns"},
+    {"src": "/books/budget-planner-2027-book/m4_2.webp", "alt": "Debt payoff tracker with date, payment, added charges, interest and balance columns"}
+   ],
+   "related": ["medication-log-book", "blood-pressure-log-book"]
+  }
+ ]
+}

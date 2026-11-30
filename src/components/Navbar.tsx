@@ -1,7 +1,7 @@
 'use client'
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
-import { ShoppingCart, Menu, X, Package, Tag, Store } from 'lucide-react'
+import { ShoppingCart, Menu, X, Package, Tag, Store, BookOpen } from 'lucide-react'
 import { SOCIAL_LINKS } from '@/lib/data'
 
 /* Brand mark — circular logo photo with a spinning brand-gradient ring, also used as favicon/og. */
@@ -28,6 +28,7 @@ export default function Navbar() {
     ['Home', '/'],
     ['Products', '/products'],
     ['Etsy Digital Shop', '/etsy'],
+    ['Amazon Books', '/books'],
     ['Lookbook', '/lookbook'],
     ['Reviews', '/reviews'],
     ['Blog', '/blog'],
@@ -152,6 +153,16 @@ export default function Navbar() {
             }}>
             <Store className="w-3.5 h-3.5" />
             Etsy Digital Shop
+          </Link>
+          <Link href="/books/"
+            className="text-sm font-bold flex items-center gap-1.5 px-4 py-1.5 rounded-xl transition-all duration-200 hover:scale-105"
+            style={{
+              background: 'linear-gradient(135deg, rgba(255,153,0,0.14), rgba(255,184,77,0.14))',
+              color: '#B45309',
+              border: '1px solid rgba(255,153,0,0.35)',
+            }}>
+            <BookOpen className="w-3.5 h-3.5" />
+            Amazon Books
           </Link>
         </div>
       </div>
