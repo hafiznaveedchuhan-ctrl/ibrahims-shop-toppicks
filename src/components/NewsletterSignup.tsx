@@ -42,7 +42,7 @@ export default function NewsletterSignup({ variant = 'section' }: { variant?: 's
             <Mail className="w-7 h-7 text-white" />
           </div>
           <h3 className="font-playfair text-2xl font-bold text-slate-900 mb-2">Get the Best Deals First</h3>
-          <p className="font-outfit text-slate-600 mb-6">Join our list for new product picks, price drops &amp; exclusive AliExpress deals — no spam, unsubscribe anytime.</p>
+          <p className="font-outfit text-slate-600 mb-6">Join our list for new templates, books and guides — no spam, unsubscribe anytime.</p>
         </>
       )}
       {status === 'done' ? (

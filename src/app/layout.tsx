@@ -3,31 +3,28 @@ import Script from 'next/script'
 import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
-import ChatWidget from '@/components/ChatWidget'
 import { SOCIAL_LINKS } from '@/lib/data'
 import { organizationLd, SITE } from '@/lib/seo'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: 'IBRAHIM’S SHOP — Best AliExpress Products 2026',
-  description: 'Hand-picked AliExpress products highly rated on AliExpress: LED Face Mask, EMS Roller, Holographic Bag, Essential Oils, Gothic Eyeshadow, Diamond Nails & more. Ships to USA, UK, Canada, Germany, Australia & 200+ countries.',
-  keywords: 'AliExpress deals, LED face mask, massage gun, press on nails, holographic bag, EMS roller, essential oil, gothic eyeshadow',
-  alternates: { canonical: '/' },
+  title: 'Ibrahim’s Top Picks | Templates, Books & Shopify Studio',
+  description: 'Browse digital templates, creator toolkits, published books and Shopify services from Ibrahim’s Top Picks.',
   manifest: '/manifest.json',
   icons: { apple: '/apple-touch-icon.png' },
   openGraph: {
-    title: 'IBRAHIM’S SHOP — Best AliExpress Products 2026',
-    description: 'Hand-picked AliExpress products highly rated on AliExpress. Free worldwide shipping.',
+    title: 'Ibrahim’s Top Picks | Templates, Books & Shopify Studio',
+    description: 'Browse digital templates, creator toolkits, published books and Shopify services from Ibrahim’s Top Picks.',
     url: SITE,
     siteName: 'IBRAHIM’S SHOP',
     type: 'website',
-    images: ['/og-image.png'],
+    images: ['/og-top-picks.png'],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'IBRAHIM’S SHOP — Best AliExpress Products 2026',
-    description: 'Hand-picked AliExpress products. Free worldwide shipping.',
-    images: ['/og-image.png'],
+    title: 'Ibrahim’s Top Picks | Templates, Books & Shopify Studio',
+    description: 'Browse digital templates, creator toolkits, published books and Shopify services from Ibrahim’s Top Picks.',
+    images: ['/og-top-picks.png'],
   },
   robots: { index: true, follow: true },
   verification: {
@@ -68,18 +65,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           function gtag(){dataLayer.push(arguments);}  
           gtag('js', new Date());
           gtag('config', 'G-DL1K0613EJ');
-        `}  </Script>      {/* MailerLite Universal — Email Signup Popup (account: 2592072) */}
-        <Script id="mailerlite-universal" strategy="afterInteractive">{`
-          (function(w,d,e,u,f,l,n){w[f]=w[f]||function(){(w[f].q=w[f].q||[])
-          .push(arguments);},l=d.createElement(e),l.async=1,l.src=u,
-          n=d.getElementsByTagName(e)[0],n.parentNode.insertBefore(l,n);})
-          (window,document,'script','https://assets.mailerlite.com/js/universal.js','ml');
-          ml('account', '2592072');
-        `}</Script>  
+        `}  </Script>
         <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
-        <ChatWidget />
       </body>
     </html>
   )
