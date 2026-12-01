@@ -1,3 +1,5 @@
 /etsy-physical /etsy/ 301
 /etsy-physical/ /etsy/ 301
 /etsy-physical/* /etsy/ 301
+/products /shop-now/ 301
+/products/ /shop-now/ 301

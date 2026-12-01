@@ -1,11 +1,11 @@
-import ShopNowClient from './ShopNowClient'
+import ChannelDirectory from '@/components/ChannelDirectory'
 
 export const metadata = {
-  title: 'Shop Now — Quick AliExpress Affiliate Links | IBRAHIM’S SHOP',
-  description: 'Fast access to every IBRAHIM’S SHOP affiliate pick. One tap to the AliExpress listing for each top-rated product — see live prices and buy direct.',
-  alternates: { canonical: '/shop-now' },
+  title: 'Where to Shop | Ibrahim’s Top Picks',
+  description: 'Choose the marketplace or service you need.',
+  alternates: { canonical: '/shop-now/' },
 }
 
-export default function Page() {
-  return <ShopNowClient />
+export default function ShopNow() {
+  return <section className="brand-frame brand-section brand-page"><h1>Where to shop</h1><ChannelDirectory /></section>
 }
