@@ -1,12 +1,9 @@
 /* TEAM */
-  Owner: Hafiz Naveed Uddin
-  Site: IBRAHIM'S SHOP
-  Contact: hafiznaveedchuhan [at] gmail.com
-  Location: Worldwide
+Founder: Hafiz Naveed Uddin
+Location: Karachi, Pakistan
 
 /* SITE */
-  Type: AliExpress affiliate storefront (curated picks + buying guides)
-  Standards: HTML5, CSS3, TypeScript
-  Components: Next.js 14 (App Router), React 18, Tailwind CSS
-  Hosting: Vercel
-  Disclosure: We earn an affiliate commission at no extra cost to you.
+Name: Ibrahim’s Top Picks
+URL: https://ibrahimtoppicks.com/
+Focus: Templates, creator toolkits, printed books and Shopify services.
+Platform: Next.js static export, hosted on Cloudflare Pages.
