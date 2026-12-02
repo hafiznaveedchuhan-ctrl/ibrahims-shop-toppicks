@@ -6,7 +6,7 @@ import data from '@/data/amazonBooks.json'
 type B = (typeof data.books)[number]
 
 const DESC =
-  'Large print medication and blood pressure log books, undated homework planners for students and a dated 2027 budget planner by Ibrahim’s Top Picks. Simple 8.5 x 11 inch paperbacks sold on Amazon.'
+  'Large print medication and blood pressure log books and a dated 2027 budget planner by Ibrahim’s Top Picks. Simple 8.5 x 11 inch paperbacks sold on Amazon.'
 
 export const metadata = {
   metadataBase: new URL('https://ibrahimtoppicks.com'),
@@ -68,8 +68,8 @@ export default function Page() {
       <header className="mb-10 text-center">
         <h1 className="text-3xl font-bold text-gray-900 sm:text-4xl">Log Books &amp; Planners on Amazon</h1>
         <p className="mx-auto mt-3 max-w-2xl text-gray-600">
-          Simple paper books by our small family publisher: large print health log books for seniors and caregivers, undated
-          homework planners for middle school, high school and college students, and a dated 2027 budget planner. All are 8.5 x 11 inch paperbacks, printed and shipped by Amazon.
+          Simple paper books by our small family publisher: large print health log books for seniors and caregivers, and a
+          dated 2027 budget planner. All are 8.5 x 11 inch paperbacks, printed and shipped by Amazon.
         </p>
       </header>
 
@@ -83,7 +83,7 @@ export default function Page() {
         <p className="mt-3">
           Made by our small family shop with the help of AI tools for drafting layouts and wording; every book is reviewed by
           us before it is published. Health log books are organising tools, not medical advice. The budget planner is not
-          financial advice. The homework planners are organising tools; they do not treat ADHD or promise grades.
+          financial advice.
         </p>
         <a href={data.author.amazon} target="_blank" rel="noopener" className="mt-4 inline-block font-semibold text-[#c2410c] hover:underline">
           Follow Ibrahim’s Top Picks on Amazon →
