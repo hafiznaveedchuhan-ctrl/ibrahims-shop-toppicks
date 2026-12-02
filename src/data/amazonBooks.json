@@ -44,7 +44,7 @@
     {"src": "/books/medication-log-book/m4_1.webp", "alt": "Daily schedule page with morning, midday, evening, bedtime and with food columns"},
     {"src": "/books/medication-log-book/m4_2.webp", "alt": "Allergies and reactions table with emergency contacts below"}
    ],
-   "related": ["blood-pressure-log-book", "budget-planner-2027-book"]
+   "related": ["blood-pressure-log-book", "budget-planner-2027-book", "homework-planner-high-school-college"]
   },
   {
    "slug": "blood-pressure-log-book",
@@ -83,7 +83,7 @@
     {"src": "/books/blood-pressure-log-book/m4_1.webp", "alt": "My medicines page with medicine, dose, when, started and notes columns"},
     {"src": "/books/blood-pressure-log-book/m4_2.webp", "alt": "Emergency contacts page with name, relationship, phone and notes columns"}
    ],
-   "related": ["medication-log-book", "budget-planner-2027-book"]
+   "related": ["medication-log-book", "budget-planner-2027-book", "homework-planner-middle-school"]
   },
   {
    "slug": "budget-planner-2027-book",
@@ -124,7 +124,86 @@
     {"src": "/books/budget-planner-2027-book/m4_1.webp", "alt": "Bills and subscriptions list with amount, due day, auto-pay and still need it columns"},
     {"src": "/books/budget-planner-2027-book/m4_2.webp", "alt": "Debt payoff tracker with date, payment, added charges, interest and balance columns"}
    ],
-   "related": ["medication-log-book", "blood-pressure-log-book"]
+   "related": ["medication-log-book", "blood-pressure-log-book", "homework-planner-high-school-college"]
+  },
+ {
+   "slug": "homework-planner-high-school-college",
+   "asin": "B0HTCLD237",
+   "url": "https://www.amazon.com/dp/B0HTCLD237",
+   "title": "Homework Planner for High School and College Students",
+   "subtitle": "Undated ADHD-Friendly Weekly Assignment Tracker with Done and Turned-In Checks, Project and Exam Prep Pages",
+   "price": 7.99,
+   "pages": 128,
+   "size": "8.5 x 11 in",
+   "print": "Black and white, matte paperback (glued, not spiral)",
+   "covers": "44 undated weeks, start any week",
+   "kind": "school",
+   "summary": "Finished is not the same as turned in. This undated planner gives every assignment two checks, Done and Turned In, so finished work actually reaches the teacher or the class portal. Calm pages, room to write and a no-shame restart.",
+   "bestFor": "High school and college students, including students who find it hard to keep track of assignments",
+   "inside": [
+    "44 two-page weekly spreads: 8 rows a day for class, assignment and due date, with a Top 3 star, Done and Turned In checks",
+    "A \"Tomorrow is set\" tick and focus circles for short work blocks every day",
+    "Weekly Reset checklist, Brain Dump box and Missing Work list on every spread",
+    "10 undated month pages for tests and big deadlines",
+    "6 Project Breakdown pages (small first steps) and 6 Exam Prep pages that compare planned and real study time",
+    "Class schedules for 2 semesters, contacts and office hours, Syllabus Key Dates for 8 classes, grade tracker and term results",
+    "How-to page with a page map, a filled-in example day, a days-used tracker and 2 Semester Reset pages",
+    "0.9 inch spine-side margin, so nothing hides near the binding"
+   ],
+   "note": "This planner is an organising tool. It does not diagnose or treat ADHD or any condition and cannot promise grades.",
+   "faqs": [
+    {"q": "Is the homework planner dated?", "a": "No. It has 44 undated weeks, so you can start in any week of the school year, including a new semester."},
+    {"q": "Why are Done and Turned In separate checks?", "a": "Because finishing work and handing it in are two different steps. Many students lose marks on work that was finished but never turned in."},
+    {"q": "Is it ADHD-friendly?", "a": "It is designed to be simple: short rows, a Top 3 star, focus circles and a no-shame restart. It is an organising tool and does not diagnose or treat ADHD or any condition."},
+    {"q": "Is it spiral bound?", "a": "No. It is a glued paperback, with a wide 0.9 inch margin on the spine side so you can write right across the page."}
+   ],
+   "images": [
+    {"src": "/books/homework-planner-high-school-college/cover.webp", "alt": "Homework Planner for High School and College Students cover, 44 undated weeks"},
+    {"src": "/books/homework-planner-high-school-college/spread.webp", "alt": "Two-page weekly spread with class, assignment, due, Done and Turned In columns and the weekly reset box"},
+    {"src": "/books/homework-planner-high-school-college/p1.webp", "alt": "How-to page with a filled-in example day and example brain dump and missing work boxes"},
+    {"src": "/books/homework-planner-high-school-college/p2.webp", "alt": "Project breakdown page with small steps, do-it-on date, time and done columns"},
+    {"src": "/books/homework-planner-high-school-college/p3.webp", "alt": "Exam prep page with topics, how sure am I circles, planned and real study minutes"}
+   ],
+   "related": ["homework-planner-middle-school", "budget-planner-2027-book", "medication-log-book"]
+  },
+ {
+   "slug": "homework-planner-middle-school",
+   "asin": "B0HTFK5TL8",
+   "url": "https://www.amazon.com/dp/B0HTFK5TL8",
+   "title": "Homework Planner for Middle School Kids",
+   "subtitle": "Undated ADHD-Friendly Weekly Assignment Tracker for Ages 10-14 with Parent Check-In, Reading Log, Project and Test Prep Pages",
+   "price": 7.99,
+   "pages": 128,
+   "size": "8.5 x 11 in",
+   "print": "Black and white, matte paperback (glued, not spiral)",
+   "covers": "42 undated weeks, start any week",
+   "kind": "school",
+   "summary": "Done, packed, turned in. Many grades are lost between finishing homework and handing it in. This undated planner gives every assignment three ticks, plus a daily parent initials box, so a one-minute look each evening shows what is due tomorrow.",
+   "bestFor": "Middle school kids ages 10 to 14 (grades 6 to 8) and parents who want a quick daily check-in",
+   "inside": [
+    "42 two-page weekly spreads: 8 rows a day (7 classes plus one more) with Done, Packed and Turned In checks",
+    "A daily Parent Initials box, a \"Tomorrow is set\" tick and a weekly note line for a parent or teacher",
+    "A weekly Reading Log for daily reading minutes and a Sunday Backpack Reset checklist",
+    "Brain Dump and Missing Work boxes every week",
+    "10 undated month pages, 8 Project Planners with small steps and 4 Test Prep pages (planned vs real study time)",
+    "Class schedules for 2 terms, teacher contacts, report card tracker, a days-used tracker and a colour-in certificate",
+    "How-to page with a page map and a filled-in example day, written for kids"
+   ],
+   "note": "This planner is an organising tool. It does not diagnose or treat ADHD or any condition and cannot promise grades.",
+   "faqs": [
+    {"q": "What ages is it for?", "a": "Ages 10 to 14, about grades 6 to 8. The how-to page and the example day are written for kids."},
+    {"q": "What does Packed mean?", "a": "Packed means the work is in the backpack. Done, Packed and Turned In are three ticks, so finished homework also reaches school and the teacher."},
+    {"q": "How does the parent check-in work?", "a": "Each school day has a Parent Initials box and each week has a note line for a parent or teacher. A quick look each evening shows what is due tomorrow."},
+    {"q": "Is it dated?", "a": "No. It has 42 undated weeks, so your child can start any week of the school year, including a new semester."}
+   ],
+   "images": [
+    {"src": "/books/homework-planner-middle-school/cover.webp", "alt": "Homework Planner for Middle School Kids cover, ages 10 to 14, 42 undated weeks"},
+    {"src": "/books/homework-planner-middle-school/spread.webp", "alt": "Two-page weekly spread with Done, Packed and Turned In columns, parent initials, reading log and backpack reset"},
+    {"src": "/books/homework-planner-middle-school/p1.webp", "alt": "How-to page with a filled-in example day written for kids"},
+    {"src": "/books/homework-planner-middle-school/p2.webp", "alt": "Test prep page with topics, how sure am I circles, planned and real study minutes"},
+    {"src": "/books/homework-planner-middle-school/p3.webp", "alt": "Days I used my planner tracker with a circle for each day of 42 weeks"}
+   ],
+   "related": ["homework-planner-high-school-college", "budget-planner-2027-book", "blood-pressure-log-book"]
   }
  ]
 }
