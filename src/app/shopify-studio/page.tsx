@@ -1,3 +1,4 @@
+import PageHero from '@/components/PageHero'
 import { STUDIO_CONTACT } from '@/lib/studio'
 
 export const metadata = {
@@ -21,27 +22,29 @@ const questions = [
 export default function ShopifyStudio() {
   return (
     <>
-      <section className="brand-hero">
-        <div className="brand-frame brand-section brand-page">
-          <h1>Build a Shopify store you can run.</h1>
-          <p className="brand-intro">Ibrahim Digital Solutions helps small businesses plan a new storefront, improve an existing theme or move a catalog to Shopify.</p>
-          <a href={`mailto:${STUDIO_CONTACT.email}?subject=Shopify%20project%20enquiry`} className="brand-button">Discuss your Shopify project</a>
-        </div>
-      </section>
-      <div className="brand-frame brand-section catalog-detail-body">
-        <section>
-          <h2>What we can help with</h2>
-          <div className="catalog-grid">{offers.map(offer => <article className="catalog-card catalog-copy" key={offer.name}><h3>{offer.name}</h3><p>{offer.description}</p></article>)}</div>
+      <PageHero eyebrow="Shopify Studio" title="Build a Shopify store you can run." intro="Ibrahim Digital Solutions helps small businesses plan a new storefront, improve an existing theme or move a catalog to Shopify.">
+        <div className="lux-actions"><a href={`mailto:${STUDIO_CONTACT.email}?subject=Shopify%20project%20enquiry`} className="lux-btn lux-btn-gold">Discuss your Shopify project</a></div>
+      </PageHero>
+      <div className="brand-frame lux-body">
+        <section className="lux-section">
+          <div className="lux-section-head"><p className="lux-eyebrow">Services</p><h2>What we can help with</h2></div>
+          <div className="lux-grid">{offers.map(offer => <article className="lux-tile" key={offer.name}><h3>{offer.name}</h3><p>{offer.description}</p></article>)}</div>
         </section>
-        <section>
-          <h2>Example project briefs</h2>
-          <div className="catalog-grid">
-            <article className="catalog-card catalog-copy"><h3>Fashion storefront · demo brief</h3><p>Group a seasonal catalog into collections and plan a cash-on-delivery checkout.</p></article>
-            <article className="catalog-card catalog-copy"><h3>Home goods migration · demo brief</h3><p>Map product URLs, check catalog imports and test redirects before cutover.</p></article>
+        <section className="lux-section">
+          <div className="lux-section-head"><p className="lux-eyebrow">Examples</p><h2>Example project briefs</h2></div>
+          <div className="lux-grid">
+            <article className="lux-tile"><h3>Fashion storefront · demo brief</h3><p>Group a seasonal catalog into collections and plan a cash-on-delivery checkout.</p></article>
+            <article className="lux-tile"><h3>Home goods migration · demo brief</h3><p>Map product URLs, check catalog imports and test redirects before cutover.</p></article>
           </div>
         </section>
-        <section><h2>From brief to handover</h2><ol>{process.map(step => <li key={step}>{step}</li>)}</ol></section>
-        <section><h2>Frequently asked questions</h2>{questions.map(([q,a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>
+        <section className="lux-section">
+          <div className="lux-section-head"><p className="lux-eyebrow">Process</p><h2>From brief to handover</h2></div>
+          <ol className="lux-steps">{process.map(step => <li key={step}>{step}</li>)}</ol>
+        </section>
+        <section className="lux-section">
+          <div className="lux-section-head"><p className="lux-eyebrow">Questions</p><h2>Frequently asked questions</h2></div>
+          <div className="lux-faq">{questions.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
+        </section>
       </div>
     </>
   )
