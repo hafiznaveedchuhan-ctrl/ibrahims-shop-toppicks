@@ -1,11 +1,17 @@
 import ChannelDirectory from '@/components/ChannelDirectory'
+import PageHero from '@/components/PageHero'
 
 export const metadata = {
   title: 'Shop & Studio Directory | Ibrahim’s Top Picks',
-  description: 'Find our Etsy templates, Gumroad toolkits, published books and Shopify Studio.',
+  description: 'Find our Etsy templates, Gumroad downloads, paperback books on Amazon and Shopify Studio.',
   alternates: { canonical: '/ecosystem/' },
 }
 
 export default function Ecosystem() {
-  return <section className="brand-frame brand-section brand-page"><h1>Shop &amp; Studio Directory</h1><ChannelDirectory /></section>
+  return (
+    <>
+      <PageHero eyebrow="Directory" title="Shop & Studio Directory" intro="Everything we make, in one place. Pick where you want to shop." />
+      <div className="brand-frame lux-body"><ChannelDirectory /></div>
+    </>
+  )
 }
