@@ -30,21 +30,58 @@
    ],
    "note": "This log book is an organising tool, not medical advice. Always follow your doctor and pharmacist.",
    "faqs": [
-    {"q": "How long does the Medication Log Book last?", "a": "It has 104 undated weekly pages, so it covers two full years. You can start in any week."},
-    {"q": "Can more than one person use it to give medicines?", "a": "Yes. Each dose has a big box you can tick or write initials in, so family members or carers can see who gave each dose."},
-    {"q": "Is the print large?", "a": "Yes. Text is 16 pt (large print) on 8.5 x 11 inch pages, with big boxes that are easy to read and write in."},
-    {"q": "Does it give medical advice?", "a": "No. It is an organising tool for writing down what you take. Always follow your doctor and pharmacist."}
+    {
+     "q": "How long does the Medication Log Book last?",
+     "a": "It has 104 undated weekly pages, so it covers two full years. You can start in any week."
+    },
+    {
+     "q": "Can more than one person use it to give medicines?",
+     "a": "Yes. Each dose has a big box you can tick or write initials in, so family members or carers can see who gave each dose."
+    },
+    {
+     "q": "Is the print large?",
+     "a": "Yes. Text is 16 pt (large print) on 8.5 x 11 inch pages, with big boxes that are easy to read and write in."
+    },
+    {
+     "q": "Does it give medical advice?",
+     "a": "No. It is an organising tool for writing down what you take. Always follow your doctor and pharmacist."
+    }
    ],
    "images": [
-    {"src": "/books/medication-log-book/cover.webp", "alt": "Medication Log Book cover: large print weekly medicine tracker for 2 years"},
-    {"src": "/books/medication-log-book/m1.webp", "alt": "Medication Log Book pages showing the weekly tracker with morning, midday, evening and bedtime sections and the daily schedule page"},
-    {"src": "/books/medication-log-book/m2_1.webp", "alt": "Weekly medication tracker page with time of day sections and Monday to Sunday boxes"},
-    {"src": "/books/medication-log-book/m2_2.webp", "alt": "As-needed dose log page with date, time, medicine, reason, helped and initials columns"},
-    {"src": "/books/medication-log-book/m2_3.webp", "alt": "Refill tracker page with medicine, date filled, quantity, next refill due and pharmacy columns"},
-    {"src": "/books/medication-log-book/m4_1.webp", "alt": "Daily schedule page with morning, midday, evening, bedtime and with food columns"},
-    {"src": "/books/medication-log-book/m4_2.webp", "alt": "Allergies and reactions table with emergency contacts below"}
+    {
+     "src": "/books/medication-log-book/cover.webp",
+     "alt": "Medication Log Book cover: large print weekly medicine tracker for 2 years"
+    },
+    {
+     "src": "/books/medication-log-book/m1.webp",
+     "alt": "Medication Log Book pages showing the weekly tracker with morning, midday, evening and bedtime sections and the daily schedule page"
+    },
+    {
+     "src": "/books/medication-log-book/m2_1.webp",
+     "alt": "Weekly medication tracker page with time of day sections and Monday to Sunday boxes"
+    },
+    {
+     "src": "/books/medication-log-book/m2_2.webp",
+     "alt": "As-needed dose log page with date, time, medicine, reason, helped and initials columns"
+    },
+    {
+     "src": "/books/medication-log-book/m2_3.webp",
+     "alt": "Refill tracker page with medicine, date filled, quantity, next refill due and pharmacy columns"
+    },
+    {
+     "src": "/books/medication-log-book/m4_1.webp",
+     "alt": "Daily schedule page with morning, midday, evening, bedtime and with food columns"
+    },
+    {
+     "src": "/books/medication-log-book/m4_2.webp",
+     "alt": "Allergies and reactions table with emergency contacts below"
+    }
    ],
-   "related": ["blood-pressure-log-book", "budget-planner-2027-book", "homework-planner-high-school-college"]
+   "related": [
+    "blood-pressure-log-book",
+    "budget-planner-2027-book",
+    "homework-planner-high-school-college"
+   ]
   },
   {
    "slug": "blood-pressure-log-book",
@@ -69,21 +106,58 @@
    ],
    "note": "This log book is an organising tool, not medical advice. Ask your doctor what readings are right for you.",
    "faqs": [
-    {"q": "How many readings can I write each day?", "a": "Two readings each morning and two each evening: top number (SYS), bottom number (DIA) and pulse, plus a notes column."},
-    {"q": "How long does it last?", "a": "104 undated weekly pages cover two full years, and there are 24 monthly summary pages."},
-    {"q": "Is there a reference for blood pressure numbers?", "a": "Yes, one page shows the blood pressure categories published by the American Heart Association. Your doctor's target for you comes first."},
-    {"q": "Is it medical advice?", "a": "No. It is an organising tool for recording readings to share with your doctor."}
+    {
+     "q": "How many readings can I write each day?",
+     "a": "Two readings each morning and two each evening: top number (SYS), bottom number (DIA) and pulse, plus a notes column."
+    },
+    {
+     "q": "How long does it last?",
+     "a": "104 undated weekly pages cover two full years, and there are 24 monthly summary pages."
+    },
+    {
+     "q": "Is there a reference for blood pressure numbers?",
+     "a": "Yes, one page shows the blood pressure categories published by the American Heart Association. Your doctor's target for you comes first."
+    },
+    {
+     "q": "Is it medical advice?",
+     "a": "No. It is an organising tool for recording readings to share with your doctor."
+    }
    ],
    "images": [
-    {"src": "/books/blood-pressure-log-book/cover.webp", "alt": "Blood Pressure Log Book cover: large print daily tracker for 2 years"},
-    {"src": "/books/blood-pressure-log-book/m1.webp", "alt": "Blood Pressure Log Book weekly page with two readings each morning and evening and the blood pressure categories reference page"},
-    {"src": "/books/blood-pressure-log-book/m2_1.webp", "alt": "Weekly blood pressure log with reading one and reading two columns for systolic, diastolic and pulse"},
-    {"src": "/books/blood-pressure-log-book/m2_2.webp", "alt": "Monthly summary page with average, highest and lowest reading rows and lines for questions"},
-    {"src": "/books/blood-pressure-log-book/m2_3.webp", "alt": "Medical history page with rows for conditions, operations, allergies, family history and vaccinations"},
-    {"src": "/books/blood-pressure-log-book/m4_1.webp", "alt": "My medicines page with medicine, dose, when, started and notes columns"},
-    {"src": "/books/blood-pressure-log-book/m4_2.webp", "alt": "Emergency contacts page with name, relationship, phone and notes columns"}
+    {
+     "src": "/books/blood-pressure-log-book/cover.webp",
+     "alt": "Blood Pressure Log Book cover: large print daily tracker for 2 years"
+    },
+    {
+     "src": "/books/blood-pressure-log-book/m1.webp",
+     "alt": "Blood Pressure Log Book weekly page with two readings each morning and evening and the blood pressure categories reference page"
+    },
+    {
+     "src": "/books/blood-pressure-log-book/m2_1.webp",
+     "alt": "Weekly blood pressure log with reading one and reading two columns for systolic, diastolic and pulse"
+    },
+    {
+     "src": "/books/blood-pressure-log-book/m2_2.webp",
+     "alt": "Monthly summary page with average, highest and lowest reading rows and lines for questions"
+    },
+    {
+     "src": "/books/blood-pressure-log-book/m2_3.webp",
+     "alt": "Medical history page with rows for conditions, operations, allergies, family history and vaccinations"
+    },
+    {
+     "src": "/books/blood-pressure-log-book/m4_1.webp",
+     "alt": "My medicines page with medicine, dose, when, started and notes columns"
+    },
+    {
+     "src": "/books/blood-pressure-log-book/m4_2.webp",
+     "alt": "Emergency contacts page with name, relationship, phone and notes columns"
+    }
    ],
-   "related": ["medication-log-book", "budget-planner-2027-book", "homework-planner-middle-school"]
+   "related": [
+    "medication-log-book",
+    "budget-planner-2027-book",
+    "homework-planner-middle-school"
+   ]
   },
   {
    "slug": "budget-planner-2027-book",
@@ -110,23 +184,60 @@
    ],
    "note": "This planner is an organising tool, not financial advice.",
    "faqs": [
-    {"q": "Is the 2027 Budget Planner dated?", "a": "Yes. It is dated January to December 2027, plus January to March 2028."},
-    {"q": "What is the paycheck planner?", "a": "A page every month where you share your bills between up to four paychecks, so you can see which paycheck pays which bill."},
-    {"q": "Does it work outside the US?", "a": "Yes. There are no currency signs, so it works in dollars, pounds, euros or any currency."},
-    {"q": "I am starting late. Can I still use it?", "a": "Yes. The setup pages work from any month, so you can begin with the current month."}
+    {
+     "q": "Is the 2027 Budget Planner dated?",
+     "a": "Yes. It is dated January to December 2027, plus January to March 2028."
+    },
+    {
+     "q": "What is the paycheck planner?",
+     "a": "A page every month where you share your bills between up to four paychecks, so you can see which paycheck pays which bill."
+    },
+    {
+     "q": "Does it work outside the US?",
+     "a": "Yes. There are no currency signs, so it works in dollars, pounds, euros or any currency."
+    },
+    {
+     "q": "I am starting late. Can I still use it?",
+     "a": "Yes. The setup pages work from any month, so you can begin with the current month."
+    }
    ],
    "images": [
-    {"src": "/books/budget-planner-2027-book/cover.webp", "alt": "2027 Budget Planner cover: dated monthly budget book and paycheck planner"},
-    {"src": "/books/budget-planner-2027-book/m1.webp", "alt": "2027 Budget Planner paycheck planner page and monthly budget page with planned and actual columns"},
-    {"src": "/books/budget-planner-2027-book/m2_1.webp", "alt": "January 2027 calendar page with large date boxes"},
-    {"src": "/books/budget-planner-2027-book/m2_2.webp", "alt": "Sinking fund trackers page with eight funds and colour-in progress bars"},
-    {"src": "/books/budget-planner-2027-book/m2_3.webp", "alt": "52-week savings challenge page with week numbers and 2027 start dates"},
-    {"src": "/books/budget-planner-2027-book/m4_1.webp", "alt": "Bills and subscriptions list with amount, due day, auto-pay and still need it columns"},
-    {"src": "/books/budget-planner-2027-book/m4_2.webp", "alt": "Debt payoff tracker with date, payment, added charges, interest and balance columns"}
+    {
+     "src": "/books/budget-planner-2027-book/cover.webp",
+     "alt": "2027 Budget Planner cover: dated monthly budget book and paycheck planner"
+    },
+    {
+     "src": "/books/budget-planner-2027-book/m1.webp",
+     "alt": "2027 Budget Planner paycheck planner page and monthly budget page with planned and actual columns"
+    },
+    {
+     "src": "/books/budget-planner-2027-book/m2_1.webp",
+     "alt": "January 2027 calendar page with large date boxes"
+    },
+    {
+     "src": "/books/budget-planner-2027-book/m2_2.webp",
+     "alt": "Sinking fund trackers page with eight funds and colour-in progress bars"
+    },
+    {
+     "src": "/books/budget-planner-2027-book/m2_3.webp",
+     "alt": "52-week savings challenge page with week numbers and 2027 start dates"
+    },
+    {
+     "src": "/books/budget-planner-2027-book/m4_1.webp",
+     "alt": "Bills and subscriptions list with amount, due day, auto-pay and still need it columns"
+    },
+    {
+     "src": "/books/budget-planner-2027-book/m4_2.webp",
+     "alt": "Debt payoff tracker with date, payment, added charges, interest and balance columns"
+    }
    ],
-   "related": ["medication-log-book", "blood-pressure-log-book", "homework-planner-high-school-college"]
+   "related": [
+    "medication-log-book",
+    "blood-pressure-log-book",
+    "homework-planner-high-school-college"
+   ]
   },
- {
+  {
    "slug": "homework-planner-high-school-college",
    "asin": "B0HTCLD237",
    "url": "https://www.amazon.com/dp/B0HTCLD237",
@@ -152,21 +263,52 @@
    ],
    "note": "This planner is an organising tool. It does not diagnose or treat ADHD or any condition and cannot promise grades.",
    "faqs": [
-    {"q": "Is the homework planner dated?", "a": "No. It has 44 undated weeks, so you can start in any week of the school year, including a new semester."},
-    {"q": "Why are Done and Turned In separate checks?", "a": "Because finishing work and handing it in are two different steps. Many students lose marks on work that was finished but never turned in."},
-    {"q": "Is it ADHD-friendly?", "a": "It is designed to be simple: short rows, a Top 3 star, focus circles and a no-shame restart. It is an organising tool and does not diagnose or treat ADHD or any condition."},
-    {"q": "Is it spiral bound?", "a": "No. It is a glued paperback, with a wide 0.9 inch margin on the spine side so you can write right across the page."}
+    {
+     "q": "Is the homework planner dated?",
+     "a": "No. It has 44 undated weeks, so you can start in any week of the school year, including a new semester."
+    },
+    {
+     "q": "Why are Done and Turned In separate checks?",
+     "a": "Because finishing work and handing it in are two different steps. Many students lose marks on work that was finished but never turned in."
+    },
+    {
+     "q": "Is it ADHD-friendly?",
+     "a": "It is designed to be simple: short rows, a Top 3 star, focus circles and a no-shame restart. It is an organising tool and does not diagnose or treat ADHD or any condition."
+    },
+    {
+     "q": "Is it spiral bound?",
+     "a": "No. It is a glued paperback, with a wide 0.9 inch margin on the spine side so you can write right across the page."
+    }
    ],
    "images": [
-    {"src": "/books/homework-planner-high-school-college/cover.webp", "alt": "Homework Planner for High School and College Students cover, 44 undated weeks"},
-    {"src": "/books/homework-planner-high-school-college/spread.webp", "alt": "Two-page weekly spread with class, assignment, due, Done and Turned In columns and the weekly reset box"},
-    {"src": "/books/homework-planner-high-school-college/p1.webp", "alt": "How-to page with a filled-in example day and example brain dump and missing work boxes"},
-    {"src": "/books/homework-planner-high-school-college/p2.webp", "alt": "Project breakdown page with small steps, do-it-on date, time and done columns"},
-    {"src": "/books/homework-planner-high-school-college/p3.webp", "alt": "Exam prep page with topics, how sure am I circles, planned and real study minutes"}
+    {
+     "src": "/books/homework-planner-high-school-college/cover.webp",
+     "alt": "Homework Planner for High School and College Students cover, 44 undated weeks"
+    },
+    {
+     "src": "/books/homework-planner-high-school-college/spread.webp",
+     "alt": "Two-page weekly spread with class, assignment, due, Done and Turned In columns and the weekly reset box"
+    },
+    {
+     "src": "/books/homework-planner-high-school-college/p1.webp",
+     "alt": "How-to page with a filled-in example day and example brain dump and missing work boxes"
+    },
+    {
+     "src": "/books/homework-planner-high-school-college/p2.webp",
+     "alt": "Project breakdown page with small steps, do-it-on date, time and done columns"
+    },
+    {
+     "src": "/books/homework-planner-high-school-college/p3.webp",
+     "alt": "Exam prep page with topics, how sure am I circles, planned and real study minutes"
+    }
    ],
-   "related": ["homework-planner-middle-school", "budget-planner-2027-book", "medication-log-book"]
+   "related": [
+    "homework-planner-middle-school",
+    "budget-planner-2027-book",
+    "medication-log-book"
+   ]
   },
- {
+  {
    "slug": "homework-planner-middle-school",
    "asin": "B0HTFK5TL8",
    "url": "https://www.amazon.com/dp/B0HTFK5TL8",
@@ -191,19 +333,290 @@
    ],
    "note": "This planner is an organising tool. It does not diagnose or treat ADHD or any condition and cannot promise grades.",
    "faqs": [
-    {"q": "What ages is it for?", "a": "Ages 10 to 14, about grades 6 to 8. The how-to page and the example day are written for kids."},
-    {"q": "What does Packed mean?", "a": "Packed means the work is in the backpack. Done, Packed and Turned In are three ticks, so finished homework also reaches school and the teacher."},
-    {"q": "How does the parent check-in work?", "a": "Each school day has a Parent Initials box and each week has a note line for a parent or teacher. A quick look each evening shows what is due tomorrow."},
-    {"q": "Is it dated?", "a": "No. It has 42 undated weeks, so your child can start any week of the school year, including a new semester."}
+    {
+     "q": "What ages is it for?",
+     "a": "Ages 10 to 14, about grades 6 to 8. The how-to page and the example day are written for kids."
+    },
+    {
+     "q": "What does Packed mean?",
+     "a": "Packed means the work is in the backpack. Done, Packed and Turned In are three ticks, so finished homework also reaches school and the teacher."
+    },
+    {
+     "q": "How does the parent check-in work?",
+     "a": "Each school day has a Parent Initials box and each week has a note line for a parent or teacher. A quick look each evening shows what is due tomorrow."
+    },
+    {
+     "q": "Is it dated?",
+     "a": "No. It has 42 undated weeks, so your child can start any week of the school year, including a new semester."
+    }
    ],
    "images": [
-    {"src": "/books/homework-planner-middle-school/cover.webp", "alt": "Homework Planner for Middle School Kids cover, ages 10 to 14, 42 undated weeks"},
-    {"src": "/books/homework-planner-middle-school/spread.webp", "alt": "Two-page weekly spread with Done, Packed and Turned In columns, parent initials, reading log and backpack reset"},
-    {"src": "/books/homework-planner-middle-school/p1.webp", "alt": "How-to page with a filled-in example day written for kids"},
-    {"src": "/books/homework-planner-middle-school/p2.webp", "alt": "Test prep page with topics, how sure am I circles, planned and real study minutes"},
-    {"src": "/books/homework-planner-middle-school/p3.webp", "alt": "Days I used my planner tracker with a circle for each day of 42 weeks"}
+    {
+     "src": "/books/homework-planner-middle-school/cover.webp",
+     "alt": "Homework Planner for Middle School Kids cover, ages 10 to 14, 42 undated weeks"
+    },
+    {
+     "src": "/books/homework-planner-middle-school/spread.webp",
+     "alt": "Two-page weekly spread with Done, Packed and Turned In columns, parent initials, reading log and backpack reset"
+    },
+    {
+     "src": "/books/homework-planner-middle-school/p1.webp",
+     "alt": "How-to page with a filled-in example day written for kids"
+    },
+    {
+     "src": "/books/homework-planner-middle-school/p2.webp",
+     "alt": "Test prep page with topics, how sure am I circles, planned and real study minutes"
+    },
+    {
+     "src": "/books/homework-planner-middle-school/p3.webp",
+     "alt": "Days I used my planner tracker with a circle for each day of 42 weeks"
+    }
    ],
-   "related": ["homework-planner-high-school-college", "budget-planner-2027-book", "blood-pressure-log-book"]
+   "related": [
+    "homework-planner-high-school-college",
+    "budget-planner-2027-book",
+    "blood-pressure-log-book"
+   ]
+  },
+  {
+   "slug": "savings-challenge-2027",
+   "asin": "B0HVVT9MPS",
+   "url": "https://www.amazon.com/dp/B0HVVT9MPS",
+   "title": "2027 Savings Challenge Book",
+   "subtitle": "90+ Color-In Money Goals with 52-Week, 100-Envelope and Paycheck Trackers, Emergency Fund and Monthly Check-Ins",
+   "price": 7.99,
+   "pages": 128,
+   "size": "8.5 x 11 in",
+   "print": "Black and white, matte paperback",
+   "covers": "Dated 2027 check-ins and no-spend calendar; challenges start any time",
+   "kind": "money",
+   "summary": "Pick a circle. Save it. Color it in. More than 90 savings challenges for 2027, from small-budget pages to big goals, in one simple book you color in. Plain numbers, so it works in dollars, pounds or euros.",
+   "bestFor": "Anyone who wants a fun, visual way to save in 2027, on any budget",
+   "inside": [
+    "80 color-in circle challenges at 6 levels: Small Budget (50 to 200), Starter (100 to 500), Steady (1,000), Bigger (2,500), Big (5,000) and Huge (10,000)",
+    "Every circle page adds up exactly to its target, with the total printed on the page",
+    "Classic challenges: 52-week, reverse 52-week, 26-paycheck, 100-envelope (5,050), 365-day and a dated 2027 no-spend calendar",
+    "6 make-your-own challenges and 4 \"save for a thing\" pages",
+    "2027 goals, where-my-savings-live list, emergency fund tracker and a master tracker",
+    "12 dated 2027 monthly check-ins, a year review and 2028 goals",
+    "A Challenge Menu with every target and page number, plus a simple how-to page"
+   ],
+   "note": "This book is an organizing tool, not financial advice.",
+   "faqs": [
+    {
+     "q": "Does it work outside the US?",
+     "a": "Yes. The numbers are plain, with no currency signs, so it works in dollars, pounds, euros or any currency."
+    },
+    {
+     "q": "Do I have to do the challenges in order?",
+     "a": "No. There is no order and no deadline: skip, pause or pick a smaller challenge any time."
+    },
+    {
+     "q": "Is there a challenge for a small budget?",
+     "a": "Yes. The Small Budget level has circle pages with targets from 50 to 200."
+    },
+    {
+     "q": "What is the 100-envelope challenge?",
+     "a": "You save the amount on each of 100 numbered envelopes, 1 to 100, and color it in. All 100 add up to 5,050."
+    }
+   ],
+   "images": [
+    {
+     "src": "/books/savings-challenge-2027/cover.webp",
+     "alt": "2027 Savings Challenge Book cover with color-in money circles"
+    },
+    {
+     "src": "/books/savings-challenge-2027/back.webp",
+     "alt": "Back cover: Pick a circle, save it, color it in, with a list of what is inside"
+    },
+    {
+     "src": "/books/savings-challenge-2027/inside.webp",
+     "alt": "Inside pages: color-in circle challenges, 52-week and 100-envelope trackers"
+    }
+   ],
+   "related": [
+    "budget-planner-2027-book",
+    "daily-positivity-journal",
+    "ramadan-planner-2027"
+   ]
+  },
+  {
+   "slug": "ramadan-planner-2027",
+   "asin": "B0HVZQTJZ1",
+   "url": "https://www.amazon.com/dp/B0HVZQTJZ1",
+   "title": "Ramadan 2027 Planner",
+   "subtitle": "30-Day Islamic Journal with Daily Prayer, Quran and Fasting Tracker, Dua Pages, Zakat Worksheet and Eid Checklist",
+   "price": 8.99,
+   "pages": 100,
+   "size": "8.5 x 11 in",
+   "print": "Black and white, matte paperback",
+   "covers": "Day 1 to Day 30 with a blank date line; Ramadan 1448 AH is expected to begin on about 7 or 8 February 2027, following your local moon sighting",
+   "kind": "faith",
+   "summary": "Plan a calm, focused Ramadan, one day at a time. 30 two-page daily spreads for prayer, Quran, fasting, dua and good deeds, plus everything you need before Ramadan and after Eid.",
+   "bestFor": "Muslim women, men and families who want to plan Ramadan 2027 on paper",
+   "inside": [
+    "Daily: five prayers with Sunnah and on-time checks, Taraweeh, Witr and Tahajjud",
+    "Fasting check, suhoor and iftar times, and a meal plan for each day",
+    "Quran plan, 30-juz tracker and a daily page log, with space for the ayah that stayed with you",
+    "Dhikr circles, morning and evening adhkar, water tracker, gratitude and a short reflection",
+    "Last ten nights marked on every odd night, with the well-known dua for Laylat al-Qadr",
+    "Intentions, get-ready checklist, dua list, duas to remember (with sources), weekly check-ins",
+    "Sadaqah log, zakat worksheet, 4 suhoor and iftar planners, grocery lists and iftar guests",
+    "Eid al-Fitr checklist, gifts and Eidi, Eid budget, after-Ramadan reflection and six days of Shawwal"
+   ],
+   "note": "This planner is an organizing tool. It does not give religious rulings; please ask a qualified scholar or your local masjid about fasting and zakat.",
+   "faqs": [
+    {
+     "q": "Is it dated?",
+     "a": "The daily pages run Day 1 to Day 30 with a blank date line, so they follow your local moon sighting."
+    },
+    {
+     "q": "When does Ramadan 2027 begin?",
+     "a": "Ramadan 1448 AH is expected to begin on about 7 or 8 February 2027. The start follows your local moon sighting."
+    },
+    {
+     "q": "Does it include the last ten nights?",
+     "a": "Yes. Every odd night of the last ten is marked, with the well-known dua for Laylat al-Qadr."
+    },
+    {
+     "q": "Is there a zakat worksheet?",
+     "a": "Yes, plus a sadaqah log. The book is an organizing tool, so please ask a qualified scholar about your own zakat."
+    }
+   ],
+   "images": [
+    {
+     "src": "/books/ramadan-planner-2027/cover.webp",
+     "alt": "Ramadan 2027 Planner cover, green and gold, 30-day Islamic journal"
+    },
+    {
+     "src": "/books/ramadan-planner-2027/m1.webp",
+     "alt": "Ramadan planner daily spread with prayer, Quran and fasting trackers"
+    },
+    {
+     "src": "/books/ramadan-planner-2027/back.webp",
+     "alt": "Back cover: a calm plan for your best Ramadan, with what is inside"
+    },
+    {
+     "src": "/books/ramadan-planner-2027/inside.webp",
+     "alt": "Inside pages: daily spreads, dua pages, zakat worksheet and Eid checklist"
+    }
+   ],
+   "related": [
+    "daily-positivity-journal",
+    "savings-challenge-2027",
+    "maze-book-kids-6-8"
+   ]
+  },
+  {
+   "slug": "maze-book-kids-6-8",
+   "asin": "B0HW7D3MNF",
+   "url": "https://www.amazon.com/dp/B0HW7D3MNF",
+   "title": "Maze Book for Kids Ages 6-8",
+   "subtitle": "100 Fun Puzzles from Easy to Hard in 5 Shapes, with Answers, a Progress Tracker and Certificate",
+   "price": 7.99,
+   "pages": 122,
+   "size": "8.5 x 11 in",
+   "print": "Black and white, matte paperback",
+   "covers": "100 mazes in 5 levels, ages 6 to 8",
+   "kind": "kids",
+   "summary": "Can you find the way? 100 mazes made new for this book that grow with your child, from Easy to Maze Master, with answers for every maze. A screen-free gift for road trips, quiet time and rainy days.",
+   "bestFor": "Kids ages 6 to 8, parents, grandparents and homeschool families",
+   "inside": [
+    "100 mazes in 5 levels of 20, with stars that show how hard each one is",
+    "5 fun shapes: square, circle, heart, diamond and house",
+    "A short story on every page: help the bunny, the robot, the dragon, the astronaut and more",
+    "Big, clear paths for growing hands, and one right way through every maze",
+    "A time line on each maze, a 100-circle maze tracker and a Maze Master certificate",
+    "Answers for all 100 mazes, plus dotted pages to draw your own maze"
+   ],
+   "note": "Every maze was made new for this book, and each one has exactly one right path.",
+   "faqs": [
+    {
+     "q": "What age is it for?",
+     "a": "Ages 6 to 8. The mazes start easy and grow harder over 5 levels."
+    },
+    {
+     "q": "Are the answers included?",
+     "a": "Yes. There are answers for all 100 mazes."
+    },
+    {
+     "q": "Is it good for travel?",
+     "a": "Yes. It is a paper book with no screen, made for road trips, quiet time and rainy days."
+    },
+    {
+     "q": "How big are the pages?",
+     "a": "8.5 x 11 inches, black and white, 122 pages."
+    }
+   ],
+   "images": [
+    {
+     "src": "/books/maze-book-kids-6-8/cover.webp",
+     "alt": "Maze Book for Kids cover: 100 mazes, ages 6 to 8"
+    },
+    {
+     "src": "/books/maze-book-kids-6-8/back.webp",
+     "alt": "Back cover: Can you find the way? 100 mazes to master"
+    }
+   ],
+   "related": [
+    "homework-planner-middle-school",
+    "daily-positivity-journal",
+    "ramadan-planner-2027"
+   ]
+  },
+  {
+   "slug": "daily-positivity-journal",
+   "asin": "B0HW4QTVJK",
+   "url": "https://www.amazon.com/dp/B0HW4QTVJK",
+   "title": "Undated Daily Positivity Journal",
+   "subtitle": "6 Months, One Page a Day with 182 Different Questions, 3 Good Things, Weekly Look-Back Pages and Monthly Mood Color Tracker, 8.5 x 11",
+   "price": 11.99,
+   "pages": 222,
+   "size": "8.5 x 11 in",
+   "print": "Black and white, matte paperback",
+   "covers": "Undated, 6 months of daily pages",
+   "kind": "journal",
+   "summary": "Five minutes a day. Six months of good days. Every page asks a fresh question, so no two days feel the same. Answer it, write three good things, name your win and set one thing for tomorrow.",
+   "bestFor": "Adults who want a short daily writing habit and a fresh question every day",
+   "inside": [
+    "182 undated daily pages, each with a different question",
+    "3 good things, today's win and one thing for tomorrow on every page",
+    "26 weekly look-back pages",
+    "6 monthly mood color pages",
+    "How-to page and a filled-in example",
+    "My wins, Letter to my future self and Notes pages",
+    "Large 8.5 x 11 inch pages with room to write"
+   ],
+   "note": "For personal reflection and planning. It is not medical or professional advice.",
+   "faqs": [
+    {
+     "q": "Is it dated?",
+     "a": "No. It is undated, so you can start any day and skip a day without wasting a page."
+    },
+    {
+     "q": "How long does it last?",
+     "a": "Six months: 182 daily pages, one page a day."
+    },
+    {
+     "q": "Does every page have the same prompt?",
+     "a": "No. Each of the 182 pages asks a different question."
+    },
+    {
+     "q": "How long does a page take?",
+     "a": "About five minutes: one question, three good things, today's win and one thing for tomorrow."
+    }
+   ],
+   "images": [
+    {
+     "src": "/books/daily-positivity-journal/cover.webp",
+     "alt": "Undated Daily Positivity Journal cover with a rising sun"
+    }
+   ],
+   "related": [
+    "savings-challenge-2027",
+    "ramadan-planner-2027",
+    "maze-book-kids-6-8"
+   ]
   }
  ]
 }
