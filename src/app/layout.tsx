@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: 'Ibrahim’s Top Picks | Templates, Books & Shopify Studio',
     description: 'Browse digital templates, creator toolkits, published books and Shopify services from Ibrahim’s Top Picks.',
     url: SITE,
-    siteName: 'IBRAHIM’S SHOP',
+    siteName: 'Ibrahim’s Top Picks',
     type: 'website',
     images: ['/og-top-picks.png'],
   },
@@ -43,6 +43,7 @@ const orgLd = organizationLd([
   SOCIAL_LINKS.pinterest,
   SOCIAL_LINKS.youtube,
   SOCIAL_LINKS.reddit,
+  SOCIAL_LINKS.instagram,
 ])
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
