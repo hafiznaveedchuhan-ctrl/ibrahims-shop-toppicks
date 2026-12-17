@@ -1,8 +1,11 @@
-import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import ProductDetail from '@/components/ProductDetail'
 import data from '@/data/etsyProducts.json'
+import { crumbLd, etsyBadge, productLd } from '@/lib/catalog'
+import { SITE } from '@/lib/seo'
 
 const items = data.products
+const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 export function generateStaticParams() {
   return items.map(({ slug }) => ({ slug }))
@@ -12,51 +15,47 @@ export function generateMetadata({ params }: { params: { slug: string } }) {
   const item = items.find(entry => entry.slug === params.slug)
   if (!item) return {}
   return {
-    title: `${item.name} | Ibrahim’s Top Picks`,
-    description: item.summary,
+    title: `${item.name} | ${etsyBadge(item.kind)} | Ibrahim’s Top Picks`,
+    description: item.summary.slice(0, 300),
+    keywords: item.tags,
     alternates: { canonical: `/etsy/${item.slug}/` },
-    openGraph: { title: item.name, description: item.summary, images: item.images.slice(0, 1).map(image => image.src) },
+    openGraph: { title: item.title.slice(0, 120), description: item.summary, images: item.images.slice(0, 1).map(image => image.src) },
   }
 }
 
 export default function Detail({ params }: { params: { slug: string } }) {
   const item = items.find(entry => entry.slug === params.slug)
   if (!item) notFound()
-  const [cover, ...previews] = item.images
+  const path = `/etsy/${item.slug}/`
   const related = items.filter(entry => item.related.includes(entry.slug))
+  const note = item.health ? 'For personal organization. It is not medical advice; please follow your doctor or a qualified professional.' : undefined
   return (
-    <article className="brand-frame brand-section brand-page">
-      <Link className="brand-inline" href="/etsy/">All templates</Link>
-      <div className="catalog-detail">
-        {cover && <img className="catalog-cover" src={cover.src} alt={cover.alt} width="640" height="640" fetchPriority="high" />}
-        <div className="catalog-detail-copy">
-          <h1>{item.name}</h1>
-          <p className="brand-intro">{item.summary}</p>
-          <dl><dt>File format</dt><dd>{item.format}</dd><dt>Works with</dt><dd>{item.worksWith}</dd><dt>Included</dt><dd>{item.count}</dd></dl>
-          <a className="brand-button" href={item.url}>View on Etsy</a>
-        </div>
-      </div>
-      <div className="catalog-detail-body">
-        <section>
-          <h2>What’s included</h2>
-          <ul>{item.inside.map(line => <li key={line}>{line}</li>)}</ul>
-          {item.health && <p className="catalog-note">For personal organization. Consult a qualified professional for medical guidance.</p>}
-        </section>
-        {previews.length > 0 && <section>
-          <h2>Preview inside</h2>
-          <div className="catalog-grid">
-            {previews.map(image => <a key={image.src} href={image.src} aria-label={`Open image: ${image.alt}`}><img src={image.src} alt={image.alt} loading="lazy" width="640" height="480" /></a>)}
-          </div>
-        </section>}
-        {item.faqs?.length > 0 && <section>
-          <h2>Frequently asked questions</h2>
-          {item.faqs.map(faq => <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>)}
-        </section>}
-        {related.length > 0 && <section>
-          <h2>Related templates</h2>
-          <ul>{related.map(entry => <li key={entry.slug}><Link className="brand-inline" href={`/etsy/${entry.slug}/`}>{entry.name}</Link></li>)}</ul>
-        </section>}
-      </div>
-    </article>
+    <ProductDetail
+      crumbs={[{ name: 'Home', href: '/' }, { name: 'Templates', href: '/etsy/' }, { name: item.name }]}
+      eyebrow={`${etsyBadge(item.kind)} · Instant download`}
+      title={item.name}
+      subtitle={item.title}
+      summary={item.summary}
+      price={item.price}
+      priceNote="Regular price on Etsy. When the shop runs a sale, Etsy shows the lower price at checkout."
+      buyUrl={item.url}
+      buyLabel="Buy on Etsy"
+      trust={['Secure checkout on Etsy', 'Instant digital download', 'Nothing is shipped']}
+      facts={[['Format', cap(item.format)], ['Works with', cap(item.worksWith)], ['Included', item.count]]}
+      bestFor={cap(item.bestFor)}
+      inside={item.inside}
+      note={[note, item.howMade].filter(Boolean).join(' ')}
+      images={item.images}
+      faqs={item.faqs}
+      related={related.map(r => ({ href: `/etsy/${r.slug}/`, image: r.images[0]?.src, alt: r.images[0]?.alt, title: r.name, price: r.price, badge: etsyBadge(r.kind) }))}
+      relatedTitle="Related templates"
+      relatedCta="View details"
+      allHref="/etsy/"
+      allLabel="All templates"
+      jsonLd={[
+        productLd({ name: item.name, description: item.summary, image: item.images[0]?.src, url: SITE + path, price: item.price, sku: String(item.id), category: 'Digital templates' }),
+        crumbLd([{ name: 'Home', path: '/' }, { name: 'Templates', path: '/etsy/' }, { name: item.name, path }]),
+      ]}
+    />
   )
 }
