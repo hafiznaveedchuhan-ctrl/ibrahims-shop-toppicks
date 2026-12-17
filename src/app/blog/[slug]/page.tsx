@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import PageHero from '@/components/PageHero'
 import { notFound } from 'next/navigation'
 import { blogPosts, getPost } from '@/lib/blog'
 
@@ -22,16 +23,19 @@ export default function Article({ params }: { params: { slug: string } }) {
   if (!post) notFound()
   const related = blogPosts.filter(entry => entry.topic === post.topic && entry.slug !== post.slug).slice(0, 3)
   return (
-    <article className="brand-frame brand-section brand-page brand-prose">
-      <Link className="brand-inline" href="/blog/">All guides</Link>
-      <p>{post.topic}</p>
-      <h1>{post.title}</h1>
-      <p>{post.intro}</p>
-      <div className="catalog-detail-body">
-        <section><h2>What to do</h2><ol>{post.steps.map(step => <li key={step}>{step}</li>)}</ol></section>
-        <section><Link className="brand-button" href={post.destination.href}>{post.destination.label}</Link></section>
-        {related.length > 0 && <section><h2>Related guides</h2><ul>{related.map(entry => <li key={entry.slug}><Link className="brand-inline" href={`/blog/${entry.slug}/`}>{entry.title}</Link></li>)}</ul></section>}
+    <>
+      <PageHero crumbs={[{ name: 'Home', href: '/' }, { name: 'Guides', href: '/blog/' }, { name: post.title }]} eyebrow={post.topic} title={post.title} intro={post.intro} />
+      <div className="brand-frame lux-body">
+        <article className="lux-panel lux-prose">
+          <h2>What to do</h2>
+          <ol className="lux-steps">{post.steps.map(step => <li key={step}>{step}</li>)}</ol>
+          <div className="lux-actions"><Link className="lux-btn lux-btn-gold" href={post.destination.href}>{post.destination.label}</Link></div>
+        </article>
+        {related.length > 0 && <section className="lux-section">
+          <div className="lux-section-head"><p className="lux-eyebrow">Keep reading</p><h2>Related guides</h2></div>
+          <div className="lux-grid">{related.map(entry => <Link className="lux-tile" key={entry.slug} href={`/blog/${entry.slug}/`}><h3>{entry.title}</h3><p>{entry.intro}</p></Link>)}</div>
+        </section>}
       </div>
-    </article>
+    </>
   )
 }
