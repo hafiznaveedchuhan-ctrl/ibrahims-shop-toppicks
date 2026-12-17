@@ -1,41 +1,42 @@
-import Link from 'next/link'
+import PageHero from '@/components/PageHero'
+import ProductCard from '@/components/ProductCard'
 import data from '@/data/amazonBooks.json'
+import { bookBadge } from '@/lib/catalog'
 
 export const metadata = {
-  title: 'Books | Ibrahim’s Top Picks',
-  description: 'Browse paperback planners and logbooks. See the cover and sample interior before you choose.',
+  title: 'Paperback Planners, Log Books & Journals | Ibrahim’s Top Picks',
+  description: 'Large print health log books, 2027 budget and savings planners, homework planners, a Ramadan 2027 planner, a kids maze book and a daily positivity journal. Paperbacks sold on Amazon worldwide.',
   alternates: { canonical: '/books/' },
 }
 
+const ORDER = [
+  { id: 'money', name: 'Money & savings', kinds: ['money'] },
+  { id: 'health', name: 'Health log books', kinds: ['health'] },
+  { id: 'school', name: 'School & kids', kinds: ['school', 'kids'] },
+  { id: 'life', name: 'Faith & journaling', kinds: ['faith', 'journal'] },
+]
+
 export default function Catalog() {
   const items = data.books
-  const groups = [{ id: 'print', name: 'Paperback planners and logbooks' }]
   return (
-    <section className="brand-frame brand-section brand-page">
-      <h1>Books</h1>
-      <p className="brand-intro">Browse paperback planners and logbooks. See the cover and sample interior before you choose.</p>
-      {groups.length > 1 && <nav className="brand-index" aria-label="Browse categories">
-        {groups.map(group => <a key={group.id} href={`#${group.id}`}>{group.name}</a>)}
-      </nav>}
-      {groups.map(group => (
-        <section className="catalog-group" key={group.id} id={group.id}>
-          <h2>{group.name}</h2>
-          <div className="catalog-grid">
-            {items.map(item => (
-              <article className="catalog-card" key={item.slug}>
-                <Link href={`/books/${item.slug}/`}>
-                  {item.images[0] && <img src={item.images[0].src} alt={item.images[0].alt} width="640" height="480" loading="lazy" />}
-                  <div className="catalog-copy">
-                    <h3>{item.title}</h3>
-                    <p>{`${item.pages} pages · ${item.size}`}</p>
-                    <span className="brand-inline">View book details</span>
-                  </div>
-                </Link>
-              </article>
-            ))}
-          </div>
-        </section>
-      ))}
-    </section>
+    <>
+      <PageHero eyebrow="Paperbacks on Amazon" title="Planners, log books & journals" intro={`${items.length} paperback books you can write in, made by Ibrahim’s Top Picks. See the cover and pages inside, then order on Amazon in your country.`}>
+        <nav className="lux-chips lux-chips-dark" aria-label="Book categories">{ORDER.map(g => <a key={g.id} href={`#${g.id}`}>{g.name}</a>)}</nav>
+      </PageHero>
+      <div className="brand-frame lux-body">
+        {ORDER.map(group => {
+          const list = items.filter(b => group.kinds.includes(b.kind))
+          if (!list.length) return null
+          return (
+            <section className="lux-section" key={group.id} id={group.id}>
+              <div className="lux-section-head"><p className="lux-eyebrow">{list.length} {list.length === 1 ? 'book' : 'books'}</p><h2>{group.name}</h2></div>
+              <div className="lux-grid">{list.map(b => (
+                <ProductCard key={b.slug} href={`/books/${b.slug}/`} image={b.images[0]?.src} alt={b.images[0]?.alt} badge={bookBadge(b.kind)} title={b.title} meta={`${b.pages} pages · ${b.size} paperback`} price={b.price} cta="See inside" />
+              ))}</div>
+            </section>
+          )
+        })}
+      </div>
+    </>
   )
 }
