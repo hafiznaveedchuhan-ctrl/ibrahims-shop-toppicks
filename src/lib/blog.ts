@@ -24,25 +24,25 @@ export const blogPosts: Guide[] = [
     slug: 'pinterest-to-profit-system', title: 'Plan a Pinterest publishing workflow', topic: 'Creator workflows',
     intro: 'Build a repeatable way to publish pins about products and guides you own.',
     steps: ['Pick one audience and list the questions your product helps them answer.', 'Plan a week of pins with varied images and clear destination pages.', 'Compare impressions, outbound clicks and visits to identify which topics to build on.'],
-    destination: { href: '/digital-store/', label: 'Browse the publishing toolkit' },
+    destination: { href: '/etsy/', label: 'Browse templates to promote' },
   },
   {
     slug: 'ai-solopreneur-toolkit', title: 'Build a reusable AI prompt library', topic: 'Creator workflows',
     intro: 'Start with a small set of repeatable tasks such as drafting emails, outlining content or summarizing briefs.',
     steps: ['Write the audience, source material and output format into the prompt.', 'Try it on a real example with sensitive details removed.', 'Save the version you reviewed and record what still needs a human check.'],
-    destination: { href: '/digital-store/', label: 'Explore digital toolkits' },
+    destination: { href: '/digital-store/', label: 'Browse digital downloads' },
   },
   {
     slug: 'ai-automation-playbook', title: 'Scope your first business automation', topic: 'Creator workflows',
     intro: 'A routine task with clear inputs and a predictable outcome is a good first workflow to document.',
     steps: ['Record the trigger, inputs, expected result and person responsible.', 'Start with a manual run and test missing data and duplicate events.', 'Measure review time alongside time spent maintaining the workflow.'],
-    destination: { href: '/digital-store/', label: 'Browse the automation playbook' },
+    destination: { href: '/etsy/client-tracker-crm-spreadsheet/', label: 'See the client tracker spreadsheet' },
   },
   {
     slug: '30-day-fat-loss-women', title: 'Plan a month of meals and activity', topic: 'Trackers & planning',
     intro: 'Use a planning page to organize meals, shopping and activity around your existing routine. Ask a qualified professional for individualized advice.',
     steps: ['Schedule the meals and activities you can reasonably fit in a typical week.', 'Prepare a shopping list and record any changes as the week unfolds.', 'Review the plan for what was practical, then adjust the next week.'],
-    destination: { href: '/digital-store/', label: 'Explore digital planning resources' },
+    destination: { href: '/etsy/healthy-habits-planner/', label: 'Preview the 30-day habit planner' },
   },
   {
     slug: 'shopify-studio-store-builds', title: 'Write a brief for a Shopify build', topic: 'Shopify',
@@ -78,7 +78,7 @@ export const blogPosts: Guide[] = [
     slug: 'authentic-achar-bible-recipes', title: 'Explore South Asian achar styles', topic: 'Craft & cooking',
     intro: 'Mango, lemon, chilli and mixed-vegetable achar each have their own flavour and preparation traditions.',
     steps: ['Decide whether you want a quick accompaniment or a preserving recipe.', 'Choose a recipe for the produce and spice profile you want.', 'Follow a trusted recipe and its storage guidance, particularly for oil-based or preserved preparations.'],
-    destination: { href: '/digital-store/', label: 'Explore digital downloads' },
+    destination: { href: '/books/', label: 'Browse our planners and journals' },
   },
   {
     slug: 'fitness-coach-instagram-templates', title: 'Plan an Instagram template set for fitness coaching', topic: 'Creator workflows',

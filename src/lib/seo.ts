@@ -1,5 +1,5 @@
 export const SITE = 'https://ibrahimtoppicks.com'
-const ORG_NAME = "IBRAHIM'S SHOP"
+const ORG_NAME = "Ibrahim's Top Picks"
 const LOGO = `${SITE}/og-top-picks.png`
 
 export function abs(path?: string): string | undefined {
