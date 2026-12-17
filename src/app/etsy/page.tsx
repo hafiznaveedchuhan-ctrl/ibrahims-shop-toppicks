@@ -1,41 +1,35 @@
-import Link from 'next/link'
+import PageHero from '@/components/PageHero'
+import ProductCard from '@/components/ProductCard'
 import data from '@/data/etsyProducts.json'
+import { etsyBadge } from '@/lib/catalog'
 
 export const metadata = {
-  title: 'Templates | Ibrahim’s Top Picks',
-  description: 'Find spreadsheets, planners and printables by the task you want to do.',
+  title: 'Spreadsheet Templates & Printable Planners | Ibrahim’s Top Picks',
+  description: 'Google Sheets and Excel spreadsheet templates, printable planners and health trackers: budget, debt payoff, rental property, CRM, inventory, job search, wedding, recipe, blood pressure, migraine and more. Instant download on Etsy.',
   alternates: { canonical: '/etsy/' },
 }
 
 export default function Catalog() {
   const items = data.products
-  const groups = data.groups
+  const groups = data.groups.filter(g => items.some(i => i.group === g.id))
   return (
-    <section className="brand-frame brand-section brand-page">
-      <h1>Templates</h1>
-      <p className="brand-intro">Find spreadsheets, planners and printables by the task you want to do.</p>
-      {groups.length > 1 && <nav className="brand-index" aria-label="Browse categories">
-        {groups.map(group => <a key={group.id} href={`#${group.id}`}>{group.name}</a>)}
-      </nav>}
-      {groups.map(group => (
-        <section className="catalog-group" key={group.id} id={group.id}>
-          <h2>{group.name}</h2>
-          <div className="catalog-grid">
-            {items.filter(item => item.group === group.id).map(item => (
-              <article className="catalog-card" key={item.slug}>
-                <Link href={`/etsy/${item.slug}/`}>
-                  {item.images[0] && <img src={item.images[0].src} alt={item.images[0].alt} width="640" height="480" loading="lazy" />}
-                  <div className="catalog-copy">
-                    <h3>{item.name}</h3>
-                    <p>{item.format || item.worksWith}</p>
-                    <span className="brand-inline">View template details</span>
-                  </div>
-                </Link>
-              </article>
-            ))}
-          </div>
-        </section>
-      ))}
-    </section>
+    <>
+      <PageHero eyebrow="Instant downloads on Etsy" title="Spreadsheets, printables & planners" intro={`${items.length} digital templates for money, business, school, health and home. Pick a task, see every page, then download on Etsy.`}>
+        <nav className="lux-chips lux-chips-dark" aria-label="Template categories">{groups.map(g => <a key={g.id} href={`#${g.id}`}>{g.name}</a>)}</nav>
+      </PageHero>
+      <div className="brand-frame lux-body">
+        {groups.map(group => {
+          const list = items.filter(item => item.group === group.id)
+          return (
+            <section className="lux-section" key={group.id} id={group.id}>
+              <div className="lux-section-head"><p className="lux-eyebrow">{list.length} {list.length === 1 ? 'template' : 'templates'}</p><h2>{group.name}</h2></div>
+              <div className="lux-grid">{list.map(item => (
+                <ProductCard key={item.slug} href={`/etsy/${item.slug}/`} image={item.images[0]?.src} alt={item.images[0]?.alt} badge={etsyBadge(item.kind)} title={item.name} meta={item.count} price={item.price} cta="View details" />
+              ))}</div>
+            </section>
+          )
+        })}
+      </div>
+    </>
   )
 }
