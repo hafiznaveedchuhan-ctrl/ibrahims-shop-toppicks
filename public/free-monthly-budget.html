@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://ibrahimtoppicks.com/budget-lite"><meta property="og:image" content="https://ibrahimtoppicks.com/budget-lite-pin.jpg"><title>Free monthly budget planner · Ibrahim’s Top Picks</title>
+<meta name="description" content="Plan a month in dollars, pounds or euros. Compare spending with income and save a CSV or print a copy.">
+<style>
+*{box-sizing:border-box}body{background:#f9f7ee;color:#183c35;font:16px/1.5 system-ui;margin:auto;max-width:990px;padding:24px}header,section,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding-bottom:16px;border-bottom:1px solid #b5c8bd}h1,h2{font:normal clamp(36px,5vw,58px)/1.08 Georgia;margin:26px 0 12px;letter-spacing:-.035em}h2{font-size:28px;margin:0}a{color:inherit;text-underline-offset:4px}label{display:block}small{font-size:14px}input,select,button,.btn{font:inherit;border:1px solid #aac0b8;border-radius:8px;padding:10px;background:white;color:inherit;max-width:100%;min-width:0}input{width:40%;text-align:right;font-variant-numeric:tabular-nums}select{padding:6px}button,.btn{cursor:pointer;font-weight:600;display:inline-block;text-decoration:none}button:hover,.btn:hover{outline:2px solid #ce8c36}.btn,button:first-child{color:white;background:#164c40;border-color:#164c40}.grid{display:grid;grid-template-columns:1.4fr 1fr;gap:20px;margin:25px 0}article,aside,footer{border-radius:20px;padding:24px;background:white}aside{background:#143f36;color:white;align-self:start}aside strong{display:block;font:36px Georgia;overflow-wrap:anywhere;margin:6px 0 14px;color:#eddf9b}.row{padding:6px 0}aside .row{border-top:1px solid #ffffff40;padding:12px 0;flex-wrap:wrap}nav{justify-content:start;flex-wrap:wrap;margin-top:16px}footer{background:#e1ecdf;margin-bottom:18px}progress{accent-color:#d6ad52;width:100%;height:14px}p{max-width:65ch}b{overflow-wrap:anywhere}#hint{font-size:14px} @media(max-width:700px){.grid{display:block}aside{margin-top:16px}body{padding:14px}article,aside{padding:16px}section{flex-wrap:wrap}}@media print{nav,footer,header a,#hint,.offer{display:none}aside{background:white;color:black}aside strong{color:black}.grid{display:grid}body{padding:0}input{border:0}}
+</style>
+<header><b>Ibrahim’s Top Picks</b><small>FREE &nbsp; / &nbsp; BUDGET LITE</small></header>
+<h1>Where will your money go?</h1>
+<p>Plan one month in a few minutes. Enter your take-home pay and expected costs. Your numbers stay on this page. Save a copy before you close it.</p>
+<section><label>Month <select id="month"></select></label><label>Currency <select id="unit"><option>USD</option><option>GBP</option><option>EUR</option></select></label></section>
+<small>Changing currency changes the label only. It does not convert amounts.</small>
+<div class="grid"><article><h2>Your monthly plan</h2><div id="fields"></div><nav><button id="save">Save CSV</button><button onclick="print()">Print / PDF</button><button id="demo">Try example</button><button id="clear">Clear</button></nav><div id="hint" role="status"></div></article>
+<aside aria-live="polite"><span id="caption">Left after savings</span><strong id="left"></strong><progress aria-label="Income allocated" id="bar" max="100"></progress><p id="note"></p><div class="row">Take-home pay <b id="income"></b></div><div class="row">Total expenses <b id="cost"></b></div><div class="row">Planned savings <b id="savings"></b></div></aside></div>
+<footer><h2>See a sample month</h2><p>Tap “Try example” above to load these numbers, then adjust each amount. Save your own copy before closing the page.</p><img loading="lazy" style="width:100%;max-width:360px;height:auto;border-radius:12px" src="https://ibrahimtoppicks.com/budget-lite-pin.jpg" alt="Monthly budget example. From $3,000 income, $2,150 in expenses and $400 in savings leave $450."></footer>
+<p class="offer">Ready to compare planned and actual spending across the year? <a href="https://ibrahimtoppicks.com/etsy/budget-planner-2027/?utm_source=budget_lite&utm_medium=referral">Explore the full 2027 planner for Excel and Google Sheets</a>. Includes US, UK and Australian editions.</p>
+<script>
+const el=id=>document.getElementById(id), m=el('month'),unit=el('unit');
+for(let i=0;i<12;i++)m.add(new Option(new Date(2027,i,1).toLocaleString('en',{month:'long',year:'numeric'})));
+const labels=['Take-home pay','Housing','Bills & utilities','Food','Transport','Debt payments','Other expenses','Planned savings'];
+const inputs=labels.map((name,i)=>{const row=document.createElement('label');row.className='row';row.textContent=name;const field=document.createElement('input');field.type='number';field.min='0';field.max='999999999';field.step='0.01';field.placeholder='0.00';field.inputMode='decimal';row.append(field);el('fields').append(row);return field});
+function update(){
+const bad=inputs.some(x=>!x.validity.valid);el('save').disabled=bad;el('hint').textContent=bad?'Enter amounts from 0 to 999,999,999 with up to two decimal places.':'';
+const v=inputs.map(x=>Math.round(Number(x.value)*100)),cost=v.slice(1,-1).reduce((a,b)=>a+b,0),left=v[0]-cost-v[7],fmt=x=>bad?'—':(x/100).toLocaleString('en',{style:'currency',currency:unit.value});
+for(const [id,n] of Object.entries({income:v[0],cost,savings:v[7],left:Math.abs(left)}))el(id).textContent=fmt(n);
+el('caption').textContent=!bad&&left<0?'Shortfall':'Left after savings';el('bar').value=bad?0:v[0]?Math.min(100,100*(cost+v[7])/v[0]):cost+v[7]?100:0;
+el('note').textContent=bad?'Check the highlighted amounts.':left<0?'Your plan exceeds your take-home pay. Review the amounts above.':!v[0]?'Start with your take-home pay.':left===0?'Every cent is allocated.':'This amount is still unallocated.';
+return [...v,cost,left]}
+document.oninput=update;unit.onchange=update;update();
+function setValues(values){if(inputs.some(x=>x.value)&&!confirm('Replace your current entries?'))return;inputs.forEach((x,i)=>x.value=values[i]??'');update()}
+el('demo').onclick=()=>setValues([3000,1100,200,350,150,100,250,400]);el('clear').onclick=()=>setValues([]);
+el('save').onclick=()=>{const values=update();if(el('save').disabled)return;
+const data=['Month,Category,Amount,Currency',...[...labels,'Total expenses','Balance after savings'].map((name,i)=>[m.value,name,(values[i]/100).toFixed(2),unit.value].join(','))].join('\r\n');
+const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([data],{type:'text/csv'}));link.download='Budget-'+m.value+'-'+unit.value+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000)}
+</script></html>
