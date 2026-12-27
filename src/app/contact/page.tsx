@@ -4,7 +4,7 @@ import { SOCIAL_LINKS } from '@/lib/data'
 
 export const metadata = {
   title: 'Contact | Ibrahim’s Top Picks',
-  description: 'Get help with a marketplace purchase or enquire about a Shopify project.',
+  description: 'Contact Ibrahim’s Top Picks for help with Etsy downloads, Gumroad toolkits or Amazon KDP planners, or ask about a Shopify Studio project.',
   alternates: { canonical: '/contact/' },
 }
 
@@ -24,3 +24,4 @@ export default function Contact() {
     </>
   )
 }
+
