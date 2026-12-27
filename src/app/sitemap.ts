@@ -3,6 +3,7 @@ import { blogPosts } from '@/lib/blog'
 import etsy from '@/data/etsyProducts.json'
 import books from '@/data/amazonBooks.json'
 
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = 'https://ibrahimtoppicks.com'
   // next.config.mjs sets trailingSlash:true — every URL here must match that
@@ -20,5 +21,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const book_pages = books.books.map(b => ({
     url: `${base}/books/${b.slug}/`, changeFrequency: 'weekly' as const, priority: 0.9,
   }))
-  return [...static_pages, ...etsy_pages, ...book_pages, ...blog_pages]
+  return [
+    // Budget Lite is a standalone static page served without a trailing slash.
+    { url: base + "/budget-lite", changeFrequency: "monthly", priority: 0.9 },
+    ...static_pages, ...etsy_pages, ...book_pages, ...blog_pages]
 }
+
