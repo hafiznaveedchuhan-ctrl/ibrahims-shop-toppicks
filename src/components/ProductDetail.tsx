@@ -5,6 +5,14 @@ import ProductCard from './ProductCard'
 type Image = { src: string; alt: string }
 type Related = { href: string; image?: string; alt?: string; title: string; price?: number; badge?: string }
 
+const demos: Record<string, { video: string; reel: string; heading: string; duration: string }> = {
+  '2027 Budget Planner Spreadsheet': { video: '0odhZl4XPCQ', reel: 'Dhadc6ksRiS', heading: 'Compare planned and actual spending', duration: '1:23' },
+  '2027 Savings Challenge Book': { video: '7yvv4cnzpds', reel: 'DhaeWpExD-J', heading: 'Compare the 52-week and 100-envelope challenges', duration: '1:18' },
+  'Job Application Tracker': { video: 'STawNoIPziI', reel: 'DhaZLd-sW6N', heading: 'Keep track of applications and follow-ups', duration: '1:17' },
+  'Wedding Planner Spreadsheet': { video: 'rb2MdPgcFX4', reel: 'DhabmdvP_Cl', heading: 'Connect your guest list, RSVPs and budget', duration: '1:23' },
+  'Debt Payoff Tracker (Snowball & Avalanche)': { video: '532Cla_qIPs', reel: 'DhaZ1W-pYiQ', heading: 'Compare snowball and avalanche payoff dates', duration: '1:22' },
+}
+
 export default function ProductDetail(p: {
   crumbs: { name: string; href?: string }[]
   eyebrow: string
@@ -31,6 +39,7 @@ export default function ProductDetail(p: {
   jsonLd: object[]
 }) {
   const [cover, ...rest] = p.images
+  const demo = demos[p.title]
   return (
     <>
       {p.jsonLd.map((ld, i) => <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />)}
@@ -56,6 +65,15 @@ export default function ProductDetail(p: {
             </div>}
           </aside>
         </div>
+
+        {demo && <section className="lux-section" aria-label="Product walkthrough">
+          <div className="lux-section-head"><p className="lux-eyebrow">Watch the demo · English</p><h2>{demo.heading}</h2></div>
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "1rem" }}>
+            <a className="lux-btn lux-btn-gold" href={"https://www.youtube.com/watch?v=" + demo.video} target="_blank" rel="noopener noreferrer">Watch on YouTube · {demo.duration} ↗</a>
+            <a className="lux-link" href={"https://www.instagram.com/hafiznaveedchuhan/reel/" + demo.reel + "/"} target="_blank" rel="noopener noreferrer">Watch the Instagram Reel ↗</a>
+          </div>
+          <p style={{ marginTop: "1rem" }}>For more planner demos, <a className="lux-link" href="https://www.youtube.com/@IbrahimsTopPicks?sub_confirmation=1" target="_blank" rel="noopener noreferrer">subscribe on YouTube</a> or <a className="lux-link" href="https://www.instagram.com/hafiznaveedchuhan/" target="_blank" rel="noopener noreferrer">follow on Instagram</a>.</p>
+        </section>}
 
         <section className="lux-section">
           <div className="lux-section-head"><p className="lux-eyebrow">Inside</p><h2>What you get</h2></div>
