@@ -10,11 +10,14 @@ export function generateStaticParams() {
 export function generateMetadata({ params }: { params: { slug: string } }) {
   const post = getPost(params.slug)
   if (!post) return {}
+  const description = post.slug === 'pcos-tracker-printable'
+    ? 'Set up a printable PCOS symptom journal to organise dates, symptoms, medication notes and questions for your next healthcare appointment.'
+    : post.intro
   return {
     title: `${post.title} | Ibrahim’s Top Picks`,
-    description: post.intro,
+    description,
     alternates: { canonical: `/blog/${post.slug}/` },
-    openGraph: { title: post.title, description: post.intro, type: 'article' as const },
+    openGraph: { title: post.title, description, type: 'article' as const },
   }
 }
 
