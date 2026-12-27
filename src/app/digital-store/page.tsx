@@ -11,7 +11,7 @@ export const metadata = {
 const G = 'https://naveedster65.gumroad.com/l/'
 const bundles = [
   { slug: 'health-tracker-bundle', name: 'Health Tracker Bundle', price: 15.99, about: 'Blood Pressure Log + Symptom & Medication Tracker + Migraine Tracker, for Google Sheets, Excel and print.', img: 'blood-pressure-log' },
-  { slug: 'money-planner-bundle', name: 'Money Planner Bundle', price: 17.99, about: '2027 Budget Planner + Debt Payoff Tracker + Christmas Gift Tracker, for Google Sheets and Excel.', img: 'budget-planner-2027' },
+  { slug: 'money-planner-bundle', name: 'Money Planner Bundle', price: 10.79, about: '2027 Budget Planner + Debt Payoff Tracker + Christmas Gift Tracker, for Google Sheets and Excel.', img: 'budget-planner-2027' },
 ]
 // Gumroad slug, Gumroad price, matching template page on this site
 const items: [string, number, string][] = [
